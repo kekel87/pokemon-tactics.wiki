@@ -4,7 +4,7 @@
 
 Pokemon Tactics is a fan-made, non-commercial project that brings Pokemon battles to an isometric tactical grid. Pick your team from 20 Gen 1 Pokemon, position them on the battlefield, and outsmart your opponent with area-of-effect attacks, status conditions, and careful positioning -- all with friendly fire enabled.
 
-Currently playable in local hot-seat mode (1v1 up to 12 players) with AI opponents available.
+**[Play online](https://kekel87.github.io/pokemon-tactics/)** — also available in local hot-seat mode (1v1 up to 12 players) with AI opponents.
 
 ---
 

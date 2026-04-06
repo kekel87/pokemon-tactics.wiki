@@ -27,15 +27,6 @@ The core combat system is fully functional:
 
 ---
 
-## Coming Soon -- Playable Demo
-
-The game is being polished toward a public playable demo:
-
-- **Public release** with a shareable link so anyone can try it
-- **Feedback system** to collect player impressions
-
----
-
 ## What's Next
 
 ### Terrain and Elevation
