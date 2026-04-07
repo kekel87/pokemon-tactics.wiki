@@ -107,7 +107,8 @@ Knocked-out Pokemon leave their body on the tile -- you can walk through them bu
 | **Right click** | Cancel / Go back |
 | **Mouse wheel** | Zoom in/out (3 levels: close-up, medium, overview) |
 | **+/-** keys | Zoom in/out |
-| **Space** | Re-center camera on the active Pokemon |
+| **Space** | End turn (choose facing direction and pass) |
+| **C** | Re-center camera on the active Pokemon |
 | **Arrow keys** | Pan the camera |
 
 ### Attack Flow
