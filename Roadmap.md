@@ -1,100 +1,87 @@
+🇫🇷 [Français](Feuille-de-route) | 🇬🇧 **English**
+
 # Roadmap
 
-Here is what's done, what's in progress, and what's coming next for Pokemon Tactics.
+What is playable now, what is in progress, and what is coming to Pokemon Tactics.
 
 ---
 
-## What's Playable Now
+## What you can play right now
 
-The core combat system is fully functional:
+The full battle system is up and running:
 
 - **20 Pokemon** from Generation 1, each with 4 unique tactical moves
-- **72 moves** across 9 targeting patterns (single, cone, line, cross, zone, slash, dash, blast, self)
-- **Full type chart** (18 types) with STAB, immunities, and double weaknesses
+- **8 thematic maps** with varied terrain (tall grass, lava, ice, deep water, swamp...)
+- **Map selection screen** with a live isometric preview
+- **Charge Time system**: dynamic turns where faster Pokemon act more often
+- **Predictive CT timeline** (next 24 turns, FFX-style)
+- **Height and elevation**: multi-level terrain with attack bonuses, penalties, and fall damage
+- **3D line of sight**: obstacles and walls block ranged attacks
+- **9 terrain types** with distinct effects (ice slides, lethal lava landings...)
+- **Facing**: +15% damage from behind, -15% from the front
+- **Move undo** before attacking
+- **72 moves** covering 9 targeting patterns (single, cone, line, cross, zone, slash, dash, blast, self)
+- **Full 18-type chart** with STAB, immunities, and double weaknesses
 - **Status conditions**: burn, poison, badly poisoned, paralysis, freeze, sleep, confusion, seeded, trapped
-- **Stat buffs and debuffs** (-6 to +6 stages)
+- **Stat stages** (-6 to +6)
 - **Defensive moves**: Protect, Counter, Mirror Coat, Endure, and more
 - **Friendly fire** on all AoE moves
-- **AI opponents** with easy, medium, and hard difficulty
-- **Hot-seat multiplayer** for 2 to 12 players (human or AI per team)
-- **Team selection screen** with randomize, manual pick, and AI auto-fill
-- **Manual or automatic placement** on the battlefield
+- **AI** with 3 difficulty levels, hazard avoidance, and intelligent pathfinding
+- **Local hot-seat multiplayer** for 2 to 12 players (human or AI per team)
 - **Damage preview** before confirming attacks
-- **Battle animations** (contact, ranged, charge moves)
-- **Battle log** tracking all actions
-- **Zoom and pan** camera controls
-- **French and English** language support
+- **Battle animations** (contact, ranged, charge)
+- **Battle log**
+- **Zoom and camera pan**
 
 ---
 
-## What's Next
+## What's coming next
 
-### Terrain and Elevation
+### Pokemon depth
 
-The grid will gain a third dimension. Tiles at different heights will change how you play:
-
-- **Height advantage** affects damage and accuracy
-- **Obstacles and line of sight** block ranged attacks
-- **Terrain types** (lava, water, tall grass, ice) with unique effects and type interactions
-- **Fall damage** when pushed off ledges
-- **Undo movement** before committing to an attack
-- **Map variety** with handcrafted and generated battlefields
-
-### Full Pokemon Mechanics
-
-Deeper strategic layers from the Pokemon games:
+Additional strategic layers from the mainline games:
 
 - **Abilities** (passive effects like Intimidate, Levitate, Flash Fire)
 - **Held items** (Choice Band, Berries, Focus Sash)
 - **Mega Evolutions**
-- **Expanded roster** (30-40 Pokemon)
-- **Team Builder** with Showdown import/export
+- **Expanded roster** (30--40 Pokemon)
+- **Showdown import** to build teams
 
-### Competitive Balancing
+### Competitive balance
 
-Tools and systems to ensure fair, interesting matches:
+Tools and systems for balanced matches:
 
-- **AI-powered opponent** using Claude for smarter tactical decisions
+- **Advanced AI** using Claude for sharper tactical decisions
 - **Headless simulation mode** for automated balance testing
 - **Balance passes** based on data and player feedback
 
-### Social Features
-
-Sharing and community:
+### Social features
 
 - **Replay sharing** via URL with a built-in viewer
-- **Daily challenge** (same battle seed for everyone, compare results)
-- **End-of-battle screenshot** to share your victories
+- **Daily challenge** (same battle seed for everyone)
+- **End-of-match screenshot**
 
-### Online Multiplayer
-
-Play against real opponents:
+### Online multiplayer
 
 - **Online battles** via WebSocket
-- **Enhanced victory screen** with stats recap (turns, KOs, MVP)
+- **Improved victory screen** with match recap (turns, KOs, MVP)
 - **Speed controls** to skip or fast-forward animations
-- **Interactive tutorial** for new players
-- **Gamepad support**
 
-### Polish
-
-Quality of life and visual improvements:
+### Quality of life
 
 - **Scaled sprites** based on Pokemon size
 - **Sound effects and music**
 - **Visual effects** (particles, shadows, lighting)
-- **Map decorations**
 - **Camera rotation** (4 angles)
-- **UI revamps**
+- **UI overhaul**
 - **Auto-save**
-- **Type chart tooltips** on hover
+- **Interactive tutorial** for new players
+- **Controller support**
 
 ---
 
-## Long-Term Ideas
-
-These are possibilities being considered for the future:
+## Long-term ideas
 
 - **Story / Adventure mode**
-- **Alternative win conditions** (capture the flag, king of the hill, etc.)
+- **Alternative victory conditions** (capture the flag, king of the hill, etc.)
 - **Draft and ban phase** for competitive play
