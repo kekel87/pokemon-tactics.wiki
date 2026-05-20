@@ -10,7 +10,8 @@ Ce qui est jouable, ce qui est en cours et ce qui arrive pour Pokemon Tactics.
 
 Le système de combat complet est fonctionnel :
 
-- **20 Pokemon** de la Generation 1, chacun avec 4 capacités tactiques uniques
+- **81 Pokemon jouables** — toutes les évolutions finales Gen 1 + légendaires (Métamorph non encore implémenté)
+- **Constructeur d'équipe** : choisissez 6 Pokemon, assignez talent, nature, objet tenu, 4 capacités, Points de Stat (PS). Import/export au format Showdown
 - **8 cartes thématiques** avec terrains variés (herbe haute, lave, glace, eau profonde, marécage...)
 - **Ecran de sélection de carte** avec prévisualisation isométrique en direct
 - **Système Charge Time** : tours dynamiques où les Pokemon rapides agissent plus souvent
@@ -20,12 +21,18 @@ Le système de combat complet est fonctionnel :
 - **Terrains** : 9 types avec effets distinctifs (glissade sur glace, K.O. par lave...)
 - **Orientation** : +15% de dégâts dans le dos, -15% de face
 - **Undo de déplacement** avant d'attaquer
-- **72 capacités** couvrant 9 patterns de ciblage (cible unique, cône, ligne, croix, zone, slash, dash, blast, soi)
+- **147 capacités** couvrant 9 patterns de ciblage (cible unique, cône, ligne, croix, zone, slash, dash, blast, soi)
 - **Tableau des types** complet (18 types) avec STAB, immunités et doubles faiblesses
 - **Statuts** : brûlure, poison, poison grave, paralysie, gel, sommeil, confusion, vampigraine, piège
 - **Paliers de stat** (-6 à +6)
 - **Moves défensifs** : Abri, Riposte, Voile Miroir, Ténacité et plus
 - **Feu ami** sur toutes les attaques de zone
+- **52 talents** (Intimidation, Lévitation, Multiécaille, Soin Naturel, Pression, Cran, Calque, Œil Composé...)
+- **25 natures** avec modificateurs ±10% sur les stats
+- **22 objets tenus** (Ceinture Choix, Restes, Orbe Vie, Ceinture Focale, Casque Gonflé, Baie Salace...)
+- **Points de Stat** (1 PS = 8 EV, 66 au total / 32 max par stat)
+- **Système Météo** : Soleil, Pluie, Sable, Neige avec modificateurs BP/précision/défense
+- **Genres Pokemon** (♂/♀/asexué) avec talents dépendants du genre (Joli Sourire)
 - **IA** avec 3 niveaux de difficulté, évitant les terrains dangereux et pathfinding intelligent
 - **Multijoueur local hot-seat** pour 2 à 12 joueurs (humain ou IA par équipe)
 - **Prévisualisation des dégâts** avant confirmation
@@ -35,37 +42,40 @@ Le système de combat complet est fonctionnel :
 
 ---
 
+## Phase 4 — En cours
+
+L'objectif actuel est de compléter la Phase 4 (gameplay Pokemon complet) :
+
+- Mécaniques avancées : Champs (Herbeux / Électrique / Psy / Brumeux), Mur Lumière / Rempart, Distorsion, capacités à 2 tours (Tunnel, Vol), Substitut, capacités de contrôle (Blocage, Encore, Esbroufe)
+- Davantage de capacités, talents et objets pour couvrir l'ensemble des learnsets Gen 1
+
+---
+
 ## Ce qui arrive ensuite
 
-### Profondeur Pokemon
+### Phase 5 — Renderer Babylon.js (reporté après Phase 7)
 
-Des couches stratégiques supplémentaires issues des jeux Pokemon :
+Refonte visuelle complète remplaçant le renderer isométrique Phaser 4 par Babylon.js 2D-HD (sprites sur terrain 3D extrudé, style Tactics Ogre PSP / Triangle Strategy). Reporté après la livraison du multijoueur en ligne.
 
-- **Talents** (effets passifs comme Intimidation, Lévitation, Torche)
-- **Objets tenus** (Bandeau Choix, Baies, Ceinture Focale)
-- **Mega Evolutions**
-- **Roster elargi** (30--40 Pokemon)
-- **Importation Showdown** pour construire ses équipes
+### Phase 7 — Multijoueur en ligne
 
-### Équilibrage compétitif
+- **Batailles en ligne** via WebSocket
+- **Écran de victoire enrichi** avec récap (tours, KO, MVP)
+- **Contrôles de vitesse** pour sauter ou accélérer les animations
+- **Tutoriel interactif** pour les nouveaux joueurs
+- **Support manette**
 
-Outils et systèmes pour des parties équilibrées :
+### Phase 8 — Équilibrage
 
-- **IA avancée** utilisant Claude pour des décisions tactiques plus fines
+- **IA avancée** pour des décisions tactiques plus fines
 - **Mode simulation headless** pour les tests d'équilibrage automatisés
 - **Passes d'équilibrage** basées sur les données et les retours joueurs
 
-### Fonctionnalités sociales
+### Phase X — Fonctionnalités sociales
 
 - **Partage de replays** via URL avec visionneuse intégrée
 - **Défi quotidien** (même graine de battle pour tout le monde)
 - **Capture d'écran de fin de partie**
-
-### Multijoueur en ligne
-
-- **Batailles en ligne** via WebSocket
-- **Écran de victoire amélioré** avec récap des stats (tours, KO, MVP)
-- **Contrôles de vitesse** pour sauter ou accélérer les animations
 
 ### Qualité de vie
 
@@ -73,15 +83,16 @@ Outils et systèmes pour des parties équilibrées :
 - **Effets sonores et musique**
 - **Effets visuels** (particules, ombres, lumières)
 - **Rotation de caméra** (4 angles)
-- **Refonte de l'UI**
 - **Sauvegarde automatique**
-- **Tutoriel interactif** pour les nouveaux joueurs
-- **Support manette**
+- **Tooltips** tableau des types au survol
 
 ---
 
 ## Idées à long terme
 
+- **Méga-Évolutions** (Phase 9 — en attente des sprites PMDCollab)
+- **Générations 2–9** (874 Pokemon restants, planifié après polissage complet Gen 1)
 - **Mode histoire / Aventure**
 - **Conditions de victoire alternatives** (capture de drapeau, roi de la colline, etc.)
 - **Phase de draft et de ban** pour le jeu compétitif
+- **Modèles 3D Pokemon** (post-renderer Babylon)

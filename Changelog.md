@@ -6,6 +6,63 @@ Player-focused version history. For technical details, see the GitHub Releases.
 
 ---
 
+## v2026.5.1 — May 20, 2026 — Full Gen 1 Roster + Team Builder
+
+### Roster
+
+- **81 playable Pokemon** — all Gen 1 final evolutions (Venusaur/Florizarre, Charizard/Dracaufeu, Blastoise/Tortank...) plus the three legendary birds (Articuno/Artikodin, Zapdos/Électhor, Moltres/Sulfura), Mewtwo, Mew, and all other final-stage Gen 1 species. Ditto (Métamorph) is **not yet playable**.
+- **Gender system**: Pokemon are now ♂, ♀, or genderless according to their official gender ratios. Shown with colored symbols in the info panel.
+
+### Team Builder
+
+- **Full Team Builder UI**: from the main menu, create and save teams with up to 6 Pokemon each
+- For each slot: pick the **species**, **ability**, **held item**, **nature**, **4 moves**, and distribute **Stat Points** (SP)
+- **OP Set presets** (1–3 per Pokemon) apply a full competitive set in one click
+- **Pokemon Showdown import/export**: paste a Showdown team to import, or copy your team to share it
+- Auto-save to browser localStorage with a 1-second "Saved" indicator
+- At team selection: choose a saved team or generate a random one; at placement, sub-pick which Pokemon to deploy
+
+### Abilities (Talents)
+
+- **52 abilities** implemented — every Pokemon has one passive ability that activates automatically
+- Highlights: Intimidate (Intimidation), Levitate (Lévitation), Multiscale (Multiécaille), Natural Cure (Soin Naturel), Guts (Cran), Trace (Calque), Pressure (Pression), Compound Eyes (Œil Composé), Magic Guard (Garde Magique), Cute Charm (Joli Sourire) with gender check, Flash Fire (Torche), Water Absorb (Absorb'Eau), Volt Absorb (Absorb'Volt), Moxie (Macho), No Guard (Aucun Garde), and more
+
+### Natures
+
+- **25 natures** with ±10% stat modifiers (HP is never affected). Set in the Team Builder.
+
+### Held Items
+
+- **22 held items**: Choice Band (Ceinture Choix), Choice Scarf (Foulard Choix), Choice Specs (Lentilles Choix), Leftovers (Restes), Life Orb (Orbe Vie), Focus Sash (Ceinture Focale), Expert Belt (Ceinture Expert), Rocky Helmet (Casque Gonflé), Weakness Policy (Police Faiblesse), Scope Lens (Lentilles Portée), Sitrus Berry (Baie Sitrus), White Herb (Herbe Blanche), Black Sludge (Boue Noire), Flame Orb (Orbe Flamme), Salac Berry (Baie Salace), Normal Gem (Gemme Normale), Heat Rock (Roc Chaleur), Leek (Poireau), Thick Club (Os Épais), Light Ball (Ballon Lumineux), Heavy-Duty Boots (Bottes Glissantes), Eviolite
+
+### Stat Points (SP)
+
+- EVs replaced by **Stat Points** in the UI: 1 SP = 8 EVs, total cap 66, per-stat cap 32. IVs fixed at 31.
+- Four preset builds per Pokemon: Physical Sweeper, Special Sweeper, Physical Tank, Special Tank
+
+### Weather
+
+- **Full weather system**: Sun (Soleil), Rain (Pluie), Sandstorm (Tempête de Sable), Snow (Neige)
+- Move power modifiers: Fire/Water ×1.5 or ×0.5 depending on weather
+- Accuracy overrides: Thunder/Hurricane 100% in Rain, Blizzard 100% in Snow
+- Defense bonuses: Rock +50% Sp. Def in Sand, Ice +50% Defense in Snow
+- Sandstorm deals 1/16 HP per turn to non-Rock/Ground/Steel types
+- Solar Beam charges for one turn — fires immediately in Sun, power halved in Rain/Sand/Snow
+- Weather Ball changes type and doubles power under active weather
+- **Weather War**: when two Pokemon set weather on the same turn, the slower one's weather wins
+- Heat Rock extends Sun duration from 5 to 8 turns
+- Chlorophyll / Swift Swim / Sand Veil abilities activate under matching weather
+
+### Bug fixes
+
+- Camera no longer drifts off-screen in 12v1 or rapid-turn scenarios
+- Map selection preview was showing a black screen — fixed
+- Hyper Fang accuracy was inconsistent across test runs — fixed
+- 10 Pokemon (Pidgey line, Rattata line, Spearow, Fearow, Paras, Parasect, Weedle, Kakuna) were missing level-up and TM moves — fixed in data pipeline
+- Kangaskhan (Kangourex) gender ratio corrected to female-only
+
+---
+
 ## v2026.4.3 — April 25, 2026 — Terrain & Elevation
 
 ### New maps

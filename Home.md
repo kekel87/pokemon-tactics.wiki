@@ -4,9 +4,17 @@
 
 **A tactical combat game that blends Pokemon with Final Fantasy Tactics Advance.**
 
-Pokemon Tactics is a non-commercial fan-made project that brings Pokemon battles onto a tactical isometric grid. Pick your team from 20 Gen 1 Pokemon, position them on the battlefield, and crush your opponents with area attacks, status conditions, height advantages, and careful positioning — with friendly fire on.
+Pokemon Tactics is a non-commercial fan-made project that brings Pokemon battles onto a tactical isometric grid. Build your team from 81 Gen 1 Pokemon (final evolutions + legendaries), position them on the battlefield, and crush your opponents with area attacks, status conditions, weather, height advantages, and careful positioning — with friendly fire on.
 
 **[Play online](https://kekel87.github.io/pokemon-tactics/)** — also available as a local hot-seat game (1v1 up to 12 players) with AI opponents.
+
+![Pokemon Tactics — Battle screenshot](images/battle-screenshot.png)
+
+## Team Builder
+
+Compose a team of 6 Pokemon: pick the species, ability, held item, nature, four moves, and distribute stat points (1 SP = 8 EVs). Import or export to Pokemon Showdown format.
+
+![Pokemon Tactics — Team Builder](images/team-builder-screenshot.png)
 
 ---
 

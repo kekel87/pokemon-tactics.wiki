@@ -14,23 +14,33 @@ Pokemon Tactics is a turn-based tactical combat game played on an isometric grid
 
 When starting a match, you are shown a map selection screen with a **live isometric preview** of each map as you hover over it. Choose from 8 thematic maps, each with its own terrain character. See the [Maps](Maps) page for details.
 
-### 2. Team selection
+### 2. Team Builder (optional, before starting a match)
 
-After choosing a map, build your team from a roster of 20 Pokemon:
+From the main menu, open the **Team Builder** to create and save teams:
 
-- Click portraits to add a Pokemon to your team (up to 6 per team in a 2-player match)
-- Use the **Auto** button to randomize your team or **Clear** to start over
+- Pick 6 Pokemon from the 81 available (all Gen 1 final evolutions + legendaries)
+- For each slot: choose an **ability**, a **held item**, a **nature**, **4 moves**, and set **Stat Points** (SP)
+- Use **OP Set presets** (1–3 per Pokemon) or configure everything manually
+- Import/export teams in **Pokemon Showdown format**
+- Teams are saved automatically to your browser (localStorage)
+
+### 3. Team selection
+
+After choosing a map, select your saved team or generate a random one:
+
+- Choose a saved team from the list, or use the **Random** option for a quick start
+- At the placement phase, pick which Pokemon from your team of 6 to deploy (up to the format limit)
 - Toggle each team between **Human** and **AI** control
-- Set the number of teams (2 to 12) with the counter button
+- Set the number of teams (2 to 12) with the format picker
 - Choose your turn system: **Charge Time** (recommended) or **Fixed Turns**
 - Choose **Auto placement** or **Manual placement**
 - Click **Start Battle** when all teams are ready
 
-### 3. Placement phase
+### 4. Placement phase
 
 In manual placement, you place your Pokemon on spawn zones one by one in alternating order (Player 1, Player 2, Player 2, Player 1...). Choose a facing direction for each Pokemon after placing it.
 
-### 4. Battle
+### 5. Battle
 
 Turns are individual — each Pokemon acts when its turn comes, based on its Speed stat (faster Pokemon act more often). On your turn you can:
 
@@ -43,7 +53,7 @@ You can move then attack, or attack then move. Once you have done both (or skipp
 
 **Undo movement**: after moving, you can cancel your movement as long as you have not yet attacked. The "Undo Move" button replaces "Move" in the action menu.
 
-### 5. Victory
+### 6. Victory
 
 The last team standing wins. Knocked-out Pokemon stay on the grid as obstacles — you can pass through them but cannot stop on them.
 
@@ -71,10 +81,10 @@ Movement range is derived from a Pokemon's base Speed stat:
 
 | Movement | Base Speed | Examples |
 |----------|-----------|---------|
-| 2 tiles | 20 or less | Geodude (Racaillou), Jigglypuff (Rondoudou) |
-| 3 tiles | 21--45 | Machop (Machoc), Bulbasaur (Bulbizarre) |
-| 4 tiles | 46--85 | Eevee (Évoli), Growlithe (Caninos), Gastly (Fantominus) |
-| 5 tiles | 86--170 | Pikachu, Kangaskhan (Kangourex), Meowth (Miaouss) |
+| 2 tiles | 20 or less | Golem (Grolem), Onix |
+| 3 tiles | 21--45 | Machamp (Mackogneur), Venusaur (Florizarre) |
+| 4 tiles | 46--85 | Vaporeon (Aquali), Arcanine (Arcanin), Gengar (Ectoplasma) |
+| 5 tiles | 86--170 | Pikachu, Kangaskhan (Kangourex), Persian |
 
 Speed buffs (Agility) can push movement up to 6 or 7 tiles.
 
@@ -144,6 +154,38 @@ Type-immune Pokemon are unaffected by their natural terrain (e.g. Fire types ign
 ### Stat stages
 
 Moves like Swords Dance or Growl modify stats in stages from -6 to +6, exactly like the mainline games. Modified stats are shown with colored badges in the info panel.
+
+### Stat Points (SP)
+
+In the Team Builder, you distribute **Stat Points** across your Pokemon's six stats:
+
+- **1 SP = 8 EVs** in the traditional Pokemon formula
+- Maximum **66 SP total** per Pokemon (= 528 EVs)
+- Maximum **32 SP per stat** (= 256 EVs, capped at 252)
+- IVs are fixed at 31 for all Pokemon
+
+Four presets are available for quick setup: Physical Sweeper, Special Sweeper, Physical Tank, Special Tank.
+
+### Held items
+
+Each Pokemon can carry one held item. 22 items are available. Items like **Choice Band** (×1.5 Attack, locks the move), **Leftovers** (+1/16 HP per turn), **Focus Sash** (survive a one-hit KO at full HP), and **Life Orb** (×1.3 damage, costs HP) change how Pokemon behave in battle. Some items are Pokemon-specific (Leek for Farfetch'd (Canarticho), Thick Club (Os Épais) for Marowak (Ossatueur)).
+
+### Abilities
+
+Every Pokemon has one passive **ability** that activates automatically:
+
+- **Intimidate** (Intimidation): lowers adjacent enemies' Attack on entry
+- **Levitate** (Lévitation): immune to Ground moves and terrain effects
+- **Guts** (Cran): ×1.5 physical damage while afflicted with a major status
+- **Multiscale** (Multiécaille): halves damage at full HP
+- **Natural Cure** (Soin Naturel): clears major status at end of turn
+- **Pressure** (Pression): drains +50 CT from any action targeting this Pokemon
+
+See the [Mechanics](Mechanics) page for the full ability list.
+
+### Natures
+
+Each Pokemon has a **nature** that adjusts two stats by ±10% (HP is never affected). For example, Adamant boosts Attack and lowers Special Attack. Natures are set in the Team Builder.
 
 ### Defensive moves
 

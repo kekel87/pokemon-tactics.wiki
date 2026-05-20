@@ -8,7 +8,7 @@ Cette page décrit les règles détaillées du jeu pour les joueurs qui veulent 
 
 ## Formule de dégâts
 
-Basée sur la formule Pokemon Gen 5+, adaptée au contexte tactique :
+Basée sur la formule Pokemon Gen 5+, adaptée au contexte tactique. Tous les Pokemon sont niveau 50 avec 31 IV. Les natures appliquent ±10% sur deux stats (PV exclus). Les Points de Stat affinent les stats jusqu'à 32 PS par stat.
 
 ```
 Dégâts = ((2 × Niveau / 5 + 2) × Puissance × (Atk / Def) / 50 + 2)
@@ -236,3 +236,115 @@ Le statut Confusion est adapté à la grille :
 | Attaque zone centrée sur soi | S'exécute normalement (feu ami gère) |
 | Buff personnel | Fonctionne normalement |
 | Aucun allié à portée | Tour perdu |
+
+---
+
+## Talents
+
+Chaque Pokemon possède un talent passif. Résumé des effets notables :
+
+| Talent | Effet |
+|--------|-------|
+| **Intimidation** | À l'entrée : −1 Attaque aux ennemis adjacents (rayon 1) |
+| **Lévitation** | Immunité aux capacités Sol et aux terrains |
+| **Cran** | ×1.5 dégâts physiques en cas de statut majeur |
+| **Multiécaille** | Dégâts divisés par 2 à PV max |
+| **Soin Naturel** | Soigne le statut majeur en fin de tour |
+| **Pression** | Les actions adverses ciblant ce Pokemon coûtent +50 CT |
+| **Garde Magique** | Aucun dégât indirect (brûlure, poison, recul, Orbe Vie…) |
+| **Œil Composé** | ×1.3 précision sur toutes les capacités |
+| **Chlorophylle** | ×2 gain CT sous Soleil (agit deux fois plus vite) |
+| **Nage Rapide** | ×2 gain CT sous Pluie |
+| **Ciel Gris** | Supprime tous les effets météo tant que le porteur est actif |
+| **Joli Sourire** | Attaques au contact : 30% d'Attirance (genre opposé, non-asexué) |
+| **Synchro** | Renvoie Brûlure / Paralysie / Poison à la source |
+| **Calque** | Copie le talent de l'ennemi le plus proche au début du combat |
+| **Aucun Garde** | Toutes les attaques envoyées et reçues ont 100% de précision |
+| **Suintement** | Bloque les effets secondaires des capacités adverses |
+| **Voile Sable** | +20% d'esquive sous Tempête de Sable (×0.8 sur la précision adverse) |
+
+52 talents sont implémentés. Chaque Pokemon en porte exactement un.
+
+---
+
+## Natures
+
+Les natures appliquent un modificateur de ±10% sur deux stats (les PV ne sont jamais affectés). 25 natures au total, 5 sont neutres.
+
+Exemples :
+- **Rigide** (Adamant) : +10% Attaque, −10% Atq Spé
+- **Timide** (Timid) : +10% Vitesse, −10% Attaque
+- **Audacieux** (Bold) : +10% Défense, −10% Attaque
+- **Modeste** (Modest) : +10% Atq Spé, −10% Attaque
+- **Jovial** (Jolly) : +10% Vitesse, −10% Atq Spé
+
+Se configurent dans le Constructeur d'équipe.
+
+---
+
+## Points de Stat (PS)
+
+Les PS remplacent les EV dans l'interface. La conversion : **1 PS = 8 EV**.
+
+| Limite | Valeur |
+|--------|--------|
+| PS total max par Pokemon | 66 (= 528 EV) |
+| PS max par stat | 32 (= 256 EV, plafonné à 252) |
+| Valeur des IV | 31 (fixe pour tous les Pokemon) |
+
+Un Pokemon avec 32 PS en Vitesse et 32 PS en Attaque a utilisé 64 sur 66 PS. Distribuez les 2 restants selon vos besoins.
+
+---
+
+## Objets tenus
+
+Chaque Pokemon peut porter un objet tenu (22 disponibles), configuré dans le Constructeur d'équipe.
+
+| Objet | Effet |
+|-------|-------|
+| **Ceinture Choix** | ×1.5 Attaque Phys, verrouille la capacité |
+| **Foulard Choix** | ×1.5 gain CT (agit plus vite), verrouille la capacité |
+| **Lentilles Choix** | ×1.5 Atq Spé, verrouille la capacité |
+| **Orbe Vie** | ×1.3 dégâts, −1/10 PV max après chaque attaque |
+| **Restes** | +1/16 PV max en fin de tour |
+| **Ceinture Focale** | Survit à un K.O. direct depuis PV max (1 PV restant) ; consommé |
+| **Ceinture Expert** | ×1.2 dégâts super-efficaces |
+| **Casque Gonflé** | L'attaquant au contact perd 1/6 PV max |
+| **Police Faiblesse** | +2 Atk et AtqSpé si touché super-efficacement ; consommé |
+| **Lentilles Portée** | +1 stage de critique |
+| **Baie Sitrus** | Soigne 1/4 PV max si PV ≤ 50% ; consommée |
+| **Herbe Blanche** | Restaure la première stat abaissée ; consommée |
+| **Boue Noire** | +1/16 PV/tour pour type Poison, −1/8 sinon |
+| **Orbe Flamme** | Inflige Brûlure au porteur en fin de premier tour |
+| **Baie Salace** | +1 Vitesse si PV ≤ 25% ; consommée |
+| **Gemme Normale** | ×1.3 sur la prochaine capacité Normale ; consommée |
+| **Roc Chaleur** | Étend la Météo Soleil de 5 à 8 tours |
+| **Poireau** | +2 stages de critique — **Canarticho uniquement** |
+| **Os Épais** | ×2 Attaque — **Ossatueur uniquement** |
+| **Ballon Lumineux** | ×2 dégâts — **Pikachu uniquement** |
+| **Bottes Glissantes** | Immunité aux effets de terrain à l'entrée |
+| **Éviolite** | ×1.5 Déf et DéfSpé — Pokemon non-évolués uniquement |
+
+---
+
+## Météo
+
+La météo est activée par une capacité (Zénith, Danse-Pluie, Tempête de Sable, Poudreneige) et dure 5 tours (8 avec Roc Chaleur). La **Guerre des Météos** : si deux Pokemon activent une météo au même tour, c'est le plus lent qui l'emporte.
+
+### Tableau des effets
+
+| Météo | Activée par | Modificateurs BP | Précision | Autres effets |
+|-------|-------------|------------------|-----------|---------------|
+| **Soleil** | Zénith | Feu ×1.5, Eau ×0.5 | — | Pas de Gel, Synthèse soigne 2/3 PV, Lance-Soleil sans charge |
+| **Pluie** | Danse-Pluie | Eau ×1.5, Feu ×0.5 | Tonnerre Vrai / Ouragan : 100% précision | — |
+| **Sable** | Tempête de Sable | — | — | Roche +50% DéfSpé ; 1/16 PV/tour aux non-Roche/Sol/Acier |
+| **Neige** | Poudreneige | — | Blizzard : 100% précision | Glace +50% Défense |
+
+### Interactions météo
+
+- **Lance-Soleil** : charge 1 tour en temps normal ; sous Soleil, tire immédiatement. Sous Pluie / Sable / Neige, sa puissance est divisée par 2.
+- **Météore** : change de type selon la météo active et double sa puissance.
+- **Synthèse** (Soin) : soigne 50% en temps normal, 2/3 sous Soleil, 25% sous autre météo.
+- **Ciel Gris** supprime tous les effets météo tant que le porteur est actif.
+- **Chlorophylle** / **Nage Rapide** / **Voile Sable** s'activent au début du tour et sont annoncés dans le journal.
+

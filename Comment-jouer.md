@@ -14,23 +14,33 @@ Pokemon Tactics est un jeu de combat tactique au tour par tour sur une grille is
 
 Au lancement d'une partie, un écran de sélection de carte vous est proposé avec une **prévisualisation isométrique en direct** de chaque carte survolée. Choisissez parmi 8 cartes thématiques, chacune avec son terrain caractéristique. Voir la page [Cartes](Cartes) pour le détail.
 
-### 2. Sélection d'équipe
+### 2. Constructeur d'équipe (optionnel, avant de lancer une partie)
 
-Après avoir choisi la carte, composez votre équipe depuis un roster de 20 Pokemon :
+Depuis le menu principal, ouvrez le **Constructeur d'équipe** pour créer et sauvegarder vos équipes :
 
-- Cliquez sur les portraits pour ajouter un Pokemon à votre équipe (jusqu'à 6 par équipe en 2 joueurs)
-- Utilisez le bouton **Auto** pour randomiser votre équipe ou **Vider** pour repartir de zéro
+- Choisissez 6 Pokemon parmi les 81 disponibles (toutes les évolutions finales Gen 1 + légendaires)
+- Pour chaque slot : choisissez un **talent**, un **objet tenu**, une **nature**, **4 capacités** et répartissez vos **Points de Stat** (PS)
+- Utilisez les **sets OP** prédéfinis (1 à 3 par Pokemon) ou configurez tout manuellement
+- Importez/exportez vos équipes au format **Pokemon Showdown**
+- Les équipes sont sauvegardées automatiquement dans le navigateur (localStorage)
+
+### 3. Sélection d'équipe
+
+Après avoir choisi la carte, sélectionnez votre équipe sauvegardée ou générez-en une aléatoire :
+
+- Choisissez une équipe sauvegardée dans la liste, ou utilisez l'option **Aléatoire** pour démarrer rapidement
+- En phase de placement, choisissez quels Pokemon de votre équipe de 6 déployer (selon le format)
 - Basculez entre contrôle **Humain** et **IA** pour chaque équipe
-- Sélectionnez le nombre d'équipes (2 à 12) avec le bouton de comptage
+- Sélectionnez le nombre d'équipes (2 à 12) avec le sélecteur de format
 - Choisissez le système de tour : **Charge Time** (recommandé) ou **Tours fixes**
 - Choisissez **Placement auto** ou **Placement manuel**
 - Cliquez sur **Lancer le combat** quand toutes les équipes sont prêtes
 
-### 3. Phase de placement
+### 4. Phase de placement
 
 En placement manuel, vous placez vos Pokemon sur les zones de spawn un par un en ordre alterné (Joueur 1, Joueur 2, Joueur 2, Joueur 1...). Choisissez une direction pour chaque Pokemon après l'avoir placé.
 
-### 4. Combat
+### 5. Combat
 
 Les tours sont individuels — chaque Pokemon agit à son tour selon sa stat Vitesse (les plus rapides agissent plus souvent). A votre tour, vous pouvez :
 
@@ -43,7 +53,7 @@ Vous pouvez bouger puis attaquer, ou attaquer puis bouger. Une fois les deux fai
 
 **Annuler son déplacement** : après vous être déplacé, vous pouvez annuler votre déplacement tant que vous n'avez pas encore attaqué. Le bouton "Annuler déplacement" remplace "Déplacement" dans le menu d'action.
 
-### 5. Victoire
+### 6. Victoire
 
 La dernière équipe debout gagne. Les Pokemon K.O. restent sur la grille comme obstacles (traversables mais on ne peut pas s'y arrêter).
 
@@ -71,10 +81,10 @@ La portée de mouvement est dérivée de la stat Vitesse de base du Pokemon :
 
 | Mouvement | Vitesse de base | Exemples |
 |-----------|----------------|----------|
-| 2 cases | 20 ou moins | Geodude (Racaillou), Jigglypuff (Rondoudou) |
-| 3 cases | 21--45 | Machop (Machoc), Bulbasaur (Bulbizarre) |
-| 4 cases | 46--85 | Eevee (Évoli), Growlithe (Caninos), Gastly (Fantominus) |
-| 5 cases | 86--170 | Pikachu, Kangaskhan (Kangourex), Meowth (Miaouss) |
+| 2 cases | 20 ou moins | Grolem (Golem), Onix |
+| 3 cases | 21--45 | Mackogneur (Machamp), Florizarre (Venusaur) |
+| 4 cases | 46--85 | Aquali (Vaporeon), Arcanin (Arcanine), Ectoplasma (Gengar) |
+| 5 cases | 86--170 | Pikachu, Kangourex (Kangaskhan), Persian |
 
 Les buffs de Vitesse (Hâte) peuvent porter le mouvement jusqu'à 6 ou 7 cases.
 
@@ -144,6 +154,38 @@ Les types immunisés ne subissent pas les effets de leur terrain naturel (ex : t
 ### Niveaux de statut (stages)
 
 Les capacités comme Danse-Lames ou Rugissement modifient les stats par paliers de -6 à +6, comme dans les jeux Pokemon. Les stats modifiées s'affichent avec des badges colorés dans le panneau d'info.
+
+### Points de Stat (PS)
+
+Dans le Constructeur d'équipe, vous répartissez des **Points de Stat** entre les six statistiques de votre Pokemon :
+
+- **1 PS = 8 EV** dans la formule Pokemon traditionnelle
+- Maximum **66 PS au total** par Pokemon (= 528 EV)
+- Maximum **32 PS par stat** (= 256 EV, plafonné à 252)
+- Les IV sont fixés à 31 pour tous les Pokemon
+
+Quatre presets sont disponibles pour une configuration rapide : Attaquant Phys, Attaquant Spé, Tank Phys, Tank Spé.
+
+### Objets tenus
+
+Chaque Pokemon peut porter un objet tenu. 22 objets sont disponibles. Les objets comme la **Ceinture Choix** (×1.5 Attaque, verrouille la capacité), les **Restes** (+1/16 PV par tour), la **Ceinture Focale** (survit à un K.O. direct si PV max) et l'**Orbe Vie** (×1.3 dégâts, coûte des PV) changent le comportement des Pokemon en combat. Certains objets sont spécifiques (Poireau pour Canarticho, Os Épais pour Ossatueur).
+
+### Talents
+
+Chaque Pokemon possède un **talent** passif qui s'active automatiquement :
+
+- **Intimidation** : baisse l'Attaque des ennemis adjacents au début du combat
+- **Lévitation** : immunisé aux capacités Sol et aux terrains
+- **Cran** : ×1.5 dégâts physiques en cas de statut majeur
+- **Multiécaille** (Dracolosse) : dégâts divisés par 2 à PV max
+- **Soin Naturel** (Staross) : soigne le statut majeur en fin de tour
+- **Pression** (Légendaires, Mewtwo) : toute action ciblant ce Pokemon coûte +50 CT à l'adversaire
+
+Voir la page [Mécaniques](Mécaniques) pour la liste complète.
+
+### Natures
+
+Chaque Pokemon a une **nature** qui ajuste deux stats de ±10% (les PV ne sont jamais affectés). Par exemple, Brave booste l'Attaque et baisse la Vitesse. Les natures se configurent dans le Constructeur d'équipe.
 
 ### Capacités défensives
 

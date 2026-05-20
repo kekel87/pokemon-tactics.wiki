@@ -6,6 +6,63 @@ Historique des versions orienté joueur. Pour les détails techniques, voir les 
 
 ---
 
+## v2026.5.1 — 20 mai 2026 — Roster Gen 1 complet + Constructeur d'équipe
+
+### Roster
+
+- **81 Pokemon jouables** — toutes les évolutions finales Gen 1 (Florizarre, Dracaufeu, Tortank...) ainsi que les trois oiseaux légendaires (Artikodin, Électhor, Sulfura), Mewtwo, Mew et toutes les autres espèces finales Gen 1. Métamorph (Ditto) **n'est pas encore jouable**.
+- **Genres** : les Pokemon ont désormais un genre ♂, ♀ ou asexué selon les ratios officiels. Affiché par des symboles colorés dans le panneau d'info.
+
+### Constructeur d'équipe
+
+- **Interface Constructeur d'équipe complète** : depuis le menu principal, créez et sauvegardez des équipes de 6 Pokemon
+- Pour chaque slot : choisissez l'**espèce**, le **talent**, l'**objet tenu**, la **nature**, **4 capacités** et répartissez vos **Points de Stat** (PS)
+- **Sets OP prédéfinis** (1 à 3 par Pokemon) pour appliquer un set compétitif en un clic
+- **Import/export Pokemon Showdown** : collez une équipe Showdown pour l'importer, ou copiez votre équipe pour la partager
+- Sauvegarde automatique dans le navigateur (localStorage) avec indicateur "Sauvegardé"
+- À la sélection d'équipe : choisissez une équipe sauvegardée ou générez une équipe aléatoire ; au placement, choisissez quels Pokemon déployer
+
+### Talents
+
+- **52 talents** implémentés — chaque Pokemon possède un talent passif qui s'active automatiquement
+- En vedette : Intimidation, Lévitation, Multiécaille (Dracolosse), Soin Naturel (Staross), Cran (Machoc), Calque (Porygon), Pression (légendaires + Mewtwo), Œil Composé (Aéromite), Garde Magique (Alakazam), Joli Sourire (Rondoudou) avec vérification du genre, Torche (Pyroli), Absorb'Eau (Aquali), Absorb'Volt (Voltali), Macho (Léviator, Scarabrute), Aucun Garde (Mackogneur) et bien d'autres
+
+### Natures
+
+- **25 natures** avec modificateurs ±10% sur les stats (PV jamais affectés). Configurées dans le Constructeur d'équipe.
+
+### Objets tenus
+
+- **22 objets tenus** : Ceinture Choix, Foulard Choix, Lentilles Choix, Restes, Orbe Vie, Ceinture Focale, Ceinture Expert, Casque Gonflé, Police Faiblesse, Lentilles Portée, Baie Sitrus, Herbe Blanche, Boue Noire, Orbe Flamme, Baie Salace, Gemme Normale, Roc Chaleur, Poireau, Os Épais, Ballon Lumineux, Bottes Glissantes, Éviolite
+
+### Points de Stat (PS)
+
+- Les EV sont remplacés par des **Points de Stat** dans l'interface : 1 PS = 8 EV, maximum 66 au total, 32 par stat. IV fixés à 31.
+- Quatre presets SP par Pokemon : Attaquant Phys, Attaquant Spé, Tank Phys, Tank Spé
+
+### Météo
+
+- **Système météo complet** : Soleil, Pluie, Tempête de Sable, Neige
+- Modificateurs de puissance : Feu/Eau ×1.5 ou ×0.5 selon la météo
+- Précision overrides : Tonnerre Vrai / Ouragan 100% sous Pluie, Blizzard 100% sous Neige
+- Bonus défensifs : Roche +50% DéfSpé sous Sable, Glace +50% Déf sous Neige
+- Sable inflige 1/16 PV/tour aux types non-Roche/Sol/Acier
+- Lance-Soleil se charge 1 tour — tire instantanément sous Soleil, puissance divisée par 2 sous Pluie/Sable/Neige
+- Météore change de type et double sa puissance sous météo active
+- **Guerre des Météos** : si deux Pokemon activent une météo au même tour, le plus lent l'emporte
+- Roc Chaleur étend la durée du Soleil de 5 à 8 tours
+- Chlorophylle / Nage Rapide / Voile Sable s'activent sous la météo correspondante
+
+### Corrections
+
+- La caméra ne dérivait plus à l'écran en mode 12v1 ou enchaînements de tours rapides — corrigé
+- La prévisualisation de la sélection de carte affichait une image noire — corrigé
+- La précision de Croc de Mort était incohérente selon l'ordre des tests — corrigé
+- 10 Pokemon (lignes Roucool, Rattata, Piafabec/Rapasdepic, Paras/Parasect, Aspicot/Coconfort) n'avaient pas de moves level-up et TM — corrigé dans le pipeline de données
+- Le ratio de genre de Kangourex (Kangaskhan) corrigé à exclusivement femelle
+
+---
+
 ## v2026.4.3 — 25 avril 2026 — Terrain & Elevation
 
 ### Nouvelles cartes

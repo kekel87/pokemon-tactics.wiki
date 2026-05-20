@@ -8,7 +8,7 @@ This page covers the detailed rules for players who want to understand exactly h
 
 ## Damage formula
 
-Based on the Gen 5+ Pokemon formula, adapted to the tactical context:
+Based on the Gen 5+ Pokemon formula, adapted to the tactical context. All Pokemon are level 50 with 31 IVs. Natures apply ±10% to two stats (HP exempt). Stat Points can further tune stats up to 32 SP per stat.
 
 ```
 Damage = ((2 × Level / 5 + 2) × Power × (Atk / Def) / 50 + 2)
@@ -236,3 +236,115 @@ The Confusion status is adapted for grid combat:
 | Self-centered AoE | Executes normally (friendly fire handles it) |
 | Personal buff | Works normally |
 | No ally in range | Turn wasted |
+
+---
+
+## Abilities
+
+Every Pokemon has one passive ability. A summary of notable effects:
+
+| Ability | Effect |
+|---------|--------|
+| **Intimidate** (Intimidation) | On entry: −1 Attack to adjacent enemies (radius 1) |
+| **Levitate** (Lévitation) | Immune to Ground moves and terrain hazards |
+| **Guts** (Cran) | ×1.5 physical damage while carrying a major status |
+| **Multiscale** (Multiécaille) | Incoming damage halved at full HP |
+| **Natural Cure** (Soin Naturel) | Major status cleared at end of turn |
+| **Pressure** (Pression) | Opposing actions targeting this Pokemon cost +50 CT |
+| **Magic Guard** (Garde Magique) | No indirect damage (burn, poison, recoil, Life Orb…) |
+| **Compound Eyes** (Œil Composé) | ×1.3 accuracy on all moves |
+| **Chlorophyll** (Chlorophylle) | ×2 CT gain in Sun (acts twice as often) |
+| **Swift Swim** (Nage Rapide) | ×2 CT gain in Rain |
+| **Cloud Nine** (Ciel Gris) | Suppresses all weather effects while active |
+| **Cute Charm** (Joli Sourire) | Contact attacks have 30% chance to infatuate (opposite gender, non-genderless) |
+| **Synchronize** (Synchro) | Reflects Burn / Paralysis / Poison back to the source |
+| **Trace** (Calque) | Copies the ability of the nearest enemy on battle start |
+| **No Guard** (Aucun Garde) | All moves sent and received have 100% accuracy |
+| **Shield Dust** (Suintement) | Blocks secondary effects of enemy moves |
+| **Sand Veil** (Voile Sable) | +20% evasion in Sandstorm (×0.8 on opposing accuracy) |
+
+52 abilities are implemented. Each Pokemon carries exactly one.
+
+---
+
+## Natures
+
+Natures apply a ±10% modifier to two stats (HP is never affected). 25 natures total, 5 are neutral.
+
+Examples:
+- **Adamant** (Rigide): +10% Attack, −10% Sp. Attack
+- **Timid** (Timide): +10% Speed, −10% Attack
+- **Bold** (Audacieux): +10% Defense, −10% Attack
+- **Modest** (Modeste): +10% Sp. Attack, −10% Attack
+- **Jolly** (Jovial): +10% Speed, −10% Sp. Attack
+
+Set in the Team Builder. Shown in the info panel next to the stat it boosts.
+
+---
+
+## Stat Points (SP)
+
+SP replace EVs in the UI. The conversion is: **1 SP = 8 EVs**.
+
+| Limit | Value |
+|-------|-------|
+| Max SP total per Pokemon | 66 (= 528 EVs) |
+| Max SP per stat | 32 (= 256 EVs, capped at 252) |
+| IV value | 31 (fixed for all Pokemon) |
+
+A Pokemon with 32 SP in Speed and 32 SP in Attack has used 64 out of 66 total SP. Distribute the remaining 2 wherever you like.
+
+---
+
+## Held items
+
+Each Pokemon can hold one item (22 available). Selected and equipped in the Team Builder.
+
+| Item | Effect |
+|------|--------|
+| **Choice Band** (Ceinture Choix) | ×1.5 Attack; locks the user to one move |
+| **Choice Scarf** (Foulard Choix) | ×1.5 CT gain (acts more often); locks the user to one move |
+| **Choice Specs** (Lentilles Choix) | ×1.5 Sp. Attack; locks the user to one move |
+| **Life Orb** (Orbe Vie) | ×1.3 damage on all moves; user loses 1/10 max HP after each attack |
+| **Leftovers** (Restes) | Restores 1/16 max HP at end of every turn |
+| **Focus Sash** (Ceinture Focale) | Survive any one-hit KO from full HP (1 HP left); consumed |
+| **Expert Belt** (Ceinture Expert) | ×1.2 damage on super-effective moves |
+| **Rocky Helmet** (Casque Gonflé) | Contact attacker loses 1/6 max HP |
+| **Weakness Policy** (Police Faiblesse) | +2 Attack and Sp. Attack when hit super-effectively; consumed |
+| **Scope Lens** (Lentilles Portée) | +1 critical hit stage |
+| **Sitrus Berry** (Baie Sitrus) | Restore 1/4 max HP when HP drops to 50% or below; consumed |
+| **White Herb** (Herbe Blanche) | Restores the first stat lowered in battle; consumed |
+| **Black Sludge** (Boue Noire) | +1/16 HP per turn for Poison types; −1/8 HP for others |
+| **Flame Orb** (Orbe Flamme) | Inflicts Burn on the holder at end of first turn |
+| **Salac Berry** (Baie Salace) | +1 Speed when HP drops to 25% or below; consumed |
+| **Normal Gem** (Gemme Normale) | ×1.3 on the next Normal move; consumed |
+| **Heat Rock** (Roc Chaleur) | Extends Sun duration from 5 to 8 turns |
+| **Leek** (Poireau) | +2 critical hit stages — **Farfetch'd (Canarticho) only** |
+| **Thick Club** (Os Épais) | ×2 Attack — **Marowak (Ossatueur) only** |
+| **Light Ball** (Ballon Lumineux) | ×2 damage — **Pikachu only** |
+| **Heavy-Duty Boots** (Bottes Glissantes) | Immune to terrain entry effects |
+| **Eviolite** | ×1.5 Defense and Sp. Defense — NFE (not fully evolved) Pokemon only |
+
+---
+
+## Weather
+
+Weather is set by a move (Sunny Day, Rain Dance, Sandstorm, Snowscape) and lasts 5 turns (8 with Heat Rock). The slowest setter wins the **Weather War** — if two Pokemon set weather on the same turn, the slower one's weather takes effect.
+
+### Effects table
+
+| Weather | Triggered by | BP modifiers | Accuracy overrides | Other effects |
+|---------|-------------|--------------|-------------------|---------------|
+| **Sun** (Soleil) | Sunny Day / Zénith | Fire ×1.5, Water ×0.5 | — | No Freeze, Synthesis heals 2/3 HP, Solar Beam fires instantly (no charge) |
+| **Rain** (Pluie) | Rain Dance / Danse-Pluie | Water ×1.5, Fire ×0.5 | Thunder / Hurricane: 100% accuracy | — |
+| **Sandstorm** (Sable) | Sandstorm / Tempête de Sable | — | — | Rock +50% Sp. Def; 1/16 max HP damage per turn to non-Rock/Ground/Steel |
+| **Snow** (Neige) | Snowscape / Poudreneige | — | Blizzard: 100% accuracy | Ice +50% Defense |
+
+### Weather interactions
+
+- **Solar Beam** charges for one turn normally; under Sun it fires on the same turn (no charge). Under Rain, Sand, or Snow its power is halved.
+- **Weather Ball** changes type to match the active weather and doubles in power.
+- **Synthesis** (Soin) heals 50% normally, 2/3 under Sun, 25% under other weather.
+- **Cloud Nine** (Ciel Gris) suppresses all weather effects as long as the holder is active.
+- **Chlorophyll** / **Swift Swim** / **Sand Veil** activate on the turn start and are announced in the battle log.
+
