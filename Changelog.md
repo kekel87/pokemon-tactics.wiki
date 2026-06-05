@@ -6,6 +6,69 @@ Player-focused version history. For technical details, see the GitHub Releases.
 
 ---
 
+## v2026.6.1 — June 5, 2026 — 354 Moves, Substitute & Advanced Mechanics
+
+### What's New
+
+- **Over 180 new moves added** — the move roster nearly doubled, now reaching **354 moves**
+- **Substitute** (Clonage) — spend HP to create a decoy that absorbs hits, status conditions, and stat drops. Sound-based moves bypass it
+- **Taunt** (Provoc) — force a target to use only attacking moves for 3 turns; status, setup, and support moves are blocked
+- **Encore** — lock a target into repeating its last used move for the next few turns
+- **Disable** (Entrave) — block one of the target's moves, making it unusable for several turns
+- **Conditional-power moves** whose damage scales with battle state: Facade (Façade), Payback (Représailles), Venoshock (Choc Venin), Acrobatics (Acrobatie), Stored Power (Force Ajoutée), Electro Ball (Boule Élek), Gyro Ball (Gyroballe), Brine (Saumure), Wring Out (Essorage), Water Spout (Giclédo), and more
+- **Weight-based moves**: Low Kick (Balayage), Grass Knot (Nœud Herbe), Heavy Slam (Tacle Lourd), Heat Crash (Tacle Feu) — power scales with the weight difference between attacker and target
+- **Stat-swapping moves**: Body Press (Bodypress) deals damage using the user's Defense instead of Attack; Foul Play (Tricherie) uses the target's Attack stat
+- **Signature and advanced moves**: Psyshock (Choc Mental), Psystrike (Onde Mentale), Freeze-Dry (Lyophilisation) (super-effective against Water regardless of its type), Triple Axel (Triple Axe), High Jump Kick (Saut de Pied), Axe Kick (Coup de Pied Axe)
+
+### Improvements
+
+- New loading screens with a progress bar and rotating gameplay tips
+- Sandbox: control both sides manually, set Accuracy/Evasion stat stages, pick moves via cards
+
+### Bug Fixes
+
+- English move names no longer show raw internal slugs (e.g. rock-slide, confuse-ray)
+- Fixed black screen when entering a battle and the map preview failing to appear
+- Fixed font flash overflowing the menu buttons on first load
+
+---
+
+## v2026.5.2 — May 23, 2026 — Barriers, Charge Moves & Hit-and-Run
+
+### New moves
+
+- **Reflect** (Protection) — posts a mobile Reflect aura (r3 around the caster). Physical moves deal ×0.5 damage to the caster and any ally within the radius. The aura follows the caster when they move. Lasts 5 turns (8 with Light Clay).
+- **Light Screen** (Mur Lumière) — same as Reflect but for Special moves.
+- **Brick Break** (Casse-Brique) — ×2 damage against the caster of a Reflect or Light Screen aura, and immediately destroys all their active auras. Deals normal damage (still reduced by screens if applicable) against protected allies who are not the caster.
+- **Baton Pass** (Relais) — transfers all 7 stat stages (Attack, Defense, Sp. Atk, Sp. Def, Speed, Accuracy, Evasion) to an adjacent ally, then resets the caster's stages to 0. Negative stages transfer too. Status moves from allies bypass Protect and Wide Guard.
+- **Skull Bash** (Tête de Masse) — 2-turn charge. Turn 1: caster raises its Defense by 1 stage. Turn 2: fires a 130-power Normal physical attack.
+- **Sky Attack** (Tranche-Ciel) — 2-turn charge. Turn 2: 140-power Flying physical attack with an increased critical hit ratio and a 30% chance to cause Flinch.
+- **Razor Wind** (Tranche-Vent) — 2-turn charge. Turn 2: 80-power Normal special attack with an increased critical hit ratio, hitting a Cone (r3) in front of the caster.
+- **U-turn** (Demi-Tour) — Bug Physical 70. Strike a target within r1, then retreat to any free tile within r4 of your current position. Retreat is cancelled if the attack misses or is blocked by Protect.
+- **Volt Switch** (Échange Volt) — Electric Special 70. Same as U-turn but non-contact and hits from up to r2.
+- **Flip Turn** (Demi-Tour Aqua) — Water Physical 60. Same as U-turn, contact, r1 hit.
+
+### New mechanics
+
+- **Aura barriers (Reflect / Light Screen)** — unlike in standard Pokemon, screens are mobile: the aura follows the caster around the battlefield. Allies within r3 (Manhattan distance) of the caster benefit from the damage reduction. Move outside the radius and you lose the protection until you move back in. Criticals ignore screen reductions.
+- **Hit-and-run targeting** — U-turn, Volt Switch, and Flip Turn introduce a 2-phase UI: first pick the target, then pick your retreat tile (highlighted in cyan). If no retreat tile is free, the Pokemon stays in place.
+- **Flinch** — new volatile status. A Pokemon that flinches loses its Move and Action for that turn, but may still choose a facing direction.
+- **Charge state indicator** — a persistent ⚡ icon now appears on a charging Pokemon's HP bar during the charge turn, so you can always see at a glance who is winding up.
+
+### Improvements
+
+- Move tooltips now display a "2-turn charge" tag on all 11 charge moves, with a "(instant in Sun)" note for Solar Beam.
+- The info panel shows a "Charging {move}" badge when a Pokemon is in its charge turn.
+- **Move IDs normalized** to kebab-case throughout the codebase (no change to gameplay).
+- **Sandbox Studio revamped** — new layout with a playable Dummy opponent; ideal for testing mechanics hands-on.
+
+### Distribution
+
+- **itch.io page live** — [kekel87.itch.io/pokemon-tactics](https://kekel87.itch.io/pokemon-tactics) — automatically updated on every release.
+- GitHub Pages still available at [kekel87.github.io/pokemon-tactics](https://kekel87.github.io/pokemon-tactics).
+
+---
+
 ## v2026.5.1 — May 20, 2026 — Full Gen 1 Roster + Team Builder
 
 ### Roster

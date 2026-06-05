@@ -34,6 +34,9 @@ Le jeu affiche toujours une **fourchette de dégâts min--max** avant que vous c
 | **Dos** | +15% | L'attaque arrive dans le dos du défenseur |
 | **Face** | -15% | L'attaque arrive de face |
 | **Bonus terrain** | +15% | Type de la capacité correspond au terrain de l'attaquant |
+| **Protection (Reflect)** | ×0.5 | Cible dans r3 d'un allié lanceur de Protection (capacités physiques) |
+| **Mur Lumière (Light Screen)** | ×0.5 | Cible dans r3 d'un allié lanceur de Mur Lumière (capacités spéciales) |
+| **Coup critique** | Perce les écrans | Les critiques ignorent toujours la réduction des barrières |
 
 ---
 
@@ -205,6 +208,176 @@ Le Pokemon se déplace en ligne droite et frappe le premier ennemi rencontré. C
 - **Traverse les alliés** (comme le déplacement normal), bloqué par les ennemis et obstacles
 - **Dash dans le vide** : si aucun ennemi sur le chemin, le Pokemon se déplace jusqu'à la case ciblée sans frapper
 - Ne consomme **pas** le Déplacement — le Pokemon peut encore se déplacer après un Dash
+
+---
+
+## Barrières (Protection / Mur Lumière)
+
+Protection (Reflect) et Mur Lumière (Light Screen) créent une **aura mobile** centrée sur le lanceur. Contrairement aux jeux principaux où les écrans sont team-wide, ici l'aura suit le lanceur sur le terrain.
+
+### Principe
+
+- Le lanceur et tout **allié dans un rayon r3 Manhattan** bénéficient de la réduction de dégâts.
+- La zone se met à jour à chaque déplacement du lanceur : sortez de r3 et vous perdez la protection jusqu'au retour.
+- Le lanceur est **toujours** protégé quelle que soit sa position (il est la source).
+- L'aura dure **5 tours** par défaut, ou **8 tours** si le lanceur porte une **Argile Lumière (Light Clay)**.
+- Un lanceur peut maintenir Protection et Mur Lumière simultanément (deux auras distinctes).
+- Si deux lanceurs alliés ont Protection active et qu'un Pokemon est dans les deux zones, le bonus reste ×0.5 (pas de cumul à ×0.25).
+
+### Réductions
+
+| Écran | Catégorie affectée | Multiplicateur |
+|-------|-------------------|---------------|
+| **Protection** | Physique | ×0.5 |
+| **Mur Lumière** | Spéciale | ×0.5 |
+
+Les coups critiques **percent toujours les écrans** (aucune réduction).
+
+### Casse-Brique (Brick Break)
+
+Casse-Brique est la contre-mesure aux barrières.
+
+- Frappe le **lanceur** d'une aura : inflige **×2 dégâts** et détruit immédiatement toutes ses auras actives.
+- Frappe un **allié protégé** (non-lanceur) : dégâts normaux, réduits par Protection ×0.5 si applicable. Aucune aura n'est brisée.
+- L'aura du lanceur est brisée même s'il est mis K.O. par le coup.
+
+Pour démanteler un écran, vous devez atteindre et frapper son lanceur — pas n'importe quel Pokemon dans la zone protégée.
+
+---
+
+## Capacités de charge
+
+Certaines capacités nécessitent deux tours pour s'exécuter.
+
+- **Tour 1 (charge) :** le Pokemon se verrouille sur la capacité (impossible de changer d'action au tour 2). L'icône ⚡ apparaît sur sa barre de PV. Certaines capacités ont un effet dès le tour 1 (ex : Tête de Masse augmente la Défense du lanceur).
+- **Tour 2 (déclenchement) :** l'attaque part automatiquement.
+
+| Capacité (EN) | Type | Puissance | Pattern | Effet T1 | Notes T2 |
+|---------------|------|-----------|---------|----------|----------|
+| **Tête de Masse** (Skull Bash) | Normal | 130 | Cible unique r1 | Défense +1 (soi) | — |
+| **Tranche-Ciel** (Sky Attack) | Vol | 140 | Cible unique r2 | — | Taux critique élevé, 30% Flinch |
+| **Tranche-Vent** (Razor Wind) | Normal | 80 | Cône r3 | — | Taux critique élevé |
+| **Lance-Soleil** (Solar Beam) | Plante | 120 | Cible unique r5 | — | Tire sans charge sous Soleil ; ×0.5 sous Pluie/Sable/Neige |
+
+**Lance-Soleil** saute le tour de charge quand le **Soleil** est actif et tire immédiatement.
+
+---
+
+## Capacités Hit-and-Run
+
+Demi-Tour, Échange Volt et Demi-Tour Aqua suivent un ciblage en 2 phases.
+
+1. **Phase 1 — cible :** sélectionnez un ennemi à frapper (règles single-target normales).
+2. **Phase 2 — repli :** choisissez une case libre dans r4 autour de votre position actuelle (surlignée en cyan). C'est un téléport : hauteur, terrain et ligne de vue sont ignorés, mais les effets de terrain à l'atterrissage s'appliquent.
+
+Si l'attaque rate ou est bloquée par Abri, le repli n'a pas lieu. Si aucune case libre n'est disponible, le Pokemon reste sur place.
+
+| Capacité (EN) | Type | Catégorie | Puissance | Portée attaque | Notes |
+|---------------|------|-----------|-----------|---------------|-------|
+| **Demi-Tour** (U-turn) | Insecte | Physique | 70 | r1 (contact) | — |
+| **Échange Volt** (Volt Switch) | Électrik | Spéciale | 70 | r1–2 (sans contact) | — |
+| **Demi-Tour Aqua** (Flip Turn) | Eau | Physique | 60 | r1 (contact) | — |
+
+---
+
+## Flinch
+
+Le Flinch est un statut volatile applicable par certaines capacités (ex : Tranche-Ciel). Il dure exactement un tour.
+
+- Un Pokemon Flinché **ne peut pas se Déplacer, utiliser une capacité ou annuler son déplacement** ce tour-là.
+- Il **peut** encore choisir son orientation en fin de tour.
+- Le statut est automatiquement retiré au début du prochain tour de la victime.
+
+---
+
+## Clonage
+
+**Clonage (Substitute)** permet à un Pokemon de dépenser des PV pour créer un leurre qui encaisse les coups à sa place.
+
+- Le lanceur dépense **1/4 de ses PV max** pour créer un leurre possédant ce nombre de PV.
+- Tant que le leurre est en vie, il absorbe tous les dégâts entrants, statuts et baisses de stats des attaques adverses.
+- Le leurre est détruit quand ses PV tombent à 0 ; les dégâts excédentaires ne débordent pas sur le lanceur.
+- Le lanceur lui-même ne peut pas être touché par des statuts ou baisses de stats adverses tant que le leurre est actif.
+
+### Exceptions — capacités qui percent le Clonage
+
+- Les **capacités sonores** (Rugissement, Hurlement, Chant, Hyper Voix...) traversent le leurre et touchent directement le lanceur.
+- Les **capacités de statut alliées** (ex : Relais, Glas Soin) fonctionnent normalement.
+
+---
+
+## Effets de contrôle volatils
+
+Ces capacités ne font pas de dégâts mais restreignent ce que la cible peut faire lors des prochains tours.
+
+| Capacité | Effet | Durée |
+|----------|-------|-------|
+| **Provoc (Taunt)** | La cible ne peut utiliser que des capacités qui infligent des dégâts. Les capacités de statut, setup et soutien échouent. | 3 tours |
+| **Encore** | La cible doit continuer à utiliser la même capacité qu'elle vient d'utiliser. Impossible d'en changer. | 3 tours |
+| **Entrave (Disable)** | L'une des capacités de la cible (la dernière utilisée) devient inutilisable. | 4 tours |
+
+- Provoc bloque les capacités non-offensives (sans puissance de base ni dégâts directs).
+- Encore et Entrave ciblent toutes deux la **dernière capacité utilisée** par la victime.
+- Si un Pokemon n'a plus de capacité utilisable (tous les PP épuisés ou bloqués), il utilise **Lutte (Struggle)** à la place.
+
+---
+
+## Capacités à puissance conditionnelle
+
+Ces capacités ont une puissance de base qui varie selon l'état actuel du combat.
+
+| Capacité (EN) | Type | Catégorie | Condition | Plage de puissance |
+|---------------|------|-----------|-----------|-------------------|
+| **Façade** (Facade) | Normal | Physique | 70 normalement ; **140** si le lanceur a un statut majeur | 70–140 |
+| **Représailles** (Payback) | Ténèbres | Physique | 50 normalement ; **100** si le lanceur agit après la cible ce tour | 50–100 |
+| **Choc Venin** (Venoshock) | Poison | Spéciale | 65 normalement ; **130** si la cible est empoisonnée ou gravement empoisonnée | 65–130 |
+| **Acrobatie** (Acrobatics) | Vol | Physique | 55 normalement ; **110** si le lanceur ne porte pas d'objet | 55–110 |
+| **Force Ajoutée** (Stored Power) | Psy | Spéciale | 20 + 20 par palier de stat positif sur le lanceur | 20–860 |
+| **Boule Élek** (Electro Ball) | Électrik | Spéciale | Plus fort quand la Vitesse du lanceur dépasse largement celle de la cible | 40–150 |
+| **Gyroballe** (Gyro Ball) | Acier | Physique | Plus fort quand la Vitesse du lanceur est bien inférieure à celle de la cible | jusqu'à 150 |
+| **Saumure** (Brine) | Eau | Spéciale | 65 normalement ; **130** quand la cible est à 50% PV ou moins | 65–130 |
+| **Essorage** (Wring Out) | Normal | Spéciale | Proportionnel aux PV actuels de la cible — plus la cible a de PV, plus les dégâts sont élevés | 1–120 |
+| **Giclédo** (Water Spout) | Eau | Spéciale | Proportionnel aux PV du lanceur — puissance maximale à PV pleins | 1–150 |
+
+---
+
+## Capacités basées sur le poids
+
+La puissance varie selon la **différence de poids** (en kg) entre l'attaquant et la cible.
+
+| Capacité (EN) | Type | Catégorie | Sens | Puissance max |
+|---------------|------|----------|------|--------------|
+| **Balayage** (Low Kick) | Combat | Physique | Cibles plus lourdes = plus de dégâts | 120 |
+| **Nœud Herbe** (Grass Knot) | Plante | Spéciale | Cibles plus lourdes = plus de dégâts | 120 |
+| **Tacle Lourd** (Heavy Slam) | Acier | Physique | Attaquant plus lourd que la cible = plus de dégâts | 120 |
+| **Tacle Feu** (Heat Crash) | Feu | Physique | Attaquant plus lourd que la cible = plus de dégâts | 120 |
+
+Pour **Balayage** et **Nœud Herbe** : plus la cible est lourde, plus la puissance est haute (jusqu'à 120 pour les cibles de plus de 200 kg).
+
+Pour **Tacle Lourd** et **Tacle Feu** : plus l'attaquant pèse par rapport à la cible, plus la puissance est haute (jusqu'à 120 quand l'attaquant pèse 5× plus que la cible ou davantage).
+
+---
+
+## Capacités avec stat d'attaque inversée
+
+Ces capacités utilisent une stat inhabituellement pour le calcul des dégâts.
+
+| Capacité (EN) | Type | Catégorie | Stat de dégâts utilisée |
+|---------------|------|----------|------------------------|
+| **Bodypress** (Body Press) | Combat | Physique | **Défense** du lanceur à la place de l'Attaque |
+| **Tricherie** (Foul Play) | Ténèbres | Physique | **Attaque** de la cible à la place de celle du lanceur |
+
+- **Bodypress** valorise les tanks physiques à haute Défense — un Pokemon défensif frappe fort même sans investissement en Attaque.
+- **Tricherie** est dévastateur contre les attaquants physiques très boostés — plus l'adversaire est fort, plus il souffre.
+
+---
+
+## Capacité signature — override de type
+
+**Lyophilisation (Freeze-Dry)** est une capacité spéciale Glace avec une propriété unique : elle est **super efficace contre les cibles de type Eau quel que soit leur type secondaire**. Cela écrase le tableau de types normal (l'Eau résiste normalement à la Glace).
+
+- Super efficace (×2) contre Eau pur, Eau/Vol, Eau/Sol, Eau/Feu, etc.
+- L'efficacité pour les types non-Eau suit le tableau standard.
 
 ---
 

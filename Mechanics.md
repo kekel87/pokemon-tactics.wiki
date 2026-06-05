@@ -34,6 +34,9 @@ The game always shows a **min--max damage range** before you confirm an attack.
 | **Back strike** | +15% | Attack lands on the defender's back |
 | **Front strike** | -15% | Attack comes from the front |
 | **Terrain bonus** | +15% | Move type matches the attacker's terrain |
+| **Reflect** | ×0.5 | Target is within r3 of an allied Reflect caster (Physical moves only) |
+| **Light Screen** | ×0.5 | Target is within r3 of an allied Light Screen caster (Special moves only) |
+| **Critical hit** | Ignores screens | Criticals always deal full damage regardless of active screens |
 
 ---
 
@@ -205,6 +208,176 @@ The Pokemon charges in a straight line and hits the first enemy encountered. It 
 - **Passes through allies** (like normal movement), blocked by enemies and obstacles
 - **Empty dash**: if no enemy is in the path, the Pokemon moves to the targeted tile without striking
 - Does **not** consume the Move action — the Pokemon can still move after a Dash
+
+---
+
+## Barriers (Reflect / Light Screen)
+
+Reflect (Protection) and Light Screen (Mur Lumière) create a **mobile aura** centered on the caster. Unlike in the main games where screens are team-wide for a fixed duration, here the aura travels with the caster.
+
+### How it works
+
+- The caster and any **ally within r3 Manhattan distance** of the caster benefit from the damage reduction.
+- The protected zone updates every time the caster moves — step outside r3 and you lose the protection until you return.
+- The caster is **always** protected regardless of position (they are the source).
+- The aura lasts **5 turns** by default, or **8 turns** if the caster is holding a **Light Clay** (Argile Lumière).
+- One caster can hold both Reflect and Light Screen at the same time (two separate auras).
+- If two allied casters have Reflect active and a Pokemon is inside both auras, the bonus still caps at ×0.5 (no stacking to ×0.25).
+
+### Reductions
+
+| Screen | Category affected | Multiplier |
+|--------|------------------|-----------|
+| **Reflect** | Physical | ×0.5 |
+| **Light Screen** | Special | ×0.5 |
+
+Criticals **always pierce screens** (no reduction).
+
+### Brick Break (Casse-Brique)
+
+Brick Break (Casse-Brique) is the counter to screens.
+
+- Hits the **caster** of an aura: deals **×2 damage** and immediately destroys all that caster's active auras.
+- Hits a **protected ally** (not the caster): deals normal damage, reduced by Reflect ×0.5 if applicable. No aura is broken.
+- The caster's aura is broken even if they are knocked out by the hit.
+
+To dismantle a screen, you must reach and hit its caster — not just any Pokemon in the protected zone.
+
+---
+
+## Charge moves
+
+Some moves require two turns to execute.
+
+- **Turn 1 (charge):** the Pokemon locks itself into the move (cannot choose a different action on turn 2). A ⚡ indicator appears on their HP bar. Some moves have an effect on turn 1 (e.g., Skull Bash raises the caster's Defense).
+- **Turn 2 (release):** the attack fires automatically.
+
+| Move (FR) | Type | Power | Pattern | Turn 1 effect | Turn 2 notes |
+|-----------|------|-------|---------|--------------|--------------|
+| **Skull Bash** (Tête de Masse) | Normal | 130 | Single r1 | Defense +1 (self) | — |
+| **Sky Attack** (Tranche-Ciel) | Flying | 140 | Single r2 | — | High crit ratio, 30% Flinch |
+| **Razor Wind** (Tranche-Vent) | Normal | 80 | Cone r3 | — | High crit ratio |
+| **Solar Beam** (Lance-Soleil) | Grass | 120 | Single r5 | — | Skip charge in Sun; ×0.5 under Rain/Sand/Snow |
+
+**Solar Beam** skips the charge turn when **Sun** is active and fires immediately.
+
+---
+
+## Hit-and-run moves
+
+U-turn (Demi-Tour), Volt Switch (Échange Volt), and Flip Turn (Demi-Tour Aqua) follow a 2-phase targeting sequence.
+
+1. **Phase 1 — pick target:** select an enemy to hit (normal single-target rules apply).
+2. **Phase 2 — pick retreat tile:** choose any free tile within r4 of your current position (highlighted in cyan). This is a teleport-style jump — height, terrain, and line of sight are bypassed, but terrain effects on landing still apply.
+
+If the attack misses or is blocked by Protect, the retreat does not trigger. If no free retreat tile is available, the Pokemon stays in place.
+
+| Move (FR) | Type | Category | Power | Hit range | Notes |
+|-----------|------|----------|-------|-----------|-------|
+| **U-turn** (Demi-Tour) | Bug | Physical | 70 | r1 (contact) | — |
+| **Volt Switch** (Échange Volt) | Electric | Special | 70 | r1–2 (no contact) | — |
+| **Flip Turn** (Demi-Tour Aqua) | Water | Physical | 60 | r1 (contact) | — |
+
+---
+
+## Flinch
+
+Flinch is a volatile status that can be applied by certain moves (e.g., Sky Attack). It lasts exactly one turn.
+
+- A flinched Pokemon **cannot Move, use a move, or undo movement** on that turn.
+- It **can** still choose a facing direction at the end of the turn.
+- The status is automatically cleared at the start of the affected Pokemon's next turn.
+
+---
+
+## Substitute
+
+**Substitute** (Clonage) lets a Pokemon spend HP to create a decoy that takes hits in its place.
+
+- The user spends **1/4 of its max HP** to create a substitute with that many HP.
+- While the substitute is alive, it absorbs all incoming damage, status conditions, and stat drops from opponent moves.
+- The substitute is destroyed when its HP reach 0; leftover damage does not carry over to the user.
+- The user itself cannot be hit by status or stat-lowering moves while the decoy is active.
+
+### Exceptions — moves that bypass Substitute
+
+- **Sound-based moves** (Growl, Roar, Sing, Hyper Voice...) pass through the substitute and hit the user directly.
+- **Direct status moves** used by **allies** (e.g., Baton Pass, Heal Bell) still work normally.
+
+---
+
+## Volatile control effects
+
+These moves do not deal damage but restrict what the target can do on future turns.
+
+| Move | Effect | Duration |
+|------|--------|----------|
+| **Taunt** (Provoc) | Target can only use moves that deal damage. Status, setup, and support moves fail. | 3 turns |
+| **Encore** | Target must keep using the same move it just used. Cannot switch moves. | 3 turns |
+| **Disable** (Entrave) | One of the target's moves (the last one used) becomes unusable. | 4 turns |
+
+- Taunt blocks non-damaging moves (moves with no base power and no direct damage effect).
+- Encore and Disable both target the **last move used** by the victim.
+- If a Pokemon has no usable move left (all PP depleted or blocked), it uses **Struggle** (Lutte) instead.
+
+---
+
+## Conditional-power moves
+
+These moves have a base power that changes depending on the current state of the battle.
+
+| Move (FR) | Type | Category | Base condition | Power range |
+|-----------|------|----------|---------------|-------------|
+| **Facade** (Façade) | Normal | Physical | 70 normally; **140** if the user has a major status | 70–140 |
+| **Payback** (Représailles) | Dark | Physical | 50 normally; **100** if the user acts after the target this turn | 50–100 |
+| **Venoshock** (Choc Venin) | Poison | Special | 65 normally; **130** if the target is poisoned or badly poisoned | 65–130 |
+| **Acrobatics** (Acrobatie) | Flying | Physical | 55 normally; **110** if the user holds no item | 55–110 |
+| **Stored Power** (Force Ajoutée) | Psychic | Special | 20 + 20 per positive stat stage on the user | 20–860 |
+| **Electro Ball** (Boule Élek) | Electric | Special | Higher when user's Speed greatly exceeds the target's Speed | 40–150 |
+| **Gyro Ball** (Gyroballe) | Steel | Physical | Higher when user's Speed is much lower than the target's Speed | up to 150 |
+| **Brine** (Saumure) | Water | Special | 65 normally; **130** when target is at 50% HP or below | 65–130 |
+| **Wring Out** (Essorage) | Normal | Special | Scales with the target's current HP — higher HP means more damage | 1–120 |
+| **Water Spout** (Giclédo) | Water | Special | Scales with the user's current HP — full power at full HP | 1–150 |
+
+---
+
+## Weight-based moves
+
+Power scales with the **weight difference** (in kg) between attacker and target.
+
+| Move (FR) | Type | Category | Direction | Max power |
+|-----------|------|----------|-----------|-----------|
+| **Low Kick** (Balayage) | Fighting | Physical | Heavier targets take more damage | 120 |
+| **Grass Knot** (Nœud Herbe) | Grass | Special | Heavier targets take more damage | 120 |
+| **Heavy Slam** (Tacle Lourd) | Steel | Physical | Heavier attacker vs lighter target = more damage | 120 |
+| **Heat Crash** (Tacle Feu) | Fire | Physical | Heavier attacker vs lighter target = more damage | 120 |
+
+For **Low Kick** and **Grass Knot**: the heavier the target, the higher the power (up to 120 for targets over 200 kg).
+
+For **Heavy Slam** and **Heat Crash**: the larger the attacker's weight relative to the target, the higher the power (up to 120 when the attacker weighs 5× or more than the target).
+
+---
+
+## Stat-swap damage moves
+
+These moves use an unusual stat for the damage calculation.
+
+| Move (FR) | Type | Category | Damage stat used |
+|-----------|------|----------|-----------------|
+| **Body Press** (Bodypress) | Fighting | Physical | User's **Defense** instead of Attack |
+| **Foul Play** (Tricherie) | Dark | Physical | Target's **Attack** instead of the user's Attack |
+
+- **Body Press** rewards bulky physical walls — a Pokemon with high Defense hits hard even without Attack investment.
+- **Foul Play** is devastating against highly boosted physical attackers — the stronger the opponent, the harder they get hit.
+
+---
+
+## Signature moves — type override
+
+**Freeze-Dry** (Lyophilisation) is an Ice-type special move with one unique property: it is **super-effective against Water-type targets regardless of their secondary type**. This overrides the normal type chart (Water normally resists Ice).
+
+- Super-effective (×2) against pure Water, Water/Flying, Water/Ground, Water/Fire, etc.
+- Type effectiveness for non-Water types follows the standard chart.
 
 ---
 

@@ -6,6 +6,69 @@ Historique des versions orienté joueur. Pour les détails techniques, voir les 
 
 ---
 
+## v2026.6.1 — 5 juin 2026 — 354 Capacités, Clonage & Mécaniques Avancées
+
+### Nouveautés
+
+- **Plus de 180 nouvelles capacités** — le roster de capacités a presque doublé, atteignant désormais **354 capacités**
+- **Clonage (Substitute)** — dépensez des PV pour créer un leurre qui absorbe les coups, les statuts et les baisses de stats. Les capacités sonores le contournent
+- **Provoc (Taunt)** — force la cible à n'utiliser que des capacités offensives pendant 3 tours ; les capacités de statut, setup et soutien sont bloquées
+- **Encore** — oblige la cible à répéter sa dernière capacité utilisée pendant plusieurs tours
+- **Entrave (Disable)** — bloque une des capacités de la cible, la rendant inutilisable pendant plusieurs tours
+- **Capacités à puissance conditionnelle** dont la force dépend de l'état du combat : Façade, Représailles, Choc Venin, Acrobatie, Force Ajoutée, Boule Élek, Gyroballe, Saumure, Essorage, Giclédo et bien d'autres
+- **Capacités basées sur le poids** : Balayage, Nœud Herbe, Tacle Lourd, Tacle Feu — la puissance varie selon la différence de poids entre l'attaquant et la cible
+- **Capacités d'inversion de stat** : Bodypress inflige des dégâts avec la Défense du lanceur au lieu de l'Attaque ; Tricherie utilise la stat d'Attaque de la cible
+- **Capacités signature et avancées** : Choc Mental, Onde Mentale, Lyophilisation (super efficace contre l'Eau quel que soit son type), Triple Axe, Saut de Pied, Coup de Pied Axe
+
+### Améliorations
+
+- Nouveaux écrans de chargement avec barre de progression et astuces de jeu qui défilent
+- Sandbox : contrôle des deux équipes en manuel, réglage des paliers Précision/Esquive, sélection des capacités via des cartes
+
+### Corrections
+
+- Les noms EN de capacités n'affichent plus les slugs internes bruts (ex: rock-slide, confuse-ray)
+- Écran noir corrigé à l'entrée en combat et prévisualisation de carte qui n'apparaissait pas
+- Clignotement de police corrigé sur les boutons du menu au premier chargement
+
+---
+
+## v2026.5.2 — 23 mai 2026 — Barrières, Capacités de charge & Hit-and-Run
+
+### Nouvelles capacités
+
+- **Protection (Reflect)** — pose une aura de Protection mobile (r3 autour du lanceur). Les attaques physiques infligent ×0.5 dégâts au lanceur et à ses alliés dans le rayon. L'aura suit le lanceur en déplacement. Dure 5 tours (8 avec Argile Lumière).
+- **Mur Lumière (Light Screen)** — identique à Protection mais pour les attaques spéciales.
+- **Casse-Brique (Brick Break)** — ×2 dégâts contre le lanceur d'une aura active, et détruit immédiatement toutes ses auras. Dégâts normaux (toujours réduits par les écrans si applicable) contre les alliés protégés qui ne sont pas le lanceur.
+- **Relais (Baton Pass)** — transfère tous les 7 paliers de stat (Attaque, Défense, Atq Spé, Déf Spé, Vitesse, Précision, Esquive) à un allié adjacent, puis remet à zéro les paliers du lanceur. Les paliers négatifs se transfèrent aussi.
+- **Tête de Masse (Skull Bash)** — charge 2 tours. Tour 1 : augmente la Défense du lanceur de +1. Tour 2 : attaque physique Normale 130 de puissance.
+- **Tranche-Ciel (Sky Attack)** — charge 2 tours. Tour 2 : attaque physique Vol 140, avec un taux de coup critique augmenté et 30% de chances de provoquer un Flinch.
+- **Tranche-Vent (Razor Wind)** — charge 2 tours. Tour 2 : attaque spéciale Normale 80 avec taux critique augmenté, frappe en Cône r3 devant le lanceur.
+- **Demi-Tour (U-turn)** — Insecte Physique 70. Frappe une cible dans r1, puis repli sur une case vide dans r4 autour du lanceur. Pas de repli si l'attaque rate ou est bloquée par Abri.
+- **Échange Volt (Volt Switch)** — Électrik Spécial 70. Même principe que Demi-Tour, sans contact, portée r2.
+- **Demi-Tour Aqua (Flip Turn)** — Eau Physique 60. Même principe que Demi-Tour, contact, portée r1.
+
+### Nouvelles mécaniques
+
+- **Auras barrières (Protection / Mur Lumière)** — contrairement aux jeux principaux, les écrans sont mobiles : l'aura suit le lanceur sur le champ de bataille. Les alliés dans un rayon r3 (distance Manhattan) bénéficient de la réduction de dégâts. Quittez le rayon et la protection cesse jusqu'au retour. Les coups critiques percent les écrans.
+- **Ciblage Hit-and-Run** — Demi-Tour, Échange Volt et Demi-Tour Aqua introduisent un flux en 2 phases : choisissez d'abord la cible, puis la case de repli (surlignée en cyan). Si aucune case libre n'est disponible, le Pokemon reste sur place.
+- **Flinch** — nouveau statut volatile. Un Pokemon qui Flinche perd son Déplacement et son Action pour ce tour, mais peut encore choisir son orientation.
+- **Indicateur d'état de charge** — l'icône ⚡ apparaît désormais de façon persistante sur la barre de PV d'un Pokemon en cours de charge, pour voir d'un coup d'œil qui se prépare à frapper.
+
+### Améliorations
+
+- Les tooltips de capacités affichent maintenant le tag "2 tours de charge" sur les 11 capacités de charge, avec la note "(instant sous Soleil)" pour Lance-Soleil.
+- Le panneau d'info affiche un badge "Charge {capacité}" quand un Pokemon est en tour de charge.
+- **ID des capacités normalisés** en kebab-case dans tout le code (aucun impact gameplay).
+- **Sandbox Studio refondu** — nouvelle interface avec un adversaire Dummy jouable, idéal pour tester les mécaniques en direct.
+
+### Distribution
+
+- **Page itch.io en ligne** — [kekel87.itch.io/pokemon-tactics](https://kekel87.itch.io/pokemon-tactics) — mise à jour automatique à chaque release.
+- GitHub Pages toujours disponible sur [kekel87.github.io/pokemon-tactics](https://kekel87.github.io/pokemon-tactics).
+
+---
+
 ## v2026.5.1 — 20 mai 2026 — Roster Gen 1 complet + Constructeur d'équipe
 
 ### Roster
