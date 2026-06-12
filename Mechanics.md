@@ -199,6 +199,89 @@ Flying-type Pokemon **are never affected by terrain** — they soar over everyth
 
 ---
 
+## Field Terrains
+
+Field terrains are zones painted on the battlefield by specific moves. Unlike weather, a terrain zone is a fixed region — it does not follow the caster after being cast.
+
+### Properties
+
+- **Shape**: diamond (Manhattan distance ≤ 3 from the cast tile), centered on the target tile at cast time.
+- **Duration**: 5 turns by default. Extends to **8 turns** if the caster holds a **Terrain Extender (Champ'Duit)**.
+- **Counter**: an on-field turn counter is displayed inside the zone.
+- Only one terrain can be active per zone — a new terrain cast in the same area replaces the previous one.
+
+### Terrain types
+
+| Terrain | Move | Type boost | Other effects |
+|---------|------|-----------|---------------|
+| **Grassy** (Champ Herbu) | Grassy Terrain | Grass ×1.3 | Heals 1/16 max HP per turn for grounded Pokemon in the zone |
+| **Electric** (Champ Électrifié) | Electric Terrain | Electric ×1.3 | Grounded Pokemon in the zone cannot fall asleep |
+| **Misty** (Champ Brumeux) | Misty Terrain | — | Grounded Pokemon in the zone are immune to status conditions and confusion; Dragon moves halved in power |
+| **Psychic** (Champ Psychique) | Psychic Terrain | Psychic ×1.3 | Grounded Pokemon in the zone cannot be hit by priority/dash moves |
+
+"Grounded" means the Pokemon is not Flying-type and not currently using a move that makes it airborne.
+
+### Terrain-reactive moves
+
+These moves change behavior when the appropriate terrain is active under the user.
+
+| Move | Terrain required | Effect when active |
+|------|----------------|--------------------|
+| **Grassy Glide** | Grassy | Gains priority (+1) |
+| **Rising Voltage** | Electric | Power doubled |
+| **Expanding Force** | Psychic | Power boosted, hits all opponents in range |
+| **Misty Explosion** | Misty | Power boosted (self-KO move) |
+| **Terrain Pulse** | Any terrain | Power doubled, changes type to match the terrain |
+| **Nature Power** | Any terrain | Becomes the terrain's matching move |
+
+### Support and healer role
+
+The terrain system introduces a dedicated **support / healer** archetype. A Pokemon that casts Grassy Terrain and equips Terrain Extender can sustain the zone for 8 turns, healing nearby allies every turn while boosting their Grass-type attacks — without acting again.
+
+---
+
+## Reaction-based moves
+
+These moves deal double (or variable) damage when a specific condition is met relative to the action clock — typically whether the user was hit since their last turn.
+
+| Move | Condition for bonus | Normal power | Bonus power |
+|------|---------------------|-------------|-------------|
+| **Avalanche** | User was hit this action cycle | 60 | 120 |
+| **Revenge** (Vendetta) | User was hit this action cycle | 60 | 120 |
+| **Assurance** | Target was already hit this action cycle | 60 | 120 |
+| **Snore** (Ronflement) | User is asleep | — | 50 (sleep-only) |
+| **Last Resort** (Dernier Recours) | All other moves used at least once | 140 | — |
+| **Echoed Voice** (Écho) | Move used on consecutive turns | 40 | +40 per chain |
+| **Round** (Chant Canon) | Ally used Round on a previous turn this round | 60 | 120 |
+| **Rage Fist** (Poing de Colère) | Accumulated hits received | 50 | +50 per hit |
+| **Retaliate** (Vengeance) | An ally fainted last turn | 70 | 140 |
+| **Stomping Tantrum** (Trépignement) | Last move failed or missed | 75 | 150 |
+| **Burning Jealousy** (Feu Envieux) | Target raised a stat this turn | 70 | Burns on hit |
+| **Alluring Voice** (Voix Envoûtante) | Target raised a stat this turn | 80 | Confuses on hit |
+| **Charge** (Chargeur) | — | — | Next Electric move ×2 |
+
+**Beat Up** (Baston) deals one hit per conscious ally in the team, each using that ally's base Attack.
+
+---
+
+## Healing moves
+
+| Move | Effect |
+|------|--------|
+| **Soft-Boiled** (E-Coque) | Restores 50% of the user's max HP |
+| **Slack Off** (Paresse) | Restores 50% of the user's max HP |
+| **Wish** (Vœu) | At end of next turn, restores 50% of the user's max HP to whoever occupies the tile |
+| **Life Dew** (Fontaine de Vie) | Restores 25% HP to the user and adjacent allies |
+| **Heal Pulse** (Vibra Soin) | Restores 50% HP to one target within r2 (can target allies) |
+| **Aromatherapy** (Aromathérapie) | Cures the user and all allies of any major status condition |
+| **Ingrain** (Racines) | User takes root: +1/16 HP per turn, but cannot move voluntarily |
+| **Aqua Ring** (Anneau Hydro) | User gains a water veil: +1/16 HP per turn |
+| **Strength Sap** (Vole-Force) | Restores HP equal to the target's Attack stat, then lowers target's Attack by 1 |
+| **Dream Eater** (Dévorêve) | Deals damage to a sleeping target; user recovers 50% of damage dealt |
+| **Pollen Puff** (Boule Pollen) | Heals an ally for 50% HP; deals damage to an enemy |
+
+---
+
 ## Dash attacks
 
 Priority moves from the mainline games (Quick Attack, Mach Punch...) become **Dash attacks** in Pokemon Tactics.
@@ -497,6 +580,7 @@ Each Pokemon can hold one item (22 available). Selected and equipped in the Team
 | **Light Ball** (Ballon Lumineux) | ×2 damage — **Pikachu only** |
 | **Heavy-Duty Boots** (Bottes Glissantes) | Immune to terrain entry effects |
 | **Eviolite** | ×1.5 Defense and Sp. Defense — NFE (not fully evolved) Pokemon only |
+| **Terrain Extender** (Champ'Duit) | Field terrain set by the holder lasts 8 turns instead of 5 |
 
 ---
 

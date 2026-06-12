@@ -6,6 +6,29 @@ Player-focused version history. For technical details, see the GitHub Releases.
 
 ---
 
+## v2026.6.2 — June 12, 2026 — Field Terrains, Healing Moves & Reaction Moves
+
+### What's New
+
+- **New field terrain system**: certain moves now paint a terrain zone (radius 3 diamond) that stays in place while the caster moves. Standing in a zone changes how moves behave — boosts, healing, status immunity, and a dash-blocking barrier.
+- **4 terrain-setting moves**: Grassy Terrain (Champ Herbu), Electric Terrain (Champ Électrifié), Misty Terrain (Champ Brumeux), Psychic Terrain (Champ Psychique).
+  - *Grassy*: heals 1/16 HP/turn + Grass-type moves boosted
+  - *Electric*: sleep immunity + Electric-type moves boosted
+  - *Misty*: status and confusion protection + Dragon moves halved
+  - *Psychic*: blocks dash moves + Psychic-type moves boosted
+- **6 terrain-reactive moves**: Grassy Glide (Gliss'Herbe), Rising Voltage (Monte-Tension), Expanding Force (Vaste Pouvoir), Misty Explosion (Explo-Brume), Terrain Pulse (Champlification), Nature Power (Force Nature).
+- **11 healing moves** (new support/healer role): Soft-Boiled (E-Coque), Slack Off (Paresse), Ingrain (Racines), Aqua Ring (Anneau Hydro), Heal Pulse (Vibra Soin), Life Dew (Fontaine de Vie), Wish (Vœu), Aromatherapy (Aromathérapie), Strength Sap (Vole-Force), Dream Eater (Dévorêve), Pollen Puff (Boule Pollen).
+- **17 reaction-based moves** (damage scales with recent battle events): Avalanche, Revenge (Vendetta), Assurance, Alluring Voice (Voix Envoûtante), Burning Jealousy (Feu Envieux), Echoed Voice (Écho), Round (Chant Canon), Rage Fist (Poing de Colère), Retaliate (Vengeance), Stomping Tantrum (Trépignement), Snore (Ronflement), Last Resort (Dernier Recours), Charge (Chargeur), Beat Up (Baston), Grass/Fire/Water Pledge (Aire d'Herbe / Aire de Feu / Aire d'Eau).
+- **Held item Terrain Extender (Champ'Duit)**: extends field terrain duration from 5 to 8 turns.
+- **2 new moves**: Beat Up (Baston), Mud Bomb (Boue-Bombe).
+
+### Improvements
+
+- Sleeping Pokemon that know a sleep-only move (Snore / Ronflement) now get a restricted turn instead of being fully skipped.
+- Terrain zones display a colored outline, glow effect, and an on-field turn counter.
+
+---
+
 ## v2026.6.1 — June 5, 2026 — 354 Moves, Substitute & Advanced Mechanics
 
 ### What's New

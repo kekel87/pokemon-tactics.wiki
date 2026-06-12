@@ -199,6 +199,89 @@ Les Pokemon de type Vol **ne sont jamais affectés par les terrains** — ils su
 
 ---
 
+## Champs de terrain
+
+Les champs de terrain sont des zones peintes sur le champ de bataille par certaines capacités. Contrairement à la météo, une zone de terrain est fixe — elle ne suit pas le lanceur après son activation.
+
+### Propriétés
+
+- **Forme** : diamant (distance Manhattan ≤ 3 depuis la case ciblée), centré sur la case ciblée au moment du lancer.
+- **Durée** : 5 tours par défaut. Prolongée à **8 tours** si le lanceur porte un **Champ'Duit (Terrain Extender)**.
+- **Compteur** : un compteur de tours est affiché à l'intérieur de la zone sur le terrain.
+- Un seul terrain peut être actif dans une zone — un nouveau terrain lancé au même endroit remplace le précédent.
+
+### Types de terrain
+
+| Terrain | Capacité | Boost type | Autres effets |
+|---------|----------|-----------|---------------|
+| **Champ Herbu** | Champ Herbu | Plante ×1.3 | +1/16 PV max/tour pour les Pokemon au sol dans la zone |
+| **Champ Électrifié** | Champ Électrifié | Électrik ×1.3 | Les Pokemon au sol dans la zone ne peuvent pas s'endormir |
+| **Champ Brumeux** | Champ Brumeux | — | Les Pokemon au sol dans la zone sont immunisés aux statuts et à la confusion ; capacités Dragon divisées par 2 |
+| **Champ Psychique** | Champ Psychique | Psy ×1.3 | Les Pokemon au sol dans la zone ne peuvent pas être touchés par des attaques Dash ou à priorité |
+
+"Au sol" signifie que le Pokemon n'est pas de type Vol et n'est pas en phase d'envol.
+
+### Capacités réactives au terrain
+
+Ces capacités changent de comportement quand le terrain approprié est actif sous le lanceur.
+
+| Capacité | Terrain requis | Effet si actif |
+|----------|--------------|----------------|
+| **Gliss'Herbe** | Herbu | Gagne la priorité (+1) |
+| **Monte-Tension** | Électrifié | Puissance doublée |
+| **Vaste Pouvoir** | Psychique | Puissance boostée, touche tous les adversaires à portée |
+| **Explo-Brume** | Brumeux | Puissance boostée (capacité suicidaire) |
+| **Champlification** | Tout terrain | Puissance doublée, change de type selon le terrain |
+| **Force Nature** | Tout terrain | Devient la capacité correspondant au terrain actif |
+
+### Rôle support / healer
+
+Le système de terrain introduit un archétype **support / healer** dédié. Un Pokemon qui lance Champ Herbu et équipe un Champ'Duit peut maintenir la zone pendant 8 tours, soignant ses alliés proches à chaque tour et boostant leurs capacités Plante — sans avoir à agir à nouveau.
+
+---
+
+## Capacités à déclencheur réactif
+
+Ces capacités infligent des dégâts doublés (ou variables) quand une condition est remplie par rapport à l'horloge d'actions — typiquement si le lanceur a été touché depuis son dernier tour.
+
+| Capacité | Condition bonus | Puissance normale | Puissance bonus |
+|----------|----------------|------------------|----------------|
+| **Avalanche** | Lanceur touché lors de ce cycle d'actions | 60 | 120 |
+| **Vendetta** | Lanceur touché lors de ce cycle d'actions | 60 | 120 |
+| **Assurance** | Cible déjà touchée lors de ce cycle d'actions | 60 | 120 |
+| **Ronflement** | Lanceur est endormi | — | 50 (sommeil uniquement) |
+| **Dernier Recours** | Toutes les autres capacités utilisées au moins une fois | 140 | — |
+| **Écho** | Capacité utilisée sur des tours consécutifs | 40 | +40 par chaîne |
+| **Chant Canon** | Un allié a utilisé Chant Canon un tour précédent ce round | 60 | 120 |
+| **Poing de Colère** | Coups reçus cumulés | 50 | +50 par coup |
+| **Vengeance** | Un allié est tombé au tour précédent | 70 | 140 |
+| **Trépignement** | La dernière capacité a échoué ou raté | 75 | 150 |
+| **Feu Envieux** | La cible a augmenté une stat ce tour | 70 | Brûlure au contact |
+| **Voix Envoûtante** | La cible a augmenté une stat ce tour | 80 | Confusion au contact |
+| **Chargeur** | — | — | Prochaine capacité Électrik ×2 |
+
+**Baston** inflige un coup par allié conscient dans l'équipe, chacun utilisant la stat Attaque de base de cet allié.
+
+---
+
+## Capacités de soin
+
+| Capacité | Effet |
+|----------|-------|
+| **E-Coque** | Restaure 50% des PV max du lanceur |
+| **Paresse** | Restaure 50% des PV max du lanceur |
+| **Vœu** | À la fin du tour suivant, restaure 50% des PV max du lanceur à celui qui occupe la case |
+| **Fontaine de Vie** | Restaure 25% des PV au lanceur et aux alliés adjacents |
+| **Vibra Soin** | Restaure 50% des PV à une cible dans r2 (peut cibler les alliés) |
+| **Aromathérapie** | Soigne le lanceur et tous ses alliés de tout statut majeur |
+| **Racines** | Le lanceur prend racine : +1/16 PV/tour, mais ne peut plus se déplacer volontairement |
+| **Anneau Hydro** | Le lanceur gagne une aura aqueuse : +1/16 PV/tour |
+| **Vole-Force** | Restaure des PV égaux à la stat Attaque de la cible, puis abaisse son Attaque de 1 |
+| **Dévorêve** | Inflige des dégâts à une cible endormie ; le lanceur récupère 50% des dégâts infligés |
+| **Boule Pollen** | Soigne un allié pour 50% de ses PV ; inflige des dégâts à un ennemi |
+
+---
+
 ## Attaques Dash
 
 Les attaques à priorité des jeux Pokemon (Vive-Attaque, Mach Punch...) deviennent des **attaques Dash** dans Pokemon Tactics.
@@ -497,6 +580,7 @@ Chaque Pokemon peut porter un objet tenu (22 disponibles), configuré dans le Co
 | **Ballon Lumineux** | ×2 dégâts — **Pikachu uniquement** |
 | **Bottes Glissantes** | Immunité aux effets de terrain à l'entrée |
 | **Éviolite** | ×1.5 Déf et DéfSpé — Pokemon non-évolués uniquement |
+| **Champ'Duit (Terrain Extender)** | Le champ de terrain posé par le porteur dure 8 tours au lieu de 5 |
 
 ---
 

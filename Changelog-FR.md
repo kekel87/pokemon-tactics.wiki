@@ -6,6 +6,29 @@ Historique des versions orienté joueur. Pour les détails techniques, voir les 
 
 ---
 
+## v2026.6.2 — 12 juin 2026 — Champs de Terrain, Capacités de Soin & Capacités Réactives
+
+### Nouveautés
+
+- **Nouveau système de champs de terrain** : certaines capacités peignent une zone de terrain (diamant de rayon 3) qui reste sur place pendant que le lanceur se déplace. Se trouver dans la zone modifie le comportement des capacités — boosts, soin, immunités aux statuts et barrière anti-dash.
+- **4 capacités poseurs de champ** : Champ Herbu, Champ Électrifié, Champ Brumeux, Champ Psychique.
+  - *Herbu* : +1/16 PV/tour + boost capacités Plante
+  - *Électrifié* : immunité Sommeil + boost capacités Électrik
+  - *Brumeux* : protection statuts et confusion + dégâts Dragon divisés par 2
+  - *Psychique* : bloque les attaques Dash + boost capacités Psy
+- **6 capacités réactives au champ** : Gliss'Herbe, Monte-Tension, Vaste Pouvoir, Explo-Brume, Champlification, Force Nature.
+- **11 capacités de soin** (nouveau rôle support/healer) : E-Coque, Paresse, Racines, Anneau Hydro, Vibra Soin, Fontaine de Vie, Vœu, Aromathérapie, Vole-Force, Dévorêve, Boule Pollen.
+- **17 capacités à déclencheur réactif** (dégâts dépendant d'événements récents) : Avalanche, Vendetta, Assurance, Voix Envoûtante, Feu Envieux, Écho, Chant Canon, Poing de Colère, Vengeance, Trépignement, Ronflement, Dernier Recours, Chargeur, Baston, Aire d'Herbe / Aire de Feu / Aire d'Eau.
+- **Objet tenu Champ'Duit (Terrain Extender)** : étend la durée d'un champ de terrain de 5 à 8 tours.
+- **2 nouvelles capacités** : Baston, Boue-Bombe.
+
+### Améliorations
+
+- Les Pokemon Endormis qui connaissent une capacité utilisable uniquement en sommeil (Ronflement) reçoivent désormais un tour restreint au lieu d'être complètement sautés.
+- Les zones de champ de terrain affichent un contour coloré, un effet de lueur et un compteur de tours visible sur le terrain.
+
+---
+
 ## v2026.6.1 — 5 juin 2026 — 354 Capacités, Clonage & Mécaniques Avancées
 
 ### Nouveautés
