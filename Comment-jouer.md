@@ -199,18 +199,28 @@ Les Pokemon K.O. laissent leur corps sur la case — vous pouvez les traverser m
 
 ---
 
+## Rendu isométrique 3D
+
+Depuis la v2026.6.3, le combat tourne sur un moteur 3D Babylon.js :
+
+- **Fenêtre plein écran** — le jeu remplit toute la fenêtre du navigateur et s'adapte à toutes les résolutions (bureau et mobile).
+- **Terrain isométrique 3D** — les cases sont extrudées en trois dimensions. Faire pivoter la caméra révèle les unités et cases masquées par le relief.
+- **Silhouettes X-ray** — vos Pokemon restent visibles sous forme de contour coloré même derrière un mur ou un terrain en hauteur. Vous savez toujours où se trouve votre équipe.
+- **Rotation de caméra** — appuyez sur **← / →** pour faire pivoter la vue par paliers de 90°. Utilisez les quatre angles pour planifier vos actions en tenant compte du relief.
+
+---
+
 ## Contrôles
 
 | Entrée | Action |
 |--------|--------|
 | **Clic gauche** (case) | Sélectionner un Pokemon / Se déplacer / Confirmer une cible |
-| **Clic droit** | Annuler / Retour |
-| **Molette souris** | Zoom avant/arrière (3 niveaux) |
-| **+/-** | Zoom avant/arrière |
-| **Espace** | Fin de tour (choisir une direction et passer) |
-| **C** | Recentrer la caméra sur le Pokemon actif |
-| **Flèches directionnelles** | Déplacer la caméra |
-| **Alt + clic** | Sélectionner une case en dessous (utile sur terrain en hauteur) |
+| **Clic droit** ou **Échap** | Annuler / Retour |
+| **Flèches ← / →** | Faire pivoter la caméra de 90° (pour voir autour du relief) |
+| **Molette souris** | Zoom avant/arrière |
+| **Clic + glisser** | Déplacer la caméra |
+| **H** | Changer le style du curseur |
+| **Espace / Entrée** | Fin de tour (choisir une direction et passer) |
 
 ### Déroulement d'une attaque
 

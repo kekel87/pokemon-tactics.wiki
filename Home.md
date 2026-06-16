@@ -32,4 +32,4 @@ Compose a team of 6 Pokemon: pick the species, ability, held item, nature, four 
 
 Pokemon Tactics is a **fan game** made for fun and experimentation. It is **not affiliated with Nintendo, Game Freak, or The Pokemon Company**. All Pokemon names, types, and stats belong to their respective owners.
 
-Built with TypeScript, Phaser 4, and a lot of love for tactical RPGs.
+Built with TypeScript, Babylon.js 8, and a lot of love for tactical RPGs.

@@ -6,6 +6,16 @@ Player-focused version history. For technical details, see the GitHub Releases.
 
 ---
 
+## v2026.6.3 — June 16, 2026 — Babylon.js Renderer & Camera Rotation
+
+### What's New
+
+- **New Babylon.js rendering engine** — the battle now runs on a full 3D isometric engine (Babylon.js 8). Pokemon sprites are 2D-HD billboards placed on extruded 3D terrain, giving a crisper and more readable picture than the previous flat renderer. Units behind elevated terrain stay visible as a coloured silhouette (X-ray effect) so you never lose track of your team.
+- **Camera rotation** — press **← / →** to rotate the view by 90° steps. Use all four angles to look around hills, pillars, and other terrain features that would otherwise block your view.
+- **Full-window display** — the game now fills the entire browser window and adapts automatically to any screen size, on desktop and mobile alike.
+
+---
+
 ## v2026.6.2 — June 12, 2026 — Field Terrains, Healing Moves & Reaction Moves
 
 ### What's New

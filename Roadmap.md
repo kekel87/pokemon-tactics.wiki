@@ -38,7 +38,7 @@ The full battle system is up and running:
 - **Damage preview** before confirming attacks
 - **Battle animations** (contact, ranged, charge)
 - **Battle log**
-- **Zoom and camera pan**
+- **Zoom and camera rotation** — press ← / → to snap the view by 90°; scroll to zoom
 
 ---
 
@@ -52,10 +52,6 @@ The current focus is completing Phase 4 (full Pokemon gameplay depth):
 ---
 
 ## What's coming next
-
-### Phase 5 — Babylon.js renderer (deferred after Phase 7)
-
-A full visual overhaul replacing the current Phaser 4 isometric renderer with Babylon.js 2D-HD (sprites on 3D extruded terrain, style Tactics Ogre PSP / Triangle Strategy). Deferred until after online multiplayer is shipped.
 
 ### Phase 7 — Online multiplayer
 
@@ -82,7 +78,6 @@ A full visual overhaul replacing the current Phaser 4 isometric renderer with Ba
 - **Scaled sprites** based on Pokemon size
 - **Sound effects and music**
 - **Visual effects** (particles, shadows, lighting)
-- **Camera rotation** (4 angles)
 - **Auto-save**
 - **Tooltips** for type matchups on hover
 
@@ -95,4 +90,4 @@ A full visual overhaul replacing the current Phaser 4 isometric renderer with Ba
 - **Story / Adventure mode**
 - **Alternative victory conditions** (capture the flag, king of the hill, etc.)
 - **Draft and ban phase** for competitive play
-- **3D Pokemon models** (post-Babylon renderer)
+- **3D Pokemon models**

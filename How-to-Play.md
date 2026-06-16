@@ -199,18 +199,28 @@ Knocked-out Pokemon leave their body on the tile — you can pass through it but
 
 ---
 
+## 3D isometric renderer
+
+Since v2026.6.3 the battle runs on a Babylon.js 3D engine:
+
+- **Full-window display** — the game fills your entire browser window and adapts to any screen size (desktop and mobile).
+- **3D isometric terrain** — tiles are extruded in three dimensions. Rotating the camera reveals units and tiles that would otherwise be hidden behind elevated terrain.
+- **X-ray silhouettes** — your units remain visible as a coloured outline even when standing behind a wall or a raised tile. You always know where your team is.
+- **Camera rotation** — press **← / →** to snap the view by 90°. Use all four angles to plan your tactics around terrain relief.
+
+---
+
 ## Controls
 
 | Input | Action |
 |-------|--------|
 | **Left click** (tile) | Select a Pokemon / Move / Confirm a target |
-| **Right click** | Cancel / Back |
-| **Mouse wheel** | Zoom in/out (3 levels) |
-| **+/-** | Zoom in/out |
-| **Space** | End turn (choose facing and pass) |
-| **C** | Re-center camera on the active Pokemon |
-| **Arrow keys** | Pan the camera |
-| **Alt + click** | Select a tile underneath (useful on elevated terrain) |
+| **Right click** or **Escape** | Cancel / Back |
+| **Arrow keys ← / →** | Rotate the camera 90° (to see around relief) |
+| **Mouse wheel** | Zoom in/out |
+| **Click + drag** | Pan the camera |
+| **H** | Cycle the cursor style |
+| **Space / Enter** | End turn (choose facing and pass) |
 
 ### How to use a move
 

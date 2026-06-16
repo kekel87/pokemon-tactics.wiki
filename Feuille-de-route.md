@@ -38,7 +38,7 @@ Le système de combat complet est fonctionnel :
 - **Prévisualisation des dégâts** avant confirmation
 - **Animations de combat** (contact, distance, charge)
 - **Journal de combat**
-- **Zoom et panoramique** de la caméra
+- **Zoom et rotation de caméra** — appuyez sur ← / → pour faire pivoter la vue par paliers de 90° ; molette pour zoomer
 
 ---
 
@@ -52,10 +52,6 @@ L'objectif actuel est de compléter la Phase 4 (gameplay Pokemon complet) :
 ---
 
 ## Ce qui arrive ensuite
-
-### Phase 5 — Renderer Babylon.js (reporté après Phase 7)
-
-Refonte visuelle complète remplaçant le renderer isométrique Phaser 4 par Babylon.js 2D-HD (sprites sur terrain 3D extrudé, style Tactics Ogre PSP / Triangle Strategy). Reporté après la livraison du multijoueur en ligne.
 
 ### Phase 7 — Multijoueur en ligne
 
@@ -82,7 +78,6 @@ Refonte visuelle complète remplaçant le renderer isométrique Phaser 4 par Bab
 - **Sprites mis à l'échelle** selon la taille du Pokemon
 - **Effets sonores et musique**
 - **Effets visuels** (particules, ombres, lumières)
-- **Rotation de caméra** (4 angles)
 - **Sauvegarde automatique**
 - **Tooltips** tableau des types au survol
 
@@ -95,4 +90,4 @@ Refonte visuelle complète remplaçant le renderer isométrique Phaser 4 par Bab
 - **Mode histoire / Aventure**
 - **Conditions de victoire alternatives** (capture de drapeau, roi de la colline, etc.)
 - **Phase de draft et de ban** pour le jeu compétitif
-- **Modèles 3D Pokemon** (post-renderer Babylon)
+- **Modèles 3D Pokemon**

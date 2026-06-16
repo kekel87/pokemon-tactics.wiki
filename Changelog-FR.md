@@ -6,6 +6,16 @@ Historique des versions orienté joueur. Pour les détails techniques, voir les 
 
 ---
 
+## v2026.6.3 — 16 juin 2026 — Renderer Babylon.js & Rotation de caméra
+
+### Nouveautés
+
+- **Nouveau moteur de rendu Babylon.js** — le combat tourne désormais sur un moteur 3D isométrique complet (Babylon.js 8). Les sprites Pokemon sont des billboards 2D-HD posés sur un terrain 3D extrudé, pour une image plus nette et lisible qu'avec l'ancien renderer plat. Les unités cachées derrière un terrain en hauteur restent visibles sous forme de contour coloré (effet X-ray), afin de ne jamais perdre de vue votre équipe.
+- **Rotation de caméra** — appuyez sur **← / →** pour faire pivoter la vue par paliers de 90°. Utilisez les quatre angles pour voir autour des collines, piliers et autres reliefs qui bloqueraient la vue.
+- **Affichage plein écran** — le jeu remplit désormais toute la fenêtre du navigateur et s'adapte automatiquement à toutes les résolutions, sur bureau comme sur mobile.
+
+---
+
 ## v2026.6.2 — 12 juin 2026 — Champs de Terrain, Capacités de Soin & Capacités Réactives
 
 ### Nouveautés

@@ -32,4 +32,4 @@ Composez une équipe de 6 Pokemon : choisissez l'espèce, le talent, l'objet ten
 
 Pokemon Tactics est un **fan game** créé pour le plaisir et l'expérimentation. Il n'est **pas affilié à Nintendo, Game Freak ou The Pokemon Company**. Tous les noms, types et stats Pokemon appartiennent à leurs propriétaires respectifs.
 
-Construit avec TypeScript, Phaser 4 et beaucoup d'amour pour les tactical RPGs.
+Construit avec TypeScript, Babylon.js 8 et beaucoup d'amour pour les tactical RPGs.
