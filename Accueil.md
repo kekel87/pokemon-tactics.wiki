@@ -4,7 +4,7 @@
 
 **Un jeu de combat tactique qui mêle Pokemon et Final Fantasy Tactics Advance.**
 
-Pokemon Tactics est un projet fan-made, non commercial, qui transpose les combats Pokemon sur une grille tactique isométrique. Composez votre équipe parmi 81 Pokemon Gen 1 (évolutions finales + légendaires), positionnez-les sur le champ de bataille et écrasez vos adversaires avec des attaques de zone, des statuts, la météo, la gestion de la hauteur et un positionnement soigné — avec le feu ami activé.
+Pokemon Tactics est un projet fan-made, non commercial, qui transpose les combats Pokemon sur une grille tactique isométrique. Composez votre équipe parmi les 150 Pokemon Gen 1 (roster complet : pré-évolutions, évolutions finales et légendaires — Métamorph exclu), positionnez-les sur le champ de bataille et écrasez vos adversaires avec des attaques de zone, des statuts, la météo, la gestion de la hauteur et un positionnement soigné — avec le feu ami activé.
 
 **[Jouer sur itch.io](https://kekel87.itch.io/pokemon-tactics)** | **[Jouer sur GitHub Pages](https://kekel87.github.io/pokemon-tactics/)** — également disponible en local hot-seat (1v1 jusqu'à 12 joueurs) avec des adversaires IA.
 

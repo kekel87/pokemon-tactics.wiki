@@ -519,7 +519,7 @@ Every Pokemon has one passive ability. A summary of notable effects:
 | **Shield Dust** (Suintement) | Blocks secondary effects of enemy moves |
 | **Sand Veil** (Voile Sable) | +20% evasion in Sandstorm (×0.8 on opposing accuracy) |
 
-52 abilities are implemented. Each Pokemon carries exactly one.
+95 abilities are implemented. Each Pokemon carries exactly one. See the [expanded abilities section](#abilities-expanded) below for the full list of additions in v2026.6.4.
 
 ---
 
@@ -554,7 +554,7 @@ A Pokemon with 32 SP in Speed and 32 SP in Attack has used 64 out of 66 total SP
 
 ## Held items
 
-Each Pokemon can hold one item (22 available). Selected and equipped in the Team Builder.
+Each Pokemon can hold one item (**92 available**). Selected and equipped in the Team Builder. See the [expanded held items section](#held-items-expanded) below for the full item families added in v2026.6.4.
 
 | Item | Effect |
 |------|--------|
@@ -581,6 +581,247 @@ Each Pokemon can hold one item (22 available). Selected and equipped in the Team
 | **Heavy-Duty Boots** (Bottes Glissantes) | Immune to terrain entry effects |
 | **Eviolite** | ×1.5 Defense and Sp. Defense — NFE (not fully evolved) Pokemon only |
 | **Terrain Extender** (Champ'Duit) | Field terrain set by the holder lasts 8 turns instead of 5 |
+
+---
+
+## Ground traps
+
+Ground traps are placed one tile at a time. They are permanent until removed and trigger automatically when an enemy steps onto a trapped tile (not an ally). Multiple trap types stack independently.
+
+### Trap types
+
+| Move | Effect on entry | Layers |
+|------|----------------|--------|
+| **Spikes** (Picots) | 1/8 max HP (layer 1), 1/6 (layer 2), 1/4 (layer 3) | Up to 3 |
+| **Stealth Rock** (Pièges de Roc) | Damage scaled to Rock type effectiveness vs. the entering Pokemon (×0.5 to ×2) | 1 |
+| **Toxic Spikes** (Pics Toxik) | Poison (1 layer) or badly poisoned (2 layers) | Up to 2 |
+| **Sticky Web** (Toile Gluante) | −1 Speed stage | 1 |
+
+### Trap removal
+
+- **Rapid Spin** (Tour Rapide) — clears all traps on tiles adjacent to the user (radius 1).
+- **Defog** (Anti-Brume) — clears all traps in a wider area centered on the target tile.
+
+Flying-type Pokemon are immune to all ground traps.
+
+---
+
+## Distorsion (Trick Room)
+
+Distorsion creates a **static diamond zone** (Manhattan radius 3) for **5 turns of the caster's clock**. A ghost timer keeps ticking even if the caster faints.
+
+### Effect inside the zone
+
+Action order is **reversed** within the zone: instead of acting in descending Speed order, Pokemon act in *ascending* Speed order — the slowest Pokemon acts first. The CT gain of a Pokemon inside the zone is recalculated as `max(1, 160 − baseSpeed)` per tick, effectively flipping their position in the timeline.
+
+### Tactical notes
+
+- Pokemon on the edge of the zone can step in or out to control whether they benefit from the reversal.
+- Slow, high-bulk Pokemon gain a major advantage inside the zone.
+- The effect ends when the zone's timer expires, not when the caster acts again.
+
+---
+
+## Delayed and countdown moves
+
+These moves do not deal damage immediately — their effect triggers after a set number of turns.
+
+### Prescience (Future Sight)
+
+- **Target**: a tile within range 4 (ground target).
+- **Delay**: 2 turns of the caster's clock.
+- **On landing**: AoE hit on the targeted tile and all tiles within radius 1.
+- The **offense stats** (Sp. Attack, relevant boosts) are locked in at cast time. The **defense stats** of the target are recalculated fresh at landing.
+
+### Requiem (Perish Song)
+
+- **Effect**: attaches a 3-turn countdown to every Pokemon within the caster's **mobile aura** (radius 2). The aura follows the caster.
+- Any Pokemon whose countdown reaches **0** is immediately KO'd — allies, enemies, and the caster alike.
+- A badge in the info panel shows each affected Pokemon's remaining turns.
+- Leaving the aura does not cancel the countdown once applied.
+
+### Coup d'Main (Helping Hand)
+
+- Grants an adjacent ally a **×1.5 boost** on their very next offensive move.
+- The boost is a one-time volatile that is consumed when the ally attacks.
+- Shown as a badge in the info panel.
+
+### Instant HP-swap moves
+
+| Move | Effect |
+|------|--------|
+| **Balance (Pain Split)** | Averages HP between caster and target instantly |
+| **Effort (Endeavor)** | Sets the target's HP to the caster's HP — only if the target has more HP |
+
+Both are blocked by Protect.
+
+---
+
+## Control moves
+
+These moves restrict what one or more targets can do in future turns without dealing damage directly.
+
+### Possessif (Imprison)
+
+The caster locks their known moves for enemies. While the caster is active:
+- **Enemies cannot use any move that the caster also knows.**
+- The restriction is checked move-by-move: if an enemy knows one of the caster's moves, that specific move is blocked.
+- The effect ends immediately if the caster faints.
+
+### Dissonance Psy (Psychic Noise)
+
+- **Type / Category**: Psychic / Special — Power 75 — Cone pattern.
+- **Sound move**: bypasses Substitute.
+- On hit: applies a **2-turn Heal Block** to each target.
+  - While blocked, targets cannot use healing moves (Soft-Boiled, Wish, etc.).
+  - Incoming heals (Heal Pulse, Pollen Puff) are also blocked.
+  - Drain damage still applies normally, but the HP recovery is suppressed.
+  - Gradual healing (Ingrain, Aqua Ring, Leftovers) is suspended during the block.
+
+### Dépit (Spite)
+
+- Applies a **one-time CT penalty of 350** to the target's next action.
+- The penalty is paid when the target's next turn begins — their move costs 350 more CT than normal.
+- Blocked by Substitute.
+
+---
+
+## Held items (expanded)
+
+The full item catalogue now contains **92 items**. Key item families beyond the base set:
+
+### Type-boosting items (18)
+
+Each elemental plate or incense grants **×1.2** to the matching move type.
+
+### Anti-type Berries (18)
+
+One Berry per type. When the holder is hit by a **super-effective move** of that type, the damage is halved. Consumed on activation.
+
+### Pinch Berries (4)
+
+Raise a stat by **+1 stage** when the holder's HP drops to 25% or below.
+
+| Berry | Stat |
+|-------|------|
+| **Salac Berry** (Baie Salace) | Speed |
+| **Petaya Berry** | Sp. Atk |
+| **Liechi Berry** | Attack |
+| **Apicot Berry** | Sp. Def |
+
+### Reaction items (4)
+
+Raise a stat by **+1** when the holder is hit by a move of the triggering type. Consumed on activation.
+
+| Item | Trigger type | Stat raised |
+|------|-------------|------------|
+| **Absorb Bulb** (Bulbe) | Water | Sp. Attack |
+| **Cell Battery** (Pile) | Electric | Attack |
+| **Snowball** (Boule de Neige) | Ice | Attack |
+| **Luminous Moss** (Lichen Lumineux) | Water | Sp. Defense |
+
+### Weather rocks (3)
+
+Extend the associated weather from **5 to 8 turns** when set by the holder.
+
+| Item | Weather |
+|------|---------|
+| **Damp Rock** (Roche Humide) | Rain |
+| **Smooth Rock** (Roche Lisse) | Sandstorm |
+| **Icy Rock** (Roche Glace) | Snow |
+
+Heat Rock (already in the base set) extends Sun. Together the four rocks cover all weather types.
+
+### Terrain seeds (4)
+
+Raise a stat by **+1** at the end of the turn the holder enters the matching terrain. Consumed on activation.
+
+| Item | Terrain | Stat |
+|------|---------|------|
+| **Electric Seed** (Graine Électrik) | Electric | Defense |
+| **Grassy Seed** (Graine Herbe) | Grassy | Defense |
+| **Psychic Seed** (Graine Psychique) | Psychic | Sp. Defense |
+| **Misty Seed** (Graine Brume) | Misty | Sp. Defense |
+
+### Accuracy and evasion items
+
+| Item | Effect |
+|------|--------|
+| **Wide Lens** (Loupe) | +10% accuracy on all the holder's moves |
+| **Zoom Lens** (Lentille Zoom) | +20% accuracy when the holder acts after the target |
+| **Bright Powder** (Poudre Claire) | ×0.9 accuracy on all attacks targeting the holder |
+| **Lax Incense** (Encens Doux) | ×0.9 accuracy on all attacks targeting the holder |
+
+### Flinch items
+
+| Item | Effect |
+|------|--------|
+| **King's Rock** (Roche Royale) | +10% flinch chance added to any offensive move without a built-in flinch |
+| **Razor Fang** (Croc Rasoir) | Same as King's Rock (different flavor) |
+
+The flinch bonus does **not** stack with moves that already have a flinch chance.
+
+---
+
+## Abilities (expanded)
+
+**95 abilities** are now in the game. The table below lists notable additions from v2026.6.4 alongside the existing entries.
+
+### Tier A abilities (new)
+
+| Ability | Effect |
+|---------|--------|
+| **Hustle** (Téméraire) | ×1.5 Attack, ×0.8 accuracy on physical moves |
+| **Rivalry** (Rivalité) | ×1.25 damage vs same-gender targets; ×0.75 vs opposite gender |
+| **Tinted Lens** (Lentiteintée) | Not-very-effective moves deal normal damage (×1 instead of ×0.5 or ×0.25) |
+| **Regenerator** (Régé-Force) | Restores 1/3 max HP at end of the turn the holder is replaced or faints |
+| **Sniper** | Critical hits deal ×2.25 instead of ×1.5 |
+| **Anger Point** (Colérique) | Raises Attack to +6 when the holder is critically hit |
+| **Defiant** (Acharné) | +2 Attack when any of the holder's stats is lowered by an opponent |
+| **Competitive** (Battant) | +2 Sp. Attack when any of the holder's stats is lowered by an opponent |
+| **Oblivious** (Inconscient) | Immune to Attract and Taunt |
+| **Scrappy** (Querelleur) | Normal and Fighting moves hit Ghost types normally |
+| **Skill Link** (Multi-Coups) | Multi-hit moves always hit the maximum number of times |
+
+### Tier B abilities (new)
+
+| Ability | Effect |
+|---------|--------|
+| **Immunity** (Vaccin) | Cannot be poisoned |
+| **Sand Spit** (Baigne Sable) | Summons Sandstorm when the holder is hit |
+| **Snow Cloak** (Rideau Neige) | +20% evasion in Snow |
+| **Rattled** (Phobique) | +1 Speed when hit by a Bug, Ghost, or Dark move |
+| **Shed Skin** (Mue) | 30% chance to cure any major status condition at end of turn |
+| **Hydration** | Cures any major status condition at end of turn if Rain is active |
+| **Water Compaction** (Cuvette) | +2 Defense when hit by a Water move |
+| **Ice Body** (Corps Gel) | Restores 1/16 max HP per turn in Snow |
+| **Filter** (Écaille Spéciale) | Super-effective moves deal ×0.75 damage instead of full |
+| **Drought** (Sécheresse) | Summons Sun when entering battle |
+
+### Tier C abilities (new)
+
+| Ability | Effect |
+|---------|--------|
+| **Overgrow** (Engrais) | ×1.5 to Grass moves when HP ≤ 1/3 |
+| **Blaze** (Brasier) | ×1.5 to Fire moves when HP ≤ 1/3 |
+| **Torrent** | ×1.5 to Water moves when HP ≤ 1/3 |
+| **Swarm** (Essaim) | ×1.5 to Bug moves when HP ≤ 1/3 |
+| **Solar Power** (Force Soleil) | ×1.5 Sp. Attack in Sun; loses 1/8 HP per turn in Sun |
+| **Sand Force** (Force Sable) | ×1.3 to Rock, Ground, Steel moves in Sand |
+| **Dry Skin** (Peau Sèche) | Restores 1/4 HP when hit by Water; takes ×1.25 from Fire; loses 1/8 HP in Sun, gains 1/8 in Rain |
+| **Leaf Guard** (Feuille Garde) | Immune to status conditions in Sun |
+| **Overcoat** (Envelocape) | Immune to weather damage and powder moves |
+| **Iron Barbs** (Armurouillée) | Contact attackers lose 1/8 max HP |
+| **Tangled Feet** (Pieds Confus) | +20% evasion while confused |
+| **Swift Foot** (Pied Véloce) | ×1.3 accuracy (same as Compound Eyes) |
+| **Soundproof** (Anti-Bruit) | Immune to sound-based moves |
+| **Download** (Télécharge) | On battle start: +1 Sp. Attack if opponents' Sp. Defense is lower than their Defense (else +1 Attack) |
+| **Wonder Skin** (Peau Miracle) | Status moves that target the holder have 50% accuracy |
+| **Analytic** (Analyste) | ×1.3 damage when the holder acts after the target |
+| **Stench** (Puanteur) | Contact moves have a 10% chance to flinch |
+| **Poison Touch** (Suintement) | Contact moves have a 30% chance to poison the target |
+| **Final Gambit** (Boom Final) | KO's the user; deals damage equal to the user's current HP to the target |
+| **Infiltrator** | Moves bypass Reflect, Light Screen, and Substitute |
 
 ---
 

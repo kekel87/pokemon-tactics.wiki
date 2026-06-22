@@ -6,6 +6,69 @@ Historique des versions orienté joueur. Pour les détails techniques, voir les 
 
 ---
 
+## v2026.6.4 — 22 juin 2026 — Gen 1 complet, 92 objets, 95 talents & nouvelles mécaniques
+
+### Nouveautés
+
+- **Roster Gen 1 complet** — 150 Pokemon jouables, toutes les pré-évolutions sont désormais incluses (Métamorph exclu). Le movepool de chaque pré-évolution est dérivé de son learnset officiel.
+- **92 objets tenus** (42 → 92 au total) — le système d'objets tenus devient un levier stratégique complet :
+  - **Objets boost de type (18)** : plaques élémentaires et encens, chacun accorde ×1.2 au type correspondant
+  - **Baies anti-type (18)** : chacune divise par 2 les dégâts super-efficaces d'un type donné ; consommée au contact
+  - **Baies de pincement (4)** : augmentent une stat de +1 quand les PV tombent à 25% ou moins
+  - **Baies soin-statut (7)** : soignent un statut spécifique en fin de tour
+  - **Objets de réaction au coup reçu (4)** : Bulbe, Pile, Boule de Neige, Lichen Lumineux — augmentent une stat quand le porteur est touché par le type déclencheur ; consommés
+  - **Roches de durée météo (3)** : Roche Humide, Roche Lisse, Roche Glace — prolongent leur météo de 5 à 8 tours
+  - **Graines de terrain (4)** : Graine Électrik, Graine Herbe, Graine Psychique, Graine Brume — augmentent une stat déclenchée sur le champ correspondant ; consommées
+  - **Objets précision** : Loupe (+10% précision), Lentille Zoom (+20% si le porteur agit après la cible)
+  - **Objets évasion** : Poudre Claire et Encens Doux (−10% sur la précision des attaques entrantes)
+  - **Objets flinch** : Roche Royale et Croc Rasoir (+10% de chances d'apeurer sur tout move offensif sans flinch propre)
+  - **Autres** : Orbe Toxique, Bandeau Muscle, Lunettes Sages, Grelot Coque
+- **95 talents** (52 → 95 au total) — 42 nouveaux talents Gen 1, répartis en trois tiers :
+  - *Tier A* : Téméraire, Rivalité, Lentiteintée, Régé-Force, Sniper, Colérique, Acharné, Battant, Inconscient, Querelleur, Multi-Coups
+  - *Tier B* : Cœur de Coq, Lumiattirance, Vaccin, Baigne Sable, Rideau Neige, Phobique, Mue, Hydratation, Cuvette, Corps Gel, Écaille Spéciale, Cœur Noble, Sécheresse, Impassible
+  - *Tier C* : Engrais, Brasier, Torrent, Essaim, Force Soleil, Force Sable, Peau Sèche, Feuille Garde, Envelocape, Armurouillée, Pieds Confus, Pied Véloce, Anti-Bruit, Télécharge, Peau Miracle, Agitation, Analyste, Puanteur, Suintement, Boom Final, Infiltration
+  - Tous les talents sont sélectionnables dans le Constructeur d'équipe pour tout Pokemon qui les possède naturellement
+- **Pièges au sol** — nouvelle catégorie de capacités : posez des pièges case par case pour miner le terrain sur plusieurs tours ; les pièges se déclenchent quand un ennemi entre sur une case piégée :
+  - **Picots (Spikes)** — dégâts à l'entrée (1/8, 1/6 ou 1/4 PV selon le nombre de couches)
+  - **Pièges de Roc (Stealth Rock)** — dégâts à l'entrée proportionnels à l'efficacité de type Roche
+  - **Pics Toxik (Toxic Spikes)** — empoisonne (1 couche) ou empoisonne gravement (2 couches) à l'entrée
+  - **Toile Gluante (Sticky Web)** — réduit la Vitesse de −1 à l'entrée
+  - **Tour Rapide (Rapid Spin)** et **Anti-Brume (Defog)** suppriment les pièges à proximité
+- **Distorsion (Trick Room)** — crée une zone statique en diamant (rayon Manhattan 3) pendant 5 tours de l'horloge du lanceur. Dans la zone, l'ordre des actions est inversé : les Pokemon lents agissent avant les rapides. Entrer ou sortir de la zone modifie votre position dans la timeline, ce qui en fait un enjeu tactique permanent.
+- **Capacités différées et décompte** :
+  - **Prescience (Future Sight)** — cible une case (portée 4) ; frappe tout ce qui se trouve dans un rayon 1 autour de cette case 2 tours plus tard ; l'offense est figée au lancer, la défense recalculée à l'impact
+  - **Requiem (Perish Song)** — attache un décompte de 3 tours à tous les Pokemon dans l'aura mobile du lanceur (rayon 2) ; tout Pokemon dont le compteur atteint 0 est mis K.O., lanceur compris
+  - **Balance (Pain Split)** — moyenne instantanée des PV entre le lanceur et la cible
+  - **Effort (Endeavor)** — ramène les PV de la cible au niveau de ceux du lanceur (uniquement si la cible en a davantage)
+  - **Coup d'Main (Helping Hand)** — accorde à un allié adjacent un boost ×1.5 sur sa prochaine capacité offensive
+- **Capacités de contrôle** :
+  - **Possessif (Imprison)** — les ennemis ne peuvent plus utiliser de capacités que le lanceur connaît ; l'effet disparaît si le lanceur est mis K.O.
+  - **Dissonance Psy (Psychic Noise)** — Psy Spéciale 75, pattern Cône ; perce le Clonage (capacité sonore) ; applique un Blocage-Soin de 2 tours sur les cibles touchées (bloque l'utilisation de capacités de soin et les soins entrants)
+  - **Dépit (Spite)** — inflige une pénalité CT unique à la cible (sa prochaine action coûte 350 CT supplémentaires) ; bloqué par le Clonage
+- **Nouvelles capacités à puissance variable** :
+  - **Hommage Posthume (Last Respects)** — puissance multipliée par (1 + nombre d'alliés tombés au combat)
+  - **Branchicrok (Fishious Rend)** et **Prise de Bec (Bolt Beak)** — infligent le double de dégâts contre une cible qui n'a pas agi depuis la dernière action du lanceur
+
+### Améliorations
+
+- **Dash directionnel** — nouvelle option de déplacement : foncez dans l'une des 4 directions cardinales sans cibler un ennemi. Complète les capacités Hit-and-Run existantes.
+- **Roulade (Rollout) snowball** — les dégâts et la portée augmentent à chaque tour consécutif d'utilisation.
+- **Couleurs de prévisualisation d'attaque** alignées par intention — tooltip et surbrillance au sol correspondent toujours.
+- **Curseur épuré** — un unique surlignage voxel remplace le système de curseur multi-variantes.
+
+### Corrections
+
+- L'animation de K.O. attend désormais la fin de l'animation de dégâts avant de jouer.
+- Les indicateurs de Coup d'Main et Requiem apparaissent maintenant comme badges dans le panneau d'info au lieu d'icônes sur la barre de PV.
+- Le double K.O. est désormais résolu correctement en match nul au lieu de provoquer un plantage.
+
+### Distribution
+
+- Les sprites Gen 1 sont regroupés en 3 fichiers, maintenant le jeu bien en-dessous de la limite de 1000 fichiers d'itch.io.
+- Les chemins d'assets sont maintenant relatifs, ce qui corrige l'affichage sur itch.io et GitHub Pages.
+
+---
+
 ## v2026.6.3 — 16 juin 2026 — Renderer Babylon.js & Rotation de caméra
 
 ### Nouveautés

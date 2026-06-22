@@ -6,6 +6,69 @@ Player-focused version history. For technical details, see the GitHub Releases.
 
 ---
 
+## v2026.6.4 — June 22, 2026 — Gen 1 Complete, 92 Items, 95 Abilities & New Mechanics
+
+### What's New
+
+- **Full Generation 1 roster** — all 150 playable Pokemon, including every pre-evolution previously missing (Ditto excluded). Each pre-evolution's movepool is derived from its official learnset.
+- **92 held items** (42 → 92 in total) — the held item system is now a full strategic layer:
+  - **Type-boosting items (18)**: elemental plates and incenses grant ×1.2 to the matching type
+  - **Anti-type Berries (18)**: each halves super-effective damage from one type; consumed on hit
+  - **Pinch Berries (4)**: raise a stat by +1 when HP drops to 25% or below
+  - **Status-cure Berries (7)**: cure a specific status condition at end of turn
+  - **Reaction items (4)**: Bulb, Cell Battery, Snowball, Luminous Moss — raise a stat when hit by a matching type
+  - **Weather rocks (3)**: Damp Rock, Smooth Rock, Icy Rock extend their respective weather from 5 to 8 turns
+  - **Terrain seeds (4)**: Electric, Grassy, Psychic, Misty Seeds boost a stat when triggered on the matching field
+  - **Accuracy items**: Wide Lens (+10% accuracy), Zoom Lens (+20% if acting after the target)
+  - **Evasion items**: Bright Powder and Lax Incense (−10% incoming accuracy)
+  - **Flinch items**: King's Rock and Razor Fang (+10% flinch chance on any move without a built-in flinch)
+  - **Other**: Toxic Orb, Muscle Band, Wise Glasses, Shell Bell
+- **95 abilities** (52 → 95 in total) — 42 new Generation 1 abilities added across three tiers:
+  - *Tier A* (Hustle, Rivalry, Tinted Lens, Regenerator, Sniper, Anger Point, Defiant, Competitive, Oblivious, Scrappy, Skill Link)
+  - *Tier B* (Guts [Cœur de Coq], Cute Charm [Lumiattirance], Immunity, Sand Spit [Baigne Sable], Snow Cloak [Rideau Neige], Rattled [Phobique], Shed Skin [Mue], Hydration, Water Compaction [Cuvette], Ice Body [Corps Gel], Filter [Écaille Spéciale], Sacred Heart [Cœur Noble], Drought [Sécheresse], Stolid [Impassible])
+  - *Tier C* (Overgrow, Blaze, Torrent, Swarm, Solar Power [Force Soleil], Sand Force, Dry Skin [Peau Sèche], Leaf Guard [Feuille Garde], Overcoat [Envelocape], Iron Barbs [Armurouillée], Tangled Feet [Pieds Confus], Swift Foot [Pied Véloce], Soundproof [Anti-Bruit], Download [Télécharge], Wonder Skin [Peau Miracle], Rattled [Agitation], Analytic, Stench [Puanteur], Poison Touch [Suintement], Final Gambit [Boom Final], Infiltrator)
+  - All abilities are selectable in the Team Builder for any Pokemon that naturally has them
+- **Ground traps** — new move category: lay traps one tile at a time, creating a minefield over several turns; traps trigger when an enemy steps onto a trapped tile:
+  - Spikes (Picots) — entry damage (1/8, 1/6, or 1/4 HP depending on layers)
+  - Stealth Rock (Pièges de Roc) — type-effectiveness-scaled entry damage
+  - Toxic Spikes (Pics Toxik) — poisons (1 layer) or badly poisons (2 layers) on entry
+  - Sticky Web (Toile Gluante) — lowers Speed by 1 on entry
+  - Tour Rapide (Rapid Spin) and Anti-Brume (Defog) clear nearby traps
+- **Distorsion (Trick Room)** — creates a static diamond zone (Manhattan radius 3) for 5 turns of the caster's clock. Inside the zone, action order is reversed: slow Pokemon act before fast ones. Stepping in or out changes your position in the timeline, making it a persistent tactical choice throughout the battle.
+- **Delayed and countdown moves**:
+  - **Prescience (Future Sight)** — targets a tile (range 4); strikes everything within 1 tile of that spot 2 turns later; offense is locked at cast time, defense recalculated on landing
+  - **Requiem (Perish Song)** — attaches a 3-turn countdown to all Pokemon within the caster's mobile aura (radius 2); any Pokemon whose counter reaches 0 is KO'd, including the caster
+  - **Balance (Pain Split)** — instantly averages HP between the caster and the target
+  - **Effort (Endeavor)** — sets the target's HP to the caster's HP (only if the target has more)
+  - **Coup d'Main (Helping Hand)** — grants an adjacent ally a ×1.5 boost to their very next offensive move
+- **Control moves**:
+  - **Possessif (Imprison)** — enemies can no longer use any move that the caster also knows; the effect ends if the caster faints
+  - **Dissonance Psy (Psychic Noise)** — Psychic Special 75, Cone pattern; pierces Substitute (sound-based); applies a 2-turn Heal Block on hit (blocks healing moves and incoming heals)
+  - **Dépit (Spite)** — inflicts a one-time CT penalty on the target (their next action costs 350 extra CT); blocked by Substitute
+- **New variable-power moves**:
+  - **Hommage Posthume (Last Respects)** — power multiplied by (1 + number of fainted allies)
+  - **Branchicrok (Fishious Rend)** and **Prise de Bec (Bolt Beak)** — deal double damage against a target that has not acted since the caster's last turn
+
+### Improvements
+
+- **Directional Dash** — new movement option: dash in any of the 4 cardinal directions without targeting an enemy. Complements the existing hit-and-run moves.
+- **Roulade (Rollout) snowball** — damage and range increase with each consecutive turn the move is used.
+- **Attack preview colors** are now aligned by intent — tooltip and ground highlight always match.
+- **Cursor cleanup** — a single voxel highlight replaces the multi-variant cursor.
+
+### Bug Fixes
+
+- KO animation now waits for the damage animation to finish before playing.
+- Coup d'Main and Requiem indicators now appear as badges in the info panel instead of icons on the HP bar.
+- Double K.O. is now correctly resolved as a draw instead of crashing the battle.
+
+### Distribution
+
+- Gen 1 sprites are shipped as a 3-file bundle, keeping the game well under itch.io's 1000-file limit.
+- Asset paths switched to relative, fixing broken rendering on itch.io and GitHub Pages.
+
+---
+
 ## v2026.6.3 — June 16, 2026 — Babylon.js Renderer & Camera Rotation
 
 ### What's New

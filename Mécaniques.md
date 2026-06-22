@@ -519,7 +519,7 @@ Chaque Pokemon possède un talent passif. Résumé des effets notables :
 | **Suintement** | Bloque les effets secondaires des capacités adverses |
 | **Voile Sable** | +20% d'esquive sous Tempête de Sable (×0.8 sur la précision adverse) |
 
-52 talents sont implémentés. Chaque Pokemon en porte exactement un.
+95 talents sont implémentés. Chaque Pokemon en porte exactement un. Voir la [section talents (expansion)](#talents-expansion) plus bas pour la liste complète des ajouts de la v2026.6.4.
 
 ---
 
@@ -554,7 +554,7 @@ Un Pokemon avec 32 PS en Vitesse et 32 PS en Attaque a utilisé 64 sur 66 PS. Di
 
 ## Objets tenus
 
-Chaque Pokemon peut porter un objet tenu (22 disponibles), configuré dans le Constructeur d'équipe.
+Chaque Pokemon peut porter un objet tenu (**92 disponibles**), configuré dans le Constructeur d'équipe. Voir la [section objets tenus (expansion)](#objets-tenus-expansion) plus bas pour les familles complètes ajoutées en v2026.6.4.
 
 | Objet | Effet |
 |-------|-------|
@@ -581,6 +581,247 @@ Chaque Pokemon peut porter un objet tenu (22 disponibles), configuré dans le Co
 | **Bottes Glissantes** | Immunité aux effets de terrain à l'entrée |
 | **Éviolite** | ×1.5 Déf et DéfSpé — Pokemon non-évolués uniquement |
 | **Champ'Duit (Terrain Extender)** | Le champ de terrain posé par le porteur dure 8 tours au lieu de 5 |
+
+---
+
+## Pièges au sol
+
+Les pièges au sol sont posés case par case. Ils sont permanents jusqu'à leur suppression et se déclenchent automatiquement quand un ennemi entre sur une case piégée (pas les alliés). Plusieurs types de pièges s'accumulent de façon indépendante.
+
+### Types de pièges
+
+| Capacité | Effet à l'entrée | Couches |
+|----------|----------------|---------|
+| **Picots (Spikes)** | 1/8 PV max (couche 1), 1/6 (couche 2), 1/4 (couche 3) | Jusqu'à 3 |
+| **Pièges de Roc (Stealth Rock)** | Dégâts proportionnels à l'efficacité du type Roche contre le Pokemon entrant (×0.5 à ×2) | 1 |
+| **Pics Toxik (Toxic Spikes)** | Poison (1 couche) ou poison grave (2 couches) à l'entrée | Jusqu'à 2 |
+| **Toile Gluante (Sticky Web)** | −1 palier de Vitesse | 1 |
+
+### Suppression des pièges
+
+- **Tour Rapide (Rapid Spin)** — supprime tous les pièges sur les cases adjacentes au lanceur (rayon 1).
+- **Anti-Brume (Defog)** — supprime tous les pièges dans une large zone centrée sur la case ciblée.
+
+Les Pokemon de type Vol sont immunisés à tous les pièges au sol.
+
+---
+
+## Distorsion (Trick Room)
+
+Distorsion crée une **zone statique en diamant** (rayon Manhattan 3) pendant **5 tours de l'horloge du lanceur**. Une horloge fantôme continue de tourner même si le lanceur est mis K.O.
+
+### Effet dans la zone
+
+L'ordre des actions est **inversé** dans la zone : au lieu d'agir dans l'ordre décroissant de Vitesse, les Pokemon agissent dans l'ordre *croissant* — les plus lents agissent en premier. Le gain CT d'un Pokemon dans la zone est recalculé comme `max(1, 160 − vitesseBase)` par tick, ce qui inverse sa position dans la timeline.
+
+### Notes tactiques
+
+- Les Pokemon en bordure de zone peuvent entrer ou sortir pour contrôler s'ils bénéficient de l'inversion.
+- Les Pokemon lents à haute endurance gagnent un avantage majeur dans la zone.
+- L'effet prend fin à l'expiration de la durée de la zone, pas quand le lanceur agit à nouveau.
+
+---
+
+## Capacités différées et décompte
+
+Ces capacités n'infligent pas de dégâts immédiatement — leur effet se déclenche après un nombre fixe de tours.
+
+### Prescience (Future Sight)
+
+- **Ciblage** : une case dans un rayon de 4 (ciblage sol).
+- **Délai** : 2 tours de l'horloge du lanceur.
+- **À l'impact** : zone AoE sur la case ciblée et toutes les cases dans un rayon 1.
+- Les **stats offensives** (Atq Spé, boosts) sont figées au moment du lancer. Les **stats défensives** de la cible sont recalculées au moment de l'impact.
+
+### Requiem (Perish Song)
+
+- **Effet** : attache un décompte de 3 tours à tous les Pokemon dans l'**aura mobile** du lanceur (rayon 2). L'aura suit le lanceur.
+- Tout Pokemon dont le décompte atteint **0** est immédiatement mis K.O. — alliés, ennemis et lanceur compris.
+- Un badge dans le panneau d'info affiche les tours restants de chaque Pokemon affecté.
+- Quitter l'aura n'annule pas le décompte une fois appliqué.
+
+### Coup d'Main (Helping Hand)
+
+- Accorde à un allié adjacent un **boost ×1.5** sur sa prochaine capacité offensive.
+- Le boost est un effet volatile unique, consommé quand l'allié attaque.
+- Affiché comme badge dans le panneau d'info.
+
+### Capacités d'échange instantané de PV
+
+| Capacité | Effet |
+|----------|-------|
+| **Balance (Pain Split)** | Moyenne instantanée des PV entre le lanceur et la cible |
+| **Effort (Endeavor)** | Ramène les PV de la cible au niveau des PV du lanceur — uniquement si la cible en a davantage |
+
+Les deux sont bloquées par Abri.
+
+---
+
+## Capacités de contrôle
+
+Ces capacités restreignent ce qu'une ou plusieurs cibles peuvent faire lors des prochains tours, sans infliger de dégâts directement.
+
+### Possessif (Imprison)
+
+Le lanceur verrouille ses propres capacités pour les ennemis. Tant que le lanceur est actif :
+- **Les ennemis ne peuvent utiliser aucune capacité que le lanceur connaît.**
+- La restriction est vérifiée capacité par capacité : si un ennemi connaît l'une des capacités du lanceur, cette capacité spécifique est bloquée.
+- L'effet disparaît immédiatement si le lanceur est mis K.O.
+
+### Dissonance Psy (Psychic Noise)
+
+- **Type / Catégorie** : Psy / Spéciale — Puissance 75 — pattern Cône.
+- **Capacité sonore** : perce le Clonage.
+- À l'impact : applique un **Blocage-Soin de 2 tours** à chaque cible touchée.
+  - Les cibles bloquées ne peuvent pas utiliser de capacités de soin (E-Coque, Vœu, etc.).
+  - Les soins entrants (Vibra Soin, Boule Pollen) sont aussi bloqués.
+  - Les dégâts par drain s'appliquent normalement, mais la récupération de PV est supprimée.
+  - Les soins progressifs (Racines, Anneau Hydro, Restes) sont suspendus pendant le blocage.
+
+### Dépit (Spite)
+
+- Inflige une **pénalité CT unique de 350** à la prochaine action de la cible.
+- La pénalité est prélevée au début du prochain tour de la cible — son action coûte 350 CT supplémentaires.
+- Bloqué par le Clonage.
+
+---
+
+## Objets tenus (expansion)
+
+Le catalogue complet d'objets tenus contient désormais **92 objets**. Voici les familles d'objets ajoutées en v2026.6.4 :
+
+### Objets boost de type (18)
+
+Chaque plaque élémentaire ou encens accorde **×1.2** au type de capacité correspondant.
+
+### Baies anti-type (18)
+
+Une baie par type. Quand le porteur est touché par une attaque **super-efficace** de ce type, les dégâts sont divisés par 2. Consommée à l'activation.
+
+### Baies de pincement (4)
+
+Augmentent une stat de **+1 palier** quand les PV du porteur tombent à 25% ou moins.
+
+| Baie | Stat |
+|------|------|
+| **Baie Salace** | Vitesse |
+| **Baie Pétaya** | Atq Spé |
+| **Baie Lingan** | Attaque |
+| **Baie Apicot** | Déf Spé |
+
+### Objets de réaction au coup reçu (4)
+
+Augmentent une stat de **+1** quand le porteur est touché par un move du type déclencheur. Consommés à l'activation.
+
+| Objet | Type déclencheur | Stat augmentée |
+|-------|-----------------|---------------|
+| **Bulbe** (Absorb Bulb) | Eau | Atq Spé |
+| **Pile** (Cell Battery) | Électrik | Attaque |
+| **Boule de Neige** (Snowball) | Glace | Attaque |
+| **Lichen Lumineux** (Luminous Moss) | Eau | Déf Spé |
+
+### Roches de durée météo (3)
+
+Prolongent la météo associée de **5 à 8 tours** quand elle est activée par le porteur.
+
+| Objet | Météo |
+|-------|-------|
+| **Roche Humide** (Damp Rock) | Pluie |
+| **Roche Lisse** (Smooth Rock) | Tempête de Sable |
+| **Roche Glace** (Icy Rock) | Neige |
+
+Roc Chaleur (déjà dans le jeu) prolonge le Soleil. Les quatre roches couvrent ainsi toutes les météos.
+
+### Graines de terrain (4)
+
+Augmentent une stat de **+1** en fin du tour où le porteur se trouve sur le champ correspondant. Consommées à l'activation.
+
+| Objet | Champ | Stat |
+|-------|-------|------|
+| **Graine Électrik** (Electric Seed) | Champ Électrifié | Défense |
+| **Graine Herbe** (Grassy Seed) | Champ Herbu | Défense |
+| **Graine Psychique** (Psychic Seed) | Champ Psychique | Déf Spé |
+| **Graine Brume** (Misty Seed) | Champ Brumeux | Déf Spé |
+
+### Objets précision et évasion
+
+| Objet | Effet |
+|-------|-------|
+| **Loupe** (Wide Lens) | +10% précision sur toutes les capacités du porteur |
+| **Lentille Zoom** (Zoom Lens) | +20% précision quand le porteur agit après la cible |
+| **Poudre Claire** (Bright Powder) | ×0.9 précision des attaques visant le porteur |
+| **Encens Doux** (Lax Incense) | ×0.9 précision des attaques visant le porteur |
+
+### Objets flinch
+
+| Objet | Effet |
+|-------|-------|
+| **Roche Royale** (King's Rock) | +10% chances d'apeurer sur tout move offensif sans flinch propre |
+| **Croc Rasoir** (Razor Fang) | Identique à Roche Royale (flavor différent) |
+
+Le bonus de flinch ne se cumule **pas** avec les capacités qui ont déjà une chance d'apeurer.
+
+---
+
+## Talents (expansion)
+
+**95 talents** sont désormais dans le jeu. Voici les ajouts notables de la v2026.6.4 :
+
+### Talents Tier A (nouveaux)
+
+| Talent | Effet |
+|--------|-------|
+| **Téméraire** (Hustle) | ×1.5 Attaque, ×0.8 précision sur les capacités physiques |
+| **Rivalité** (Rivalry) | ×1.25 dégâts contre les cibles du même genre ; ×0.75 contre genre opposé |
+| **Lentiteintée** (Tinted Lens) | Les attaques peu efficaces infligent des dégâts normaux (×1 au lieu de ×0.5 ou ×0.25) |
+| **Régé-Force** (Regenerator) | Restaure 1/3 des PV max à la fin du tour où le porteur tombe au combat |
+| **Sniper** | Les coups critiques infligent ×2.25 au lieu de ×1.5 |
+| **Colérique** (Anger Point) | Porte l'Attaque à +6 quand le porteur subit un coup critique |
+| **Acharné** (Defiant) | +2 Attaque quand un adversaire abaisse l'une des stats du porteur |
+| **Battant** (Competitive) | +2 Atq Spé quand un adversaire abaisse l'une des stats du porteur |
+| **Inconscient** (Oblivious) | Immunisé contre Attirance et Provoc |
+| **Querelleur** (Scrappy) | Les capacités Normal et Combat touchent les types Spectre normalement |
+| **Multi-Coups** (Skill Link) | Les capacités multi-coups touchent toujours le nombre maximum de fois |
+
+### Talents Tier B (nouveaux)
+
+| Talent | Effet |
+|--------|-------|
+| **Vaccin** (Immunity) | Impossible d'être empoisonné |
+| **Baigne Sable** (Sand Spit) | Déclenche une Tempête de Sable quand le porteur est touché |
+| **Rideau Neige** (Snow Cloak) | +20% d'esquive sous Neige |
+| **Phobique** (Rattled) | +1 Vitesse quand touché par un move Insecte, Spectre ou Ténèbres |
+| **Mue** (Shed Skin) | 30% de chances de soigner tout statut majeur en fin de tour |
+| **Hydratation** (Hydration) | Soigne tout statut majeur en fin de tour si la Pluie est active |
+| **Cuvette** (Water Compaction) | +2 Défense quand touché par un move Eau |
+| **Corps Gel** (Ice Body) | Restaure 1/16 PV max par tour sous Neige |
+| **Écaille Spéciale** (Filter) | Les attaques super-efficaces infligent ×0.75 au lieu de la valeur pleine |
+| **Sécheresse** (Drought) | Déclenche le Soleil à l'entrée en combat |
+
+### Talents Tier C (nouveaux)
+
+| Talent | Effet |
+|--------|-------|
+| **Engrais** (Overgrow) | ×1.5 aux capacités Plante quand PV ≤ 1/3 |
+| **Brasier** (Blaze) | ×1.5 aux capacités Feu quand PV ≤ 1/3 |
+| **Torrent** | ×1.5 aux capacités Eau quand PV ≤ 1/3 |
+| **Essaim** (Swarm) | ×1.5 aux capacités Insecte quand PV ≤ 1/3 |
+| **Force Soleil** (Solar Power) | ×1.5 Atq Spé sous Soleil ; perd 1/8 PV/tour sous Soleil |
+| **Force Sable** (Sand Force) | ×1.3 aux capacités Roche, Sol, Acier sous Sable |
+| **Peau Sèche** (Dry Skin) | Restaure 1/4 PV si touché par Eau ; ×1.25 depuis Feu ; perd 1/8 PV/tour sous Soleil, gagne 1/8 sous Pluie |
+| **Feuille Garde** (Leaf Guard) | Immunisé aux statuts sous Soleil |
+| **Envelocape** (Overcoat) | Immunisé aux dégâts météo et aux capacités poudre |
+| **Armurouillée** (Iron Barbs) | Les attaquants au contact perdent 1/8 PV max |
+| **Pieds Confus** (Tangled Feet) | +20% d'esquive quand confus |
+| **Pied Véloce** (Swift Foot) | ×1.3 précision (identique à Œil Composé) |
+| **Anti-Bruit** (Soundproof) | Immunisé aux capacités sonores |
+| **Télécharge** (Download) | Au début du combat : +1 Atq Spé si la Déf Spé adverse est plus basse que sa Déf (sinon +1 Attaque) |
+| **Peau Miracle** (Wonder Skin) | Les capacités de statut ciblant le porteur ont 50% de précision |
+| **Analyste** (Analytic) | ×1.3 dégâts quand le porteur agit après la cible |
+| **Puanteur** (Stench) | 10% de chances d'apeurer la cible avec les attaques au contact |
+| **Suintement** (Poison Touch) | 30% de chances d'empoisonner la cible avec les attaques au contact |
+| **Boom Final** (Final Gambit) | Met le lanceur K.O. ; inflige à la cible des dégâts égaux aux PV actuels du lanceur |
+| **Infiltration** (Infiltrator) | Les attaques contournent Protection, Mur Lumière et Clonage |
 
 ---
 
