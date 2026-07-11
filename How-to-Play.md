@@ -18,7 +18,7 @@ When starting a match, you are shown a map selection screen with a **live isomet
 
 From the main menu, open the **Team Builder** to create and save teams:
 
-- Pick 6 Pokemon from the 81 available (all Gen 1 final evolutions + legendaries)
+- Pick 6 Pokemon from the 150 available (full Gen 1 roster: pre-evolutions, final evolutions, and legendaries — Ditto excluded)
 - For each slot: choose an **ability**, a **held item**, a **nature**, **4 moves**, and set **Stat Points** (SP)
 - Use **OP Set presets** (1–3 per Pokemon) or configure everything manually
 - Import/export teams in **Pokemon Showdown format**
@@ -81,10 +81,10 @@ Movement range is derived from a Pokemon's base Speed stat:
 
 | Movement | Base Speed | Examples |
 |----------|-----------|---------|
-| 2 tiles | 20 or less | Golem (Grolem), Onix |
-| 3 tiles | 21--45 | Machamp (Mackogneur), Venusaur (Florizarre) |
-| 4 tiles | 46--85 | Vaporeon (Aquali), Arcanine (Arcanin), Gengar (Ectoplasma) |
-| 5 tiles | 86--170 | Pikachu, Kangaskhan (Kangourex), Persian |
+| 2 tiles | 20 or less | Slowpoke (Ramoloss), Geodude (Racaillou), Jigglypuff (Rondoudou) |
+| 3 tiles | 21--45 | Snorlax (Ronflex), Machop (Machoc), Bulbasaur (Bulbizarre) |
+| 4 tiles | 46--85 | Eevee (Évoli), Growlithe (Caninos), Gastly (Fantominus) |
+| 5 tiles | 86--170 | Pikachu, Charizard (Dracaufeu), Electrode (Électrode) |
 
 Speed buffs (Agility) can push movement up to 6 or 7 tiles.
 
@@ -160,7 +160,7 @@ Moves like Swords Dance or Growl modify stats in stages from -6 to +6, exactly l
 In the Team Builder, you distribute **Stat Points** across your Pokemon's six stats:
 
 - **1 SP = 8 EVs** in the traditional Pokemon formula
-- Maximum **66 SP total** per Pokemon (= 528 EVs)
+- Maximum **66 SP total** per Pokemon, capped at the canonical **510 EVs** total (8 × 66 = 528 raw, clamped down to 510)
 - Maximum **32 SP per stat** (= 256 EVs, capped at 252)
 - IVs are fixed at 31 for all Pokemon
 
@@ -168,7 +168,7 @@ Four presets are available for quick setup: Physical Sweeper, Special Sweeper, P
 
 ### Held items
 
-Each Pokemon can carry one held item. 22 items are available. Items like **Choice Band** (×1.5 Attack, locks the move), **Leftovers** (+1/16 HP per turn), **Focus Sash** (survive a one-hit KO at full HP), and **Life Orb** (×1.3 damage, costs HP) change how Pokemon behave in battle. Some items are Pokemon-specific (Leek for Farfetch'd (Canarticho), Thick Club (Os Épais) for Marowak (Ossatueur)).
+Each Pokemon can carry one held item. 106 items are available. Items like **Choice Band** (×1.5 Attack, locks the move), **Leftovers** (+1/16 HP per turn), **Focus Sash** (survive a one-hit KO at full HP), and **Life Orb** (×1.3 damage, costs HP) change how Pokemon behave in battle. Some items are Pokemon-specific (Leek for Farfetch'd (Canarticho), Thick Club (Masse Os) for Marowak (Ossatueur)).
 
 ### Abilities
 
@@ -178,7 +178,7 @@ Every Pokemon has one passive **ability** that activates automatically:
 - **Levitate** (Lévitation): immune to Ground moves and terrain effects
 - **Guts** (Cran): ×1.5 physical damage while afflicted with a major status
 - **Multiscale** (Multiécaille): halves damage at full HP
-- **Natural Cure** (Soin Naturel): clears major status at end of turn
+- **Natural Cure** (Médic Nature): clears major status at end of turn
 - **Pressure** (Pression): drains +50 CT from any action targeting this Pokemon
 
 See the [Mechanics](Mechanics) page for the full ability list.
@@ -236,7 +236,7 @@ Since v2026.6.3 the battle runs on a Babylon.js 3D engine:
 
 | Element | Position | Description |
 |---------|----------|-------------|
-| **CT Timeline** | Left side | Predictive sequence of the next 24 turns with portraits and status icons |
+| **CT Timeline** | Left side | Predictive sequence of the next 48 turns with portraits and status icons |
 | **Info panel** | Bottom left | Stats, HP, status, and stat badges for the selected Pokemon |
 | **Action menu** | Bottom center | Move / Attack / Wait / End Turn buttons |
 | **Move submenu** | Bottom center | 4 moves with PP, CT cost, category icon, and hover tooltip |

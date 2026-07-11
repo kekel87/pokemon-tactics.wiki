@@ -18,7 +18,7 @@ Au lancement d'une partie, un écran de sélection de carte vous est proposé av
 
 Depuis le menu principal, ouvrez le **Constructeur d'équipe** pour créer et sauvegarder vos équipes :
 
-- Choisissez 6 Pokemon parmi les 81 disponibles (toutes les évolutions finales Gen 1 + légendaires)
+- Choisissez 6 Pokemon parmi les 150 disponibles (roster complet Gen 1 : pré-évolutions, évolutions finales et légendaires — Métamorph exclu)
 - Pour chaque slot : choisissez un **talent**, un **objet tenu**, une **nature**, **4 capacités** et répartissez vos **Points de Stat** (PS)
 - Utilisez les **sets OP** prédéfinis (1 à 3 par Pokemon) ou configurez tout manuellement
 - Importez/exportez vos équipes au format **Pokemon Showdown**
@@ -81,10 +81,10 @@ La portée de mouvement est dérivée de la stat Vitesse de base du Pokemon :
 
 | Mouvement | Vitesse de base | Exemples |
 |-----------|----------------|----------|
-| 2 cases | 20 ou moins | Grolem (Golem), Onix |
-| 3 cases | 21--45 | Mackogneur (Machamp), Florizarre (Venusaur) |
-| 4 cases | 46--85 | Aquali (Vaporeon), Arcanin (Arcanine), Ectoplasma (Gengar) |
-| 5 cases | 86--170 | Pikachu, Kangourex (Kangaskhan), Persian |
+| 2 cases | 20 ou moins | Ramoloss (Slowpoke), Racaillou (Geodude), Rondoudou (Jigglypuff) |
+| 3 cases | 21--45 | Ronflex (Snorlax), Machoc (Machop), Bulbizarre (Bulbasaur) |
+| 4 cases | 46--85 | Évoli (Eevee), Caninos (Growlithe), Fantominus (Gastly) |
+| 5 cases | 86--170 | Pikachu, Dracaufeu (Charizard), Électrode (Electrode) |
 
 Les buffs de Vitesse (Hâte) peuvent porter le mouvement jusqu'à 6 ou 7 cases.
 
@@ -149,7 +149,7 @@ Les types immunisés ne subissent pas les effets de leur terrain naturel (ex : t
 | Endormi | Ne peut pas agir pendant 2-3 tours |
 | Confus | 50% de chance de rater son action ou de frapper un allié |
 | Ensemencé | Drain de 1/8 HP max/tour vers le lanceur (Vampigraine) |
-| Piégé | Immobilisé, dégâts 1/8 HP max/tour (Ligotage) |
+| Piégé | Immobilisé, dégâts 1/8 HP max/tour (Étreinte) |
 
 ### Niveaux de statut (stages)
 
@@ -160,7 +160,7 @@ Les capacités comme Danse-Lames ou Rugissement modifient les stats par paliers 
 Dans le Constructeur d'équipe, vous répartissez des **Points de Stat** entre les six statistiques de votre Pokemon :
 
 - **1 PS = 8 EV** dans la formule Pokemon traditionnelle
-- Maximum **66 PS au total** par Pokemon (= 528 EV)
+- Maximum **66 PS au total** par Pokemon, plafonné aux **510 EV** canoniques au total (8 × 66 = 528 brut, ramené à 510)
 - Maximum **32 PS par stat** (= 256 EV, plafonné à 252)
 - Les IV sont fixés à 31 pour tous les Pokemon
 
@@ -168,7 +168,7 @@ Quatre presets sont disponibles pour une configuration rapide : Attaquant Phys, 
 
 ### Objets tenus
 
-Chaque Pokemon peut porter un objet tenu. 22 objets sont disponibles. Les objets comme la **Ceinture Choix** (×1.5 Attaque, verrouille la capacité), les **Restes** (+1/16 PV par tour), la **Ceinture Focale** (survit à un K.O. direct si PV max) et l'**Orbe Vie** (×1.3 dégâts, coûte des PV) changent le comportement des Pokemon en combat. Certains objets sont spécifiques (Poireau pour Canarticho, Os Épais pour Ossatueur).
+Chaque Pokemon peut porter un objet tenu. 106 objets sont disponibles. Les objets comme le **Bandeau Choix** (×1.5 Attaque, verrouille la capacité), les **Restes** (+1/16 PV par tour), la **Ceinture Force** (survit à un K.O. direct si PV max) et l'**Orbe Vie** (×1.3 dégâts, coûte des PV) changent le comportement des Pokemon en combat. Certains objets sont spécifiques (Poireau pour Canarticho, Masse Os pour Ossatueur).
 
 ### Talents
 
@@ -178,7 +178,7 @@ Chaque Pokemon possède un **talent** passif qui s'active automatiquement :
 - **Lévitation** : immunisé aux capacités Sol et aux terrains
 - **Cran** : ×1.5 dégâts physiques en cas de statut majeur
 - **Multiécaille** (Dracolosse) : dégâts divisés par 2 à PV max
-- **Soin Naturel** (Staross) : soigne le statut majeur en fin de tour
+- **Médic Nature** (Staross) : soigne le statut majeur en fin de tour
 - **Pression** (Légendaires, Mewtwo) : toute action ciblant ce Pokemon coûte +50 CT à l'adversaire
 
 Voir la page [Mécaniques](Mécaniques) pour la liste complète.
@@ -236,7 +236,7 @@ Depuis la v2026.6.3, le combat tourne sur un moteur 3D Babylon.js :
 
 | Element | Position | Description |
 |---------|----------|-------------|
-| **Timeline CT** | Côté gauche | Séquence prédictive des 24 prochains tours avec portraits et icônes de statut |
+| **Timeline CT** | Côté gauche | Séquence prédictive des 48 prochains tours avec portraits et icônes de statut |
 | **Panneau d'info** | Bas gauche | Stats, PV, statut et paliers de stat du Pokemon sélectionné |
 | **Menu d'action** | Bas centre | Boutons Bouger / Attaquer / Attendre / Fin de tour |
 | **Sous-menu attaque** | Bas centre | 4 capacités avec PP, coût CT, icône de catégorie et info-bulle au survol |

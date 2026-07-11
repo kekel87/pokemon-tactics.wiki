@@ -554,7 +554,7 @@ Un Pokemon avec 32 PS en Vitesse et 32 PS en Attaque a utilisé 64 sur 66 PS. Di
 
 ## Objets tenus
 
-Chaque Pokemon peut porter un objet tenu (**92 disponibles**), configuré dans le Constructeur d'équipe. Voir la [section objets tenus (expansion)](#objets-tenus-expansion) plus bas pour les familles complètes ajoutées en v2026.6.4.
+Chaque Pokemon peut porter un objet tenu (**106 disponibles**), configuré dans le Constructeur d'équipe. Voir la [section objets tenus (expansion)](#objets-tenus-expansion) plus bas pour les familles complètes ajoutées en v2026.6.4 et v2026.7.1.
 
 | Objet | Effet |
 |-------|-------|
@@ -761,11 +761,30 @@ Augmentent une stat de **+1** en fin du tour où le porteur se trouve sur le cha
 
 Le bonus de flinch ne se cumule **pas** avec les capacités qui ont déjà une chance d'apeurer.
 
+### Nouveau en v2026.7.1 (12 objets)
+
+| Objet | Effet |
+|-------|-------|
+| **Veste de Combat** (Assault Vest) | ×1.5 Défense Spéciale ; verrouille le porteur hors des capacités de statut |
+| **Grosse Racine** (Big Root) | +30% de PV rendus par les capacités de drain du porteur |
+| **Herbe Mental** (Mental Herb) | Soigne Provoc / Encore / Entrave / Attraction / Anti-Soin dès qu'ils sont infligés ; usage unique |
+| **Ballon** (Air Balloon) | Immunité de type Vol contre les capacités Sol, terrains et pièges au sol ; éclate au premier coup subi |
+| **Lunettes Filtre** (Safety Goggles) | Immunité aux capacités Poudre et aux dégâts de Tempête de Sable |
+| **Pare-Effet** (Protective Pads) | Les capacités de contact du porteur ignorent les effets de contact subis par la cible (Casque Brut, Statik, etc.) |
+| **Talisman Sain** (Clear Amulet) | Bloque toute baisse de stat infligée par un adversaire (les baisses auto-infligées passent) |
+| **Gant de Boxe** (Punching Glove) | ×1.1 dégâts sur les capacités de type Poing ; ces capacités perdent leur flag contact |
+| **Spray Gorge** (Throat Spray) | +1 Attaque Spéciale après l'usage d'une capacité sonore par le porteur ; usage unique |
+| **Métronome** (Metronome) | +10% dégâts par usage consécutif de la même capacité, jusqu'à +100% au 10e usage ; se réinitialise si la capacité change |
+| **Bouton Fuite** (Eject Button) | Téléporte le porteur vers sa zone de spawn après avoir encaissé un coup dont il survit ; usage unique |
+| **Carton Rouge** (Red Card) | Téléporte l'attaquant vers sa zone de spawn après avoir touché le porteur ; usage unique |
+
+Glu (voir talents ci-dessous) bloque tous ces effets quand l'objet du porteur est visé pour retrait/vol/échange.
+
 ---
 
 ## Talents (expansion)
 
-**95 talents** sont désormais dans le jeu. Voici les ajouts notables de la v2026.6.4 :
+**104 talents** sont désormais dans le jeu. Voici les ajouts notables de la v2026.6.4 :
 
 ### Talents Tier A (nouveaux)
 
@@ -823,6 +842,20 @@ Le bonus de flinch ne se cumule **pas** avec les capacités qui ont déjà une c
 | **Boom Final** (Final Gambit) | Met le lanceur K.O. ; inflige à la cible des dégâts égaux aux PV actuels du lanceur |
 | **Infiltration** (Infiltrator) | Les attaques contournent Protection, Mur Lumière et Clonage |
 
+### Nouveau en v2026.7.1 (9 talents)
+
+| Talent | Effet |
+|--------|-------|
+| **Sans Limite** (Sheer Force) | Supprime les effets secondaires des capacités du porteur pour ×1.3 de puissance en plus |
+| **Sérénité** (Serene Grace) | Double la chance des effets secondaires du porteur (plafond 100%) |
+| **Brise Moule** (Mold Breaker) | Ignore les talents défensifs « cassables » de la cible |
+| **Gloutonnerie** (Gluttony) | Mange les baies de pincement à 50% PV au lieu de 25% |
+| **Tension** (Unnerve) | Les ennemis à proximité ne peuvent pas manger leurs baies tenues tant que le porteur est actif |
+| **Moiteur** (Damp) | Bloque les capacités auto-destructrices (Destruction, Explosion) et le recul de Boom Final, depuis n'importe où sur le terrain |
+| **Cœur Soin** (Healer) | 30% de chances en fin de tour de soigner un statut majeur sur chaque allié dans un rayon 2 |
+| **Garde-Ami** (Friend Guard) | Les alliés dans un rayon 2 subissent ×0.75 dégâts ; cumulable avec Reflet/Mur Lumière (plancher combiné ×0.375) |
+| **Glu** (Sticky Hold) | L'objet du porteur ne peut être retiré, volé ou échangé |
+
 ---
 
 ## Météo
@@ -845,4 +878,238 @@ La météo est activée par une capacité (Zénith, Danse-Pluie, Tempête de Sab
 - **Synthèse** (Soin) : soigne 50% en temps normal, 2/3 sous Soleil, 25% sous autre météo.
 - **Ciel Gris** supprime tous les effets météo tant que le porteur est actif.
 - **Chlorophylle** / **Nage Rapide** / **Voile Sable** s'activent au début du tour et sont annoncés dans le journal.
+
+---
+
+## K.O. en un coup (v2026.7.1)
+
+Quatre capacités emblématiques qui mettent K.O. la cible d'un seul coup réussi — réinventées en formes tactiques plutôt qu'en cible unique.
+
+| Capacité | Type | Forme | Précision |
+|----------|------|-------|-----------|
+| **Abîme** (Fissure) | Sol | Ligne droite, 3 cases | 30% |
+| **Guillotine** | Normal, contact | Cible unique | 30% |
+| **Empal'Korne** (Horn Drill) | Normal, contact | Ligne transperçante, 2 cases | 30% |
+| **Glaciation** (Sheer Cold) | Glace | Cône, 2 cases | 30% si le lanceur est de type Glace, 20% sinon |
+
+- Le jet de précision est **plat** — il ignore les crans de précision/esquive, les talents/objets de précision, la Gravité et la météo. Une cible verrouillée est toujours touchée.
+- Toucher plusieurs cibles (formes Ligne/Cône) fait rouler le jet de précision **indépendamment pour chaque cible** — un seul lancer peut mettre K.O. zéro, une ou plusieurs cibles.
+- **Contres** : **Fermeté** (Sturdy) accorde l'immunité totale (contournée par Brise Moule). **Baie Ceinture** (Focus Sash) et **Ténacité** (Endure) laissent la cible à 1 PV. **Protection** / **Détection** bloquent entièrement. **Clonage** (Substitute) absorbe le coup. Les immunités de type standards s'appliquent (Spectre vs Normal, Vol/Lévitation vs Sol), plus une règle spéciale : **les Pokemon de type Glace sont immunisés contre Glaciation**.
+
+---
+
+## Sacrifice et self-K.O. (v2026.7.1)
+
+Des capacités où le lanceur se met K.O. volontairement en échange d'un effet puissant.
+
+| Capacité | Effet |
+|----------|-------|
+| **Explosion** | Self-K.O. + grosse zone de dégâts centrée sur le lanceur |
+| **Explo-Brume** (Misty Explosion) | Identique à Explosion, type Fée |
+| **Souvenir** (Memento) | Self-K.O. + baisse l'Attaque et l'Attaque Spéciale de la cible de 2 crans |
+| **Tout ou Rien** (Final Gambit) | Inflige des dégâts fixes égaux aux PV actuels du lanceur (type Combat, efficacité de type complète) ; le lanceur ne meurt que si le coup connecte réellement |
+| **Vœu Soin** (Healing Wish) | Le **premier move de résurrection** du jeu. Cible n'importe quelle case dans un rayon 3 : un allié K.O. est ressuscité à 50% de ses PV max, un allié vivant est soigné à 100% ; dans les deux cas les statuts sont nettoyés et le lanceur meurt |
+| **Lien du Destin** (Destiny Bond) | Effet volatile propre au lanceur : si celui-ci est mis K.O. avant son prochain tour, celui qui a porté le coup fatal meurt aussi |
+| **Rancune** (Grudge) | Effet volatile propre au lanceur : si celui-ci est mis K.O. par une capacité avant son prochain tour, cette capacité est verrouillée en permanence chez l'attaquant pour le reste du combat |
+
+Explosion et Explo-Brume sont bloquées par **Moiteur** (Damp). Les autres capacités self-K.O. de cette famille ne sont **pas** bloquées par Moiteur — le lanceur meurt quoi qu'il arrive une fois son effet résolu.
+
+---
+
+## Capacités de manipulation d'objet tenu (v2026.7.1)
+
+Douze capacités qui volent, retirent, échangent, lancent ou mangent l'objet tenu de la cible.
+
+| Capacité | Effet |
+|----------|-------|
+| **Sabotage** (Knock Off) | ×1.5 dégâts si la cible porte un objet retirable, puis le retire |
+| **Larcin** (Thief) | Dégâts + vole l'objet de la cible, uniquement si le lanceur n'a rien en main |
+| **Implore** (Covet) | Identique à Larcin (flavor différent) |
+| **Tour de Magie** (Trick) | Échange les objets inconditionnellement (échoue seulement si les deux mains sont vides) |
+| **Passe-Passe** (Switcheroo) | Identique à Tour de Magie |
+| **Dégommage** (Fling) | Lance l'objet du lanceur sur la cible pour des dégâts (la puissance dépend de l'objet) ; certains objets ajoutent un effet secondaire (Orbe Flamme brûle, Orbe Toxique empoisonne gravement, Roche Royale/Croc Rasoir apeurent, une baie lancée est mangée par la cible) |
+| **Picore** (Pluck) | Dégâts ; si la cible porte une baie, le lanceur la mange (et en profite) |
+| **Piqûre** (Bug Bite) | Identique à Picore |
+| **Calcination** (Incinerate) | Dégâts ; détruit la baie ou gemme de la cible sans déclencher d'effet |
+| **Gaz Corrosif** (Corrosive Gas) | Retire entièrement l'objet de la cible, sans dégâts |
+| **Recyclage** (Recycle) | Restaure l'objet du lanceur après qu'il a été consommé |
+| **Éructation** (Belch) | Capacité très puissante, utilisable seulement après que le lanceur a mangé une baie dans ce combat |
+
+Le **Clonage** (Substitute) bloque la partie manipulation d'objet de toutes ces capacités (les dégâts touchent quand même le clone normalement). **Glu** (Sticky Hold) bloque tout retrait, vol ou échange visant son porteur.
+
+---
+
+## Capacités de copie de move (v2026.7.1)
+
+| Capacité | Effet |
+|----------|-------|
+| **Métronome** (Metronome) | Utilise une capacité aléatoire parmi tout le pool de capacités implémentées |
+| **Blabla Dodo** (Sleep Talk) | Utilise une capacité aléatoire de son propre moveset ; utilisable uniquement endormi |
+| **Mimique** (Mirror Move) | Répète la dernière capacité utilisée par la cible |
+| **Photocopie** (Copycat) | Répète la dernière capacité utilisée par n'importe qui sur le terrain |
+| **Copie** (Mimic) | Remplace définitivement son propre emplacement par la dernière capacité de la cible |
+| **Gribouille** (Sketch) | Identique à Copie |
+
+Pour les tirages aléatoires (Métronome, Blabla Dodo), le jeu révèle la **forme** de la capacité tirée sur la grille avant de viser — mais cache son nom jusqu'à la résolution.
+
+---
+
+## Capacités de manipulation de type (v2026.7.1)
+
+| Capacité | Effet |
+|----------|-------|
+| **Conversion** | Le lanceur devient du type de la 1ère capacité de son propre moveset |
+| **Conversion 2** | Le lanceur devient d'un type qui résiste à la dernière capacité utilisée par la cible |
+| **Copie-Type** (Reflect Type) | Le lanceur copie le(s) type(s) actuel(s) de la cible |
+| **Détrempage** (Soak) | La cible devient de type Eau pur |
+| **Flamme Ultime** (Burn Up) | Capacité de dégâts type Feu ; au contact, le lanceur perd son type Feu pour le reste du combat (échoue entièrement si le lanceur n'est pas de type Feu) |
+
+Ces capacités mutent le type d'un Pokemon **en plein combat** — les badges du panneau d'info reflètent toujours le type effectif actuel.
+
+---
+
+## Capacités de manipulation de talent (v2026.7.1)
+
+| Capacité | Effet |
+|----------|-------|
+| **Soucigraine** (Worry Seed) | Remplace le talent de la cible par Insomnia et la réveille |
+| **Suc Digestif** (Gastro Acid) | Supprime le talent de la cible pour le reste du combat |
+| **Imitation** (Role Play) | Le lanceur copie le talent actuel de la cible |
+| **Échange** (Skill Swap) | Le lanceur et la cible échangent leurs talents |
+
+Si une cible perd Lévitation de cette façon alors qu'elle survole de la lave, de l'eau profonde ou un piège, les conséquences (noyade, brûlure, piégeage) s'appliquent **immédiatement**.
+
+---
+
+## Capacités de manipulation de stats (v2026.7.1)
+
+Des capacités qui réinitialisent, copient, inversent ou échangent les **crans de stats** plutôt que de les augmenter ou baisser directement.
+
+| Capacité | Effet |
+|----------|-------|
+| **Buée Noire** (Haze) | Réinitialise les crans de stats de tous les Pokemon (alliés, ennemis et lanceur) dans un rayon 3 |
+| **Boost** (Psych Up) | Le lanceur copie les crans de stats actuels de la cible |
+| **Bain de Smog** (Clear Smog) | Capacité de dégâts type Poison ; réinitialise les crans de stats de la cible après le coup |
+| **Renversement** (Topsy-Turvy) | Inverse tous les crans de stats de la cible (un +2 devient un −2) |
+| **Permugarde** (Guard Swap) | Le lanceur et la cible échangent leurs crans de Défense et Défense Spéciale |
+| **Permuforce** (Power Swap) | Le lanceur et la cible échangent leurs crans d'Attaque et Attaque Spéciale |
+| **Permuvitesse** (Speed Swap) | Le lanceur et la cible échangent leur **Vitesse brute** (pas seulement les crans) |
+| **Permucœur** (Heart Swap) | Le lanceur et la cible échangent les 7 crans de stats |
+
+La plupart sont bloquées par le **Clonage** (Substitute) quand utilisées contre un ennemi. Buée Noire ignore le Clonage (c'est une réinitialisation de zone, pas un débuff ciblé).
+
+---
+
+## Capacités de champ global (v2026.7.1)
+
+Des effets à grande échelle, distincts des zones de Champ de terrain plus petites décrites plus haut.
+
+| Capacité | Effet |
+|----------|-------|
+| **Gravité** (Gravity) | Zone de rayon 3 : les Pokemon Vol/lévitants à l'intérieur sont cloués au sol (perdent leur immunité Sol), la précision est boostée ×5/3 contre les défenseurs dans la zone, et les capacités aériennes (Vol, Rebond) sont bloquées pour les lanceurs dans la zone |
+| **Zone Étrange** (Wonder Room) | Zone de rayon 3 : échange Défense et Défense Spéciale pour tout Pokemon à l'intérieur lors du calcul des dégâts |
+| **Zone Magique** (Magic Room) | Zone de rayon 3 : neutralise les effets d'objet tenu pour tout Pokemon à l'intérieur (l'objet reste équipé, juste inerte) |
+| **Vent Arrière** (Tailwind) | Un vent directionnel global unique (N/S/E/O) — pas une zone. Tout Pokemon des deux camps orienté dans le sens du vent gagne ×1.5 CT (agit plus souvent) |
+
+Gravité, Zone Étrange et Zone Magique sont posées comme les Champs de terrain (re-caster au même endroit remplace, ailleurs coexiste) et durent 5 tours de l'horloge du lanceur avec une horloge fantôme. Vent Arrière est unique et global — le re-caster remplace la direction et réinitialise sa durée.
+
+---
+
+## Capacités de phazing (v2026.7.1)
+
+Ce jeu n'a pas de banc, donc les capacités canon « renvoyer la cible au banc » l'éjectent plutôt vers sa propre **zone de spawn**.
+
+| Capacité | Effet |
+|----------|-------|
+| **Cyclone** (Whirlwind) | Éjecte tous les ennemis adjacents au lanceur, 0 dégâts |
+| **Hurlement** (Roar) | Attaque en cône sonore ; éjecte tous les ennemis touchés, 0 dégâts — perce le Clonage |
+| **Projection** (Circle Throw) | Dégâts de contact type Combat, puis éjecte la cible |
+| **Anti-Air** (Smack Down) | Voir Capacités de dégâts utilitaires plus bas — cloue une cible Vol au sol plutôt que de l'éjecter |
+
+Le Pokemon éjecté conserve ses crans de stats et ses effets volatiles — c'est un **repositionnement**, pas une réinitialisation complète de switch. Si aucune case sûre n'est disponible dans la zone de spawn de la cible, la capacité échoue pour cette cible.
+
+---
+
+## Capacités de verrouillage multi-tour (v2026.7.1)
+
+Des capacités qui forcent le lanceur à répéter la même attaque pendant 2-3 tours.
+
+| Capacité | Type | Verrou |
+|----------|------|--------|
+| **Mania** (Thrash) | Normal | 2-3 tours → Confusion sur soi |
+| **Danse Fleurs** (Petal Dance) | Plante | 2-3 tours → Confusion sur soi |
+| **Colère** (Outrage) | Dragon | 2-3 tours → Confusion sur soi |
+| **Grand Courroux** (Raging Fury) | Feu | 2-3 tours → Confusion sur soi |
+| **Brouhaha** (Uproar) | Normal, sonore | 3 tours, pas de Confusion ; une aura mobile de rayon 3 empêche (et réveille) les Pokemon endormis à proximité |
+| **Ball'Glace** (Ice Ball) | Glace | Clone snowball de Roulade — pas de verrou, puissance et portée augmentent à chaque lancer consécutif |
+
+Sur cette grille tactique, seul le **choix de la capacité** est verrouillé — vous pouvez toujours vous déplacer et changer de cible librement à chaque tour pendant le verrou, exactement comme Provoc ou Encore.
+
+---
+
+## Capacités de priorité et de timing (v2026.7.1)
+
+Ce jeu n'a pas de système de priorité de capacité — l'ordre des tours repose entièrement sur le Charge Time. Cette famille réinterprète des capacités canon à saveur de priorité via d'autres mécaniques.
+
+| Capacité | Mécanique |
+|----------|-----------|
+| **Bluff** (Fake Out) | Utilisable seulement lors de la toute première action du lanceur dans le combat ; apeure garanti |
+| **Escarmouche** (First Impression) | Utilisable seulement lors de la toute première action du lanceur dans le combat ; grande puissance |
+| **Coup Bas** (Sucker Punch) | Ne touche que si la dernière action de la cible était une attaque — sinon la capacité échoue (le CT est quand même dépensé) |
+| **Mitra-Poing** (Focus Punch) | Charge pendant un tour ; tout coup direct reçu pendant la charge annule l'attaque |
+| **Bec-Canon** (Beak Blast) | Charge pendant un tour ; le lanceur brûle quiconque le touche au contact pendant la charge, sans annuler l'attaque (aucun apprenant Gen 1 pour l'instant) |
+| **Carapiège** (Shell Trap) | Charge pendant un tour ; ne se déclenche que si le lanceur subit un coup **physique** pendant la charge, touchant tout le monde (alliés compris) dans une zone de rayon 1 (aucun apprenant Gen 1 pour l'instant) |
+
+---
+
+## Capacités axées sur les coups critiques (v2026.7.1)
+
+| Capacité | Effet |
+|----------|-------|
+| **Puissance** (Focus Energy) | +2 crans de critique persistants sur le lanceur |
+| **Affilage** (Laser Focus) | Garantit un coup critique sur la toute prochaine capacité offensive du lanceur |
+| **Cri Draconique** (Dragon Cheer) | +1 cran de critique pour un allié (+2 si cet allié est de type Dragon) |
+| **Yama Arashi** (Storm Throw) | Capacité de dégâts type Combat qui est toujours critique |
+| **Dark Lariat** (Darkest Lariat) | Capacité de dégâts type Ténèbres qui ignore les crans défensifs (Défense et Défense Spéciale) de la cible |
+
+Les effets qui forcent un coup critique sont quand même bloqués par **Coque Armure** / **Muscle Coque** (Battle Armor / Shell Armor) sur la cible.
+
+---
+
+## Capacités de dégâts utilitaires (v2026.7.1)
+
+| Capacité | Effet |
+|----------|-------|
+| **Faux-Chage** (False Swipe) | Capacité de dégâts type Normal qui ne peut jamais mettre K.O. — laisse toujours au moins 1 PV |
+| **Croc Fatal** (Super Fang) | Inflige des dégâts égaux à la moitié des PV **actuels** de la cible ; peut mettre K.O. |
+| **Ruse** (Feint) | Touche même à travers Protection / Détection |
+| **Anti-Air** (Smack Down) | Capacité de dégâts type Roche ; cloue durablement au sol une cible Vol ou lévitante (retire l'immunité Sol, annule une charge Vol/Rebond en cours) |
+| **Poursuite** (Pursuit) | Double les dégâts quand elle touche le dos exposé d'une cible (se cumule avec le bonus universel d'attaque dans le dos, pour ×2.3 au total) |
+| **Corps Perdu** (Vital Throw) | Ne rate jamais |
+
+---
+
+## Capacités de buff et de statut (v2026.7.1)
+
+| Capacité | Effet |
+|----------|-------|
+| **Malédiction** (Curse) | Si le lanceur est de type Spectre : sacrifie 50% de ses PV max pour infliger à une cible dans un rayon 3 une malédiction illimitée de 25% de dégâts par tour. Sinon : buff sur soi, −1 Vitesse / +1 Attaque / +1 Défense |
+| **Bâillement** (Yawn) | La cible s'endort au **début de son tour suivant**, lui laissant une dernière action avant de sombrer |
+| **Cognobidon** (Belly Drum) | Sacrifie 50% des PV max du lanceur pour porter directement son Attaque au maximum (+6 crans) |
+| **Acupression** (Acupressure) | +2 crans sur une stat de combat tirée au hasard (Attaque, Défense, Attaque Spéciale, Défense Spéciale ou Vitesse) — ciblable sur soi ou un allié |
+| **Attraction** (Attract) | Rend amoureuse une cible de sexe opposé |
+| **Vol Magnétik** (Magnet Rise) | Lévitation complète pendant 5 tours — immunisé aux capacités Sol, survole la lave, l'eau profonde et les pièges au sol. Annulé prématurément par la Gravité ou par un clouage au sol (Anti-Air) ; si l'effet expire au-dessus d'un terrain dangereux, l'effet de terrain s'applique immédiatement |
+
+---
+
+## Capacités de ciblage grille (v2026.7.1)
+
+Des réinterprétations de capacités canon « rediriger l'attention de l'adversaire » pour la grille tactique.
+
+| Capacité | Effet |
+|----------|-------|
+| **Par Ici** (Follow Me) | Tous les ennemis dans un rayon 4 en diamant autour du lanceur se tournent pour lui faire face, exposant leur dos aux alliés du lanceur |
+| **Poudre Fureur** (Rage Powder) | Identique à Par Ici, en plus d'être une capacité Poudre (bloquée par les cibles de type Plante, Envelocape et Lunettes Filtre) |
+| **Après Vous** (After You) | Un allié dans un rayon 3 est promu pour agir **immédiatement après** dans l'ordre des tours |
+| **Interversion** (Ally Switch) | Le lanceur et un allié dans un rayon 3 échangent leurs positions ; les effets de terrain (lave, eau profonde, pièges) se redéclenchent sur les deux cases d'arrivée |
 

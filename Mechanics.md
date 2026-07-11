@@ -554,7 +554,7 @@ A Pokemon with 32 SP in Speed and 32 SP in Attack has used 64 out of 66 total SP
 
 ## Held items
 
-Each Pokemon can hold one item (**92 available**). Selected and equipped in the Team Builder. See the [expanded held items section](#held-items-expanded) below for the full item families added in v2026.6.4.
+Each Pokemon can hold one item (**106 available**). Selected and equipped in the Team Builder. See the [expanded held items section](#held-items-expanded) below for the full item families added in v2026.6.4 and v2026.7.1.
 
 | Item | Effect |
 |------|--------|
@@ -761,11 +761,30 @@ Raise a stat by **+1** at the end of the turn the holder enters the matching ter
 
 The flinch bonus does **not** stack with moves that already have a flinch chance.
 
+### New in v2026.7.1 (12 items)
+
+| Item | Effect |
+|------|--------|
+| **Assault Vest** (Veste de Combat) | ×1.5 Sp. Defense; locks the holder out of status moves |
+| **Big Root** (Grosse Racine) | +30% HP restored by the holder's drain moves |
+| **Mental Herb** (Herbe Mental) | Cures Taunt / Encore / Disable / Attract / Heal Block the instant they're applied; single use |
+| **Air Balloon** (Ballon) | Grants Flying-like immunity to Ground moves, terrain, and hazards; pops on the first hit taken |
+| **Safety Goggles** (Lunettes Filtre) | Immune to powder moves and Sandstorm damage |
+| **Protective Pads** (Pare-Effet) | The holder's contact moves ignore the target's contact-triggered effects (Rough Skin, Static, etc.) |
+| **Clear Amulet** (Talisman Sain) | Blocks any stat drop inflicted by an opponent (self-inflicted drops still apply) |
+| **Punching Glove** (Gant de Boxe) | ×1.1 damage on Punch-type moves; those moves lose their contact flag |
+| **Throat Spray** (Spray Gorge) | +1 Sp. Attack after the holder uses a sound-based move; single use |
+| **Metronome** (Métronome) | +10% damage per consecutive use of the same move, up to +100% at the 10th use; resets if the move changes |
+| **Eject Button** (Bouton Fuite) | Teleports the holder back to its spawn zone after taking a hit it survives; single use |
+| **Red Card** (Carton Rouge) | Teleports the attacker back to its spawn zone after it hits the holder; single use |
+
+Sticky Hold (Glu, see abilities below) blocks all of these when the item is targeted for removal/theft/swap.
+
 ---
 
 ## Abilities (expanded)
 
-**95 abilities** are now in the game. The table below lists notable additions from v2026.6.4 alongside the existing entries.
+**104 abilities** are now in the game. The table below lists notable additions from v2026.6.4 alongside the existing entries.
 
 ### Tier A abilities (new)
 
@@ -823,6 +842,20 @@ The flinch bonus does **not** stack with moves that already have a flinch chance
 | **Final Gambit** (Boom Final) | KO's the user; deals damage equal to the user's current HP to the target |
 | **Infiltrator** | Moves bypass Reflect, Light Screen, and Substitute |
 
+### New in v2026.7.1 (9 abilities)
+
+| Ability | Effect |
+|---------|--------|
+| **Sheer Force** (Sans Limite) | Cancels the holder's secondary move effects for ×1.3 more power |
+| **Serene Grace** (Sérénité) | Doubles the chance of the holder's secondary effects (capped at 100%) |
+| **Mold Breaker** (Brise Moule) | Ignores the target's breakable defensive abilities |
+| **Gluttony** (Gloutonnerie) | Eats pinch Berries at 50% HP instead of 25% |
+| **Unnerve** (Tension) | Nearby enemies cannot eat their held Berries while the holder is active |
+| **Damp** (Moiteur) | Blocks self-destruct moves (Explosion, Self-Destruct) and Final Gambit's recoil, from anywhere on the field |
+| **Healer** (Cœur Soin) | 30% chance at end of turn to cure a major status condition on each ally within radius 2 |
+| **Friend Guard** (Garde-Ami) | Allies within radius 2 take ×0.75 damage; stacks with Reflect/Light Screen (down to ×0.375 combined) |
+| **Sticky Hold** (Glu) | The holder's item cannot be removed, stolen, swapped, or knocked off |
+
 ---
 
 ## Weather
@@ -845,4 +878,238 @@ Weather is set by a move (Sunny Day, Rain Dance, Sandstorm, Snowscape) and lasts
 - **Synthesis** (Soin) heals 50% normally, 2/3 under Sun, 25% under other weather.
 - **Cloud Nine** (Ciel Gris) suppresses all weather effects as long as the holder is active.
 - **Chlorophyll** / **Swift Swim** / **Sand Veil** activate on the turn start and are announced in the battle log.
+
+---
+
+## One-Hit KO moves (v2026.7.1)
+
+Four signature moves that KO the target outright on a successful hit — reimagined as tactical shapes rather than a single target.
+
+| Move | Type | Shape | Accuracy |
+|------|------|-------|----------|
+| **Abîme** (Fissure) | Ground | Straight line, 3 tiles | 30% |
+| **Guillotine** | Normal, contact | Single target | 30% |
+| **Empal'Korne** (Horn Drill) | Normal, contact | Piercing line, 2 tiles | 30% |
+| **Glaciation** (Sheer Cold) | Ice | Cone, 2 tiles | 30% if the user is Ice-type, 20% otherwise |
+
+- The accuracy roll is **flat** — it ignores accuracy/evasion stages, accuracy-boosting abilities and items, Gravity, and weather. Locked-on targets are always hit.
+- Hitting multiple targets (line/cone shapes) rolls the accuracy check **independently for each target** — a single cast can KO zero, one, or several Pokemon.
+- **Counters**: **Sturdy** (Fermeté) grants total immunity (bypassed by Mold Breaker). **Focus Sash** (Baie Ceinture) and **Endure** (Ténacité) leave the target at 1 HP. **Protect** / **Detect** (Protection / Détection) block it entirely. **Substitute** (Clonage) absorbs the hit. Standard type immunities apply (Ghost vs. Normal, Flying/Levitate vs. Ground), plus a special rule: **Ice-type Pokemon are immune to Glaciation**.
+
+---
+
+## Sacrifice & self-KO moves (v2026.7.1)
+
+Moves where the user faints on purpose in exchange for a powerful effect.
+
+| Move | Effect |
+|------|--------|
+| **Explosion** | Self-KO + large AoE damage centered on the user |
+| **Explo-Brume** (Misty Explosion) | Same as Explosion, Fairy-type |
+| **Souvenir** (Memento) | Self-KO + lowers the target's Attack and Sp. Attack by 2 stages |
+| **Tout ou Rien** (Final Gambit) | Deals fixed damage equal to the user's current HP (Fighting-type, full type effectiveness applies); the user only faints if the hit actually connects |
+| **Vœu Soin** (Healing Wish) | The game's **first revive move**. Targets any tile within range 3: a fainted ally is revived at 50% max HP, a living one is healed to 100% HP; either way, status conditions are cleared and the user faints |
+| **Lien du Destin** (Destiny Bond) | Self-only volatile: if the user is KO'd before its next turn, whoever landed the finishing blow faints too |
+| **Rancune** (Grudge) | Self-only volatile: if the user is KO'd by a move before its next turn, that move is permanently locked out for the attacker for the rest of the battle |
+
+Explosion and Misty Explosion are blocked by **Damp** (Moiteur). The other self-KO moves in this family are **not** blocked by Damp — the user faints regardless once its effect resolves.
+
+---
+
+## Held-item moves (v2026.7.1)
+
+Twelve moves that steal, remove, swap, throw, or eat the target's held item.
+
+| Move | Effect |
+|------|--------|
+| **Sabotage** (Knock Off) | ×1.5 damage if the target holds a removable item, then removes it |
+| **Larcin** (Thief) | Damage + steals the target's item, only if the user is holding nothing |
+| **Implore** (Covet) | Same as Larcin (different flavor) |
+| **Tour de Magie** (Trick) | Swaps items with the target unconditionally (fails only if both sides are empty-handed) |
+| **Passe-Passe** (Switcheroo) | Same as Trick |
+| **Dégommage** (Fling) | Throws the user's held item at the target for damage (power depends on the item); some items add a secondary effect (Flame Orb burns, Toxic Orb badly poisons, King's Rock / Razor Fang flinch, a thrown Berry is eaten by the target) |
+| **Picore** (Pluck) | Damage; if the target holds a Berry, the user eats it (and gets its effect) |
+| **Piqûre** (Bug Bite) | Same as Pluck |
+| **Calcination** (Incinerate) | Damage; destroys the target's Berry or Gem with no effect triggered |
+| **Gaz Corrosif** (Corrosive Gas) | Removes the target's item entirely, no damage |
+| **Recyclage** (Recycle) | Restores the user's own item after it was consumed |
+| **Éructation** (Belch) | High-power move, usable only after the user has eaten a Berry this battle |
+
+**Substitute** (Clonage) blocks the item-manipulation part of all these moves (damage still lands on the decoy normally). **Sticky Hold** (Glu) blocks any removal, theft, or swap targeting its holder.
+
+---
+
+## Move-copying moves (v2026.7.1)
+
+| Move | Effect |
+|------|--------|
+| **Métronome** (Metronome) | Uses a random move from the entire implemented move pool |
+| **Blabla Dodo** (Sleep Talk) | Uses a random move from the user's own moveset; usable only while asleep |
+| **Mimique** (Mirror Move) | Repeats the target's last used move |
+| **Photocopie** (Copycat) | Repeats the last move used by anyone on the field |
+| **Copie** (Mimic) | Permanently replaces its own slot with the target's last used move |
+| **Gribouille** (Sketch) | Same as Mimic |
+
+For random picks (Metronome, Sleep Talk), the game reveals the **shape** of the rolled move on the grid before you aim — but hides its name until it resolves.
+
+---
+
+## Type-changing moves (v2026.7.1)
+
+| Move | Effect |
+|------|--------|
+| **Conversion** | User becomes the type of the first move in its own moveset |
+| **Conversion 2** | User becomes a type that resists the target's last used move |
+| **Copie-Type** (Reflect Type) | User copies the target's current type(s) |
+| **Détrempage** (Soak) | Target becomes pure Water-type |
+| **Flamme Ultime** (Burn Up) | Fire-type damage move; on hit, the user loses its Fire typing for the rest of the battle (fails entirely if the user isn't Fire-type) |
+
+These mutate a Pokemon's type **mid-battle** — badges in the info panel always reflect the current, effective type.
+
+---
+
+## Ability-manipulation moves (v2026.7.1)
+
+| Move | Effect |
+|------|--------|
+| **Soucigraine** (Worry Seed) | Overwrites the target's ability with Insomnia and wakes it up |
+| **Suc Digestif** (Gastro Acid) | Suppresses the target's ability for the rest of the battle |
+| **Imitation** (Role Play) | The user copies the target's current ability |
+| **Échange** (Skill Swap) | The user and target trade abilities |
+
+If a target loses Levitate mid-battle this way while hovering over lava, deep water, or a trap, the consequences (drowning, burning, getting trapped) apply **immediately**.
+
+---
+
+## Stat-manipulation moves (v2026.7.1)
+
+Moves that reset, copy, invert, or trade **stat stages** rather than raising or lowering them directly.
+
+| Move | Effect |
+|------|--------|
+| **Buée Noire** (Haze) | Resets the stat stages of every Pokemon (allies, enemies, and the user) within radius 3 |
+| **Boost** (Psych Up) | User copies the target's current stat stages |
+| **Bain de Smog** (Clear Smog) | Poison-type damage move; resets the target's stat stages after the hit |
+| **Renversement** (Topsy-Turvy) | Inverts all of the target's stat stages (a +2 becomes a −2) |
+| **Permugarde** (Guard Swap) | User and target trade Defense and Sp. Defense stages |
+| **Permuforce** (Power Swap) | User and target trade Attack and Sp. Attack stages |
+| **Permuvitesse** (Speed Swap) | User and target trade their **raw Speed stat** (not just stages) |
+| **Permucœur** (Heart Swap) | User and target trade all 7 stat stages |
+
+Most of these are blocked by **Substitute** (Clonage) when used against an enemy target. Haze ignores Substitute (it's a field-wide reset, not a targeted debuff).
+
+---
+
+## Field-wide moves (v2026.7.1)
+
+Large-scale effects, distinct from the smaller Field Terrain zones described above.
+
+| Move | Effect |
+|------|--------|
+| **Gravité** (Gravity) | Radius-3 zone: Flying-type and levitating Pokemon inside are grounded (lose their Ground immunity), accuracy is boosted ×5/3 against defenders in the zone, and aerial moves (Fly, Bounce) are blocked for casters inside |
+| **Zone Étrange** (Wonder Room) | Radius-3 zone: swaps Defense and Sp. Defense for any Pokemon inside during damage calculation |
+| **Zone Magique** (Magic Room) | Radius-3 zone: neutralizes held item effects for any Pokemon inside (the item stays equipped, just inert) |
+| **Vent Arrière** (Tailwind) | A single global directional wind (N/S/E/W) — not a zone. Any Pokemon on either team facing with the wind gains ×1.5 CT (acts more often) |
+
+Gravity, Wonder Room, and Magic Room are posed like Field Terrains (re-casting on the same spot replaces it, elsewhere it coexists) and last 5 turns of the caster's clock with a ghost timer. Tailwind is unique and global — re-casting it replaces the direction and resets its duration.
+
+---
+
+## Phazing moves (v2026.7.1)
+
+This game has no bench, so canonical "switch the target out" moves eject them back to their own **spawn zone** instead.
+
+| Move | Effect |
+|------|--------|
+| **Cyclone** (Whirlwind) | Ejects every enemy adjacent to the user, 0 damage |
+| **Hurlement** (Roar) | Sound-based cone attack; ejects every enemy hit, 0 damage — pierces Substitute |
+| **Projection** (Circle Throw) | Fighting-type contact damage, then ejects the target |
+| **Anti-Air** (Smack Down) | See Utility-damage moves below — grounds a Flying target rather than ejecting it |
+
+The ejected Pokemon keeps its stat stages and volatile statuses — this is a **repositioning**, not a full switch reset. If no safe tile is available in the target's spawn zone, the move fizzles for that target.
+
+---
+
+## Lock-in & multi-turn moves (v2026.7.1)
+
+Moves that force the user to repeat the same attack for 2-3 turns.
+
+| Move | Type | Lock-in |
+|------|------|---------|
+| **Mania** (Thrash) | Normal | 2-3 turns → self-Confusion |
+| **Danse Fleurs** (Petal Dance) | Grass | 2-3 turns → self-Confusion |
+| **Colère** (Outrage) | Dragon | 2-3 turns → self-Confusion |
+| **Grand Courroux** (Raging Fury) | Fire | 2-3 turns → self-Confusion |
+| **Brouhaha** (Uproar) | Normal, sound | 3 turns, no Confusion; a mobile radius-3 aura prevents (and wakes up) sleeping Pokemon nearby |
+| **Ball'Glace** (Ice Ball) | Ice | Snowball clone of Rollout — no lock-in, power and range increase with consecutive casts |
+
+On this tactical grid, only the **move choice** is locked — you can still move and re-target freely each turn during the lock-in, and the player picks a new target every turn just like Taunt or Encore.
+
+---
+
+## Priority & timing moves (v2026.7.1)
+
+This game has no move priority system — turn order runs entirely on Charge Time. This family reinterprets priority-flavored canon moves through other mechanics.
+
+| Move | Mechanic |
+|------|----------|
+| **Bluff** (Fake Out) | Usable only on the user's very first action of the battle; guaranteed flinch |
+| **Escarmouche** (First Impression) | Usable only on the user's very first action of the battle; high power |
+| **Coup Bas** (Sucker Punch) | Only lands if the target's most recent action was an attack — otherwise it whiffs (CT is still spent) |
+| **Mitra-Poing** (Focus Punch) | Charges for a turn; any direct hit taken during the charge cancels the attack |
+| **Bec-Canon** (Beak Blast) | Charges for a turn; the user burns anyone who makes contact with it during the charge, without canceling the attack (no Gen 1 learner yet) |
+| **Carapiège** (Shell Trap) | Charges for a turn; only fires if the user takes a **physical** hit during the charge, hitting everyone (allies included) in a radius-1 zone (no Gen 1 learner yet) |
+
+---
+
+## Crit-focused moves (v2026.7.1)
+
+| Move | Effect |
+|------|--------|
+| **Puissance** (Focus Energy) | +2 persistent crit stages on the user |
+| **Affilage** (Laser Focus) | Guarantees a critical hit on the user's very next offensive move |
+| **Cri Draconique** (Dragon Cheer) | +1 crit stage for an ally (+2 if that ally is Dragon-type) |
+| **Yama Arashi** (Storm Throw) | Fighting-type damage move that always crits |
+| **Dark Lariat** (Darkest Lariat) | Dark-type damage move that ignores the target's Defense and Sp. Defense stat boosts |
+
+Effects that force a critical hit are still blocked by **Battle Armor** / **Shell Armor** (Coque Armure / Muscle Coque) on the target.
+
+---
+
+## Utility-damage moves (v2026.7.1)
+
+| Move | Effect |
+|------|--------|
+| **Faux-Chage** (False Swipe) | Normal-type damage move that can never knock out — always leaves at least 1 HP |
+| **Croc Fatal** (Super Fang) | Deals damage equal to half the target's **current** HP; can KO |
+| **Ruse** (Feint) | Hits even through Protect / Detect |
+| **Anti-Air** (Smack Down) | Rock-type damage move; permanently grounds a Flying-type or levitating target (removes Ground immunity, cancels an in-progress Fly/Bounce charge) |
+| **Poursuite** (Pursuit) | Deals double damage when it lands on a target's exposed back (stacks with the universal back-attack bonus, for ×2.3 total) |
+| **Corps Perdu** (Vital Throw) | Never misses |
+
+---
+
+## Buff & status moves (v2026.7.1)
+
+| Move | Effect |
+|------|--------|
+| **Malédiction** (Curse) | If the user is Ghost-type: sacrifices 50% of its own max HP to inflict an unlimited 25%-per-turn damage-over-time curse on a target within range 3. Otherwise: self-buff, −1 Speed / +1 Attack / +1 Defense |
+| **Bâillement** (Yawn) | The target falls asleep at the **start of its following turn**, giving it one last action first |
+| **Cognobidon** (Belly Drum) | Sacrifices 50% of the user's max HP to max out its Attack (+6 stages) instantly |
+| **Acupression** (Acupressure) | +2 stages to one randomly chosen combat stat (Attack, Defense, Sp. Attack, Sp. Defense, or Speed) — targetable on the user or an ally |
+| **Attraction** (Attract) | Infatuates a target of the opposite gender |
+| **Vol Magnétik** (Magnet Rise) | Full levitation for 5 turns — immune to Ground moves, floats over lava, deep water, and ground traps. Canceled early by Gravity or by being grounded (Smack Down); if it expires over hazardous terrain, the terrain effect applies immediately |
+
+---
+
+## Grid-targeting moves (v2026.7.1)
+
+Reinterpretations of canonical "redirect the opponent's attention" moves for the tactical grid.
+
+| Move | Effect |
+|------|--------|
+| **Par Ici** (Follow Me) | Every enemy within a radius-4 diamond around the user turns to face the user, exposing their back to the user's allies |
+| **Poudre Fureur** (Rage Powder) | Same as Follow Me, plus it's a powder move (blocked by Grass-type targets, Overcoat, and Safety Goggles) |
+| **Après Vous** (After You) | An ally within range 3 is promoted to act **immediately next** in the turn order |
+| **Interversion** (Ally Switch) | The user and an ally within range 3 swap positions; terrain effects (lava, deep water, traps) re-trigger at both arrival tiles |
 

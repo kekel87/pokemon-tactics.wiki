@@ -6,6 +6,39 @@ Historique des versions orienté joueur. Pour les détails techniques, voir les 
 
 ---
 
+## v2026.7.1 — 11 juillet 2026 — 500 capacités, K.O. en un coup & interactions d'objets
+
+### Nouveautés
+
+Une énorme mise à jour de contenu : le roster de capacités franchit le cap des **500 capacités** (411 → 500), avec **89 nouvelles capacités** réparties sur une douzaine de nouvelles familles, plus **8 nouveaux talents** et **12 nouveaux objets tenus**.
+
+- **K.O. en un coup** — Abîme (Fissure), Glaciation (Sheer Cold), Guillotine et Empal'Korne (Horn Drill), réinventées en formes tactiques (ligne, cône, cible unique). Elles mettent K.O. instantanément au contact, avec une panoplie complète de contres : Fermeté (Sturdy) accorde l'immunité totale, Baie Ceinture (Focus Sash) / Ténacité (Endure) laissent la cible à 1 PV, Protection (Protect) bloque, Clonage (Substitute) absorbe le coup.
+- **Sacrifice et self-K.O.** — Explosion, Explo-Brume (Misty Explosion), Souvenir (Memento), Tout ou Rien (Final Gambit), ainsi que le **premier move de résurrection** du jeu, Vœu Soin (Healing Wish) — ressuscite un allié K.O. à 50% de ses PV max, ou soigne intégralement un allié vivant. Lien du Destin (Destiny Bond) et Rancune (Grudge) punissent celui qui met le lanceur K.O.
+- **Capacités de manipulation d'objet tenu (12)** — volez, retirez, échangez, lancez ou dévorez l'objet tenu de la cible : Sabotage (Knock Off), Larcin (Thief), Implore (Covet), Tour de Magie (Trick), Passe-Passe (Switcheroo), Dégommage (Fling), Picore (Pluck), Piqûre (Bug Bite), Calcination (Incinerate), Gaz Corrosif (Corrosive Gas), Recyclage (Recycle) et Éructation (Belch).
+- **Capacités de copie de move** — Métronome (Metronome) et Blabla Dodo (Sleep Talk) déclenchent une capacité aléatoire (le plateau révèle la forme de la capacité tirée avant de viser, sans en dévoiler le nom) ; Mimique (Mirror Move), Photocopie (Copycat), Copie (Mimic) et Gribouille (Sketch) copient la dernière capacité utilisée par un adversaire.
+- **Capacités de manipulation de type** — Conversion, Conversion 2, Copie-Type (Reflect Type), Détrempage (Soak) et Flamme Ultime (Burn Up) changent le typage d'un Pokemon en plein combat.
+- **Capacités de manipulation de talent** — Soucigraine (Worry Seed), Suc Digestif (Gastro Acid), Imitation (Role Play) et Échange (Skill Swap) écrasent, suppriment, copient ou échangent les talents à la volée.
+- **Capacités de manipulation de stats** — Buée Noire (Haze), Boost (Psych Up), Bain de Smog (Clear Smog), Renversement (Topsy-Turvy), Permugarde (Guard Swap), Permuforce (Power Swap), Permuvitesse (Speed Swap) et Permucœur (Heart Swap) pour réinitialiser, copier, inverser ou échanger les crans de stats.
+- **Capacités de champ global** — Gravité (Gravity), Zone Étrange (Wonder Room) et Zone Magique (Magic Room) en grandes zones de rayon 3, et Vent Arrière (Tailwind) en effet de vent global.
+- **Capacités de phazing** — Cyclone (Whirlwind), Hurlement (Roar) et Projection (Circle Throw) éjectent une cible vers sa zone de spawn.
+- **Capacités de verrouillage multi-tour** — Mania (Thrash), Danse Fleurs (Petal Dance), Colère (Outrage) et Grand Courroux (Raging Fury) vous enchaînent 2-3 tours de rage forcée ; Brouhaha (Uproar) ajoute une aura anti-sommeil ; Ball'Glace (Ice Ball) est un clone snowball de Roulade.
+- **Capacités de priorité et de timing** — Bluff (Fake Out), Escarmouche (First Impression), Coup Bas (Sucker Punch), ainsi que des capacités de charge réactive qui s'arment si l'on est frappé : Mitra-Poing (Focus Punch), Bec-Canon (Beak Blast), Carapiège (Shell Trap).
+- **Capacités axées sur les coups critiques** — Puissance (Focus Energy) et Affilage (Laser Focus) pour des crans de critique supplémentaires, Yama Arashi (Storm Throw) pour un critique garanti, Dark Lariat (Darkest Lariat) pour ignorer les crans défensifs de la cible, et Cri Draconique (Dragon Cheer) pour booster le taux de critique d'un allié.
+- **Capacités de dégâts utilitaires** — Faux-Chage (False Swipe, ne met jamais K.O.), Croc Fatal (Super Fang, divise les PV actuels par deux), Ruse (Feint, traverse Protection), Anti-Air (Smack Down, cloue les Volants au sol), Poursuite (Pursuit, double les dégâts dans le dos) et Corps Perdu (Vital Throw, ne rate jamais).
+- **Capacités de buff et de statut** — Malédiction (Curse), Bâillement (Yawn), Cognobidon (Belly Drum), Acupression (Acupressure), Attraction (Attract) et Vol Magnétik (Magnet Rise, lévite pendant 5 tours, survole la lave, l'eau profonde et les pièges).
+- **Capacités de ciblage grille** — Par Ici (Follow Me), Poudre Fureur (Rage Powder), Après Vous (After You) et Interversion (Ally Switch), réinterprétées pour la grille tactique.
+
+**Nouveaux talents (8)** : Sans Limite (Sheer Force), Sérénité (Serene Grace), Brise Moule (Mold Breaker), Gloutonnerie (Gluttony), Tension (Unnerve), Moiteur (Damp), Cœur Soin (Healer), Glu (Sticky Hold).
+
+**Nouveaux objets tenus (12)** : Veste de Combat (Assault Vest), Grosse Racine (Big Root), Herbe Mental (Mental Herb), Ballon (Air Balloon), Lunettes Filtre (Safety Goggles), Pare-Effet (Protective Pads), Talisman Sain (Clear Amulet), Gant de Boxe (Punching Glove), Spray Gorge (Throat Spray), Métronome (Metronome), Bouton Fuite (Eject Button), Carton Rouge (Red Card).
+
+### Corrections
+
+- Le texte d'efficacité de type qui chevauchait le chiffre de dégâts sur les coups multiples / secondaires est corrigé.
+- L'aperçu de charge qui s'affichait à tort pour les capacités qui sautent leur tour de charge en plein soleil (ex : Lance-Soleil sous soleil) est corrigé.
+
+---
+
 ## v2026.6.4 — 22 juin 2026 — Gen 1 complet, 92 objets, 95 talents & nouvelles mécaniques
 
 ### Nouveautés

@@ -6,6 +6,39 @@ Player-focused version history. For technical details, see the GitHub Releases.
 
 ---
 
+## v2026.7.1 — July 11, 2026 — 500 Moves, One-Hit KOs & Item Interactions
+
+### What's New
+
+This is a huge content release: the move roster crosses the **500-move milestone** (411 → 500), with **89 new moves** across a dozen new families, plus **9 new abilities** and **12 new held items**.
+
+- **One-hit KO moves** — Fissure (Abîme), Sheer Cold (Glaciation), Guillotine, and Horn Drill (Empal'Korne), reimagined as tactical shapes (line, cone, single). They flat-out KO on hit, with a full set of counters: Sturdy (Fermeté) grants immunity, Focus Sash (Baie Ceinture) / Endure (Ténacité) leaves the target at 1 HP, Protect (Protection) blocks, Substitute (Clonage) absorbs it.
+- **Sacrifice & self-KO moves** — Explosion, Misty Explosion (Explo-Brume), Memento (Souvenir), Final Gambit (Tout ou Rien), plus the game's **first revive move**, Healing Wish (Vœu Soin) — brings a fainted ally back at 50% HP, or fully heals a living one. Destiny Bond (Lien du Destin) and Grudge (Rancune) punish whoever KOs the user.
+- **Held-item moves (12)** — steal, knock off, swap, fling, or devour the target's held item: Knock Off (Sabotage), Thief (Larcin), Covet (Implore), Trick (Tour de Magie), Switcheroo (Passe-Passe), Fling (Dégommage), Pluck (Picore), Bug Bite (Piqûre), Incinerate (Calcination), Corrosive Gas (Gaz Corrosif), Recycle (Recyclage), and Belch (Éructation).
+- **Move-copying moves** — Metronome (Métronome) and Sleep Talk (Blabla Dodo) fire a random move (the board reveals the picked move's shape before you aim, without spoiling its name); Mirror Move (Mimique), Copycat (Photocopie), Mimic (Copie), and Sketch (Gribouille) copy an opponent's last move.
+- **Type-changing moves** — Conversion, Conversion 2, Reflect Type (Copie-Type), Soak (Détrempage), and Burn Up (Flamme Ultime) change a Pokemon's typing mid-battle.
+- **Ability-manipulation moves** — Worry Seed (Soucigraine), Gastro Acid (Suc Digestif), Role Play (Imitation), and Skill Swap (Échange) overwrite, suppress, copy, or trade abilities on the fly.
+- **Stat-manipulation moves** — Haze (Buée Noire), Psych Up (Boost), Clear Smog (Bain de Smog), Topsy-Turvy (Renversement), Guard Swap (Permugarde), Power Swap (Permuforce), Speed Swap (Permuvitesse), and Heart Swap (Permucœur) to reset, copy, invert, or trade stat boosts.
+- **Field-wide moves** — Gravity (Gravité), Wonder Room (Zone Étrange), and Magic Room (Zone Magique) as large radius-3 zone effects, plus Tailwind (Vent Arrière) as a global wind effect.
+- **Phazing moves** — Whirlwind (Cyclone), Roar (Hurlement), and Circle Throw (Projection) eject a target back toward its spawn zone.
+- **Lock-in & multi-turn moves** — Thrash (Mania), Petal Dance (Danse Fleurs), Outrage (Colère), and Raging Fury (Grand Courroux) lock you into 2-3 turns of self-locking rampage; Uproar (Brouhaha) adds an anti-sleep aura; Ice Ball (Ball'Glace) is a snowball clone of Rollout.
+- **Priority & timing moves** — Fake Out (Bluff), First Impression (Escarmouche), Sucker Punch (Coup Bas), plus reactive charge moves that arm when hit: Focus Punch (Mitra-Poing), Beak Blast (Bec-Canon), Shell Trap (Carapiège).
+- **Crit-focused moves** — Focus Energy (Puissance) and Laser Focus (Affilage) for extra crit stages, Storm Throw (Yama Arashi) for a guaranteed crit, Dark Lariat (Darkest Lariat) to ignore the target's defensive boosts, and Dragon Cheer (Cri Draconique) to boost an ally's crit chance.
+- **Utility-damage moves** — False Swipe (Faux-Chage, never KOs), Super Fang (Croc Fatal, halves current HP), Feint (Ruse, hits through Protect), Smack Down (Anti-Air, grounds Flyers), Pursuit (Poursuite, double damage from behind), and Vital Throw (Corps Perdu, never misses).
+- **Buff & status moves** — Curse (Malédiction), Yawn (Bâillement), Belly Drum (Cognobidon), Acupressure (Acupression), Attract (Attraction), and Magnet Rise (Vol Magnétik, levitate for 5 turns, floating over lava, deep water, and traps).
+- **Grid-targeting moves** — Follow Me (Par Ici), Rage Powder (Poudre Fureur), After You (Après Vous), and Ally Switch (Interversion), reinterpreted for the tactical grid.
+
+**New abilities (9)**: Sheer Force (Sans Limite), Serene Grace (Sérénité), Mold Breaker (Brise Moule), Gluttony (Gloutonnerie), Unnerve (Tension), Damp (Moiteur), Healer (Cœur Soin), Friend Guard (Garde-Ami), Sticky Hold (Glu).
+
+**New held items (12)**: Assault Vest (Veste de Combat), Big Root (Grosse Racine), Mental Herb (Herbe Mental), Air Balloon (Ballon), Safety Goggles (Lunettes Filtre), Protective Pads (Pare-Effet), Clear Amulet (Talisman Sain), Punching Glove (Gant de Boxe), Throat Spray (Spray Gorge), Metronome (Métronome), Eject Button (Bouton Fuite), Red Card (Carton Rouge).
+
+### Bug Fixes
+
+- Fixed the type-effectiveness text overlapping the damage number on multi-hit / secondary hits.
+- Fixed the charge-up preview showing incorrectly for moves that skip their charge turn in harsh sunlight (e.g. Solar Beam under sun).
+
+---
+
 ## v2026.6.4 — June 22, 2026 — Gen 1 Complete, 92 Items, 95 Abilities & New Mechanics
 
 ### What's New
