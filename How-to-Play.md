@@ -12,13 +12,13 @@ Pokemon Tactics is a turn-based tactical combat game played on an isometric grid
 
 ### 1. Map selection
 
-When starting a match, you are shown a map selection screen with a **live isometric preview** of each map as you hover over it. Choose from 8 thematic maps, each with its own terrain character. See the [Maps](Maps) page for details.
+When starting a match, you are shown a map selection screen with a **live isometric preview** of each map as you hover over it. Choose from 9 thematic maps, each with its own terrain character. See the [Maps](Maps) page for details.
 
 ### 2. Team Builder (optional, before starting a match)
 
 From the main menu, open the **Team Builder** to create and save teams:
 
-- Pick 6 Pokemon from the 150 available (full Gen 1 roster: pre-evolutions, final evolutions, and legendaries — Ditto excluded)
+- Pick 6 Pokemon from the 151 available (full Gen 1 roster: pre-evolutions, final evolutions, legendaries, and Ditto)
 - For each slot: choose an **ability**, a **held item**, a **nature**, **4 moves**, and set **Stat Points** (SP)
 - Use **OP Set presets** (1–3 per Pokemon) or configure everything manually
 - Import/export teams in **Pokemon Showdown format**

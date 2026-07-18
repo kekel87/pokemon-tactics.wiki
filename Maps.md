@@ -2,7 +2,7 @@
 
 # Maps
 
-Pokemon Tactics features 8 thematic maps, each with its own dominant terrain and tactical character. All maps support 1v1, 2v2, 3v3, and larger formats (up to 12 teams).
+Pokemon Tactics features 9 thematic maps, each with its own dominant terrain and tactical character. All maps support 1v1, 2v2, 3v3, and larger formats (up to 12 teams).
 
 The map is chosen at the start of each match from the selection screen, with a **live isometric preview**.
 
@@ -88,6 +88,16 @@ An open snowy plain with slippery ice patches and scattered boulders. Snow slows
 
 ---
 
+## The Wall (Le Mur)
+
+**Size**: 16×16 | **Tags**: ice, elevation, falls
+
+A pyramidal ice wall towers over the center (height ≈4), with sheer cliffs on most sides and only two ramps, at the map's east and west edges, offering safe passage up or down. The whole plateau and its surroundings are covered in ice.
+
+**Tips**: This map is built for ring-outs — see [Ring-outs](Mechanics#ring-outs-v202672) on the Mechanics page. A knockback move (Dragon Tail, Skull Bash, Dragon Rush) used near the edge can send an enemy falling off the plateau (instant KO from height 4+) or sliding across the ice into a wall, a hazard, or straight over the edge. Ice and Flying-type Pokemon never slide and are immune to fall damage — they can fight safely at the edges.
+
+---
+
 ## Summary
 
 | Map | Size | Dominant terrain | Main hazard |
@@ -100,3 +110,4 @@ An open snowy plain with slippery ice patches and scattered boulders. Snow slows
 | Dunes and Ruins | 14×14 | Sand / Elevation | Blocked LoS, slow dunes |
 | Pontoon Archipelago | 14×14 | Deep water | Lethal falls |
 | Tundra | 12×12 | Snow / Ice | Slides, boulders |
+| The Wall | 16×16 | Ice / Elevation | Ring-outs (falls, slides) |

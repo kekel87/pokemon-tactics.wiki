@@ -6,6 +6,22 @@ Player-focused version history. For technical details, see the GitHub Releases.
 
 ---
 
+## v2026.7.2 — July 18, 2026 — Transform, Ring-Outs & Gen 1 Complete
+
+### What's New
+
+- **Transform is here** — Ditto joins the roster with the Transform move and the Imposter ability. On copy, it becomes the target: same species, stats, moves, ability, and typing for the rest of the battle (Imposter triggers automatically on entry).
+- **New map: The Wall** — a pyramidal ice arena built around ring-outs. Knockback moves (Dragon Tail, Skull Bash, Dragon Rush) can shove a Pokemon off the plateau or send it sliding across the ice into a wall, a hazard, or straight off the edge for a KO.
+- **Gen 1 content is essentially complete** — added the last 9 learnable moves (Spit Up, Swallow, Upper Hand, Venom Drench, Moonlight, Morning Sun, Guard Split, Steel Beam, Hail) and the last 7 abilities (Harvest, Unburden, Arena Trap, Neutralizing Gas, Frisk, Forewarn, Anticipation), plus a batch of new held items. Every roster Pokemon now has its full kit.
+- **14 new ready-to-play sets** — signature competitive builds like a Belly Drum Snorlax, a Focus Punch Primeape, a Sucker Punch Gengar, and a Fake Out Kangaskhan, playable straight from the set list.
+
+### Improvements
+
+- **Smarter AI across the board** — a three-pass overhaul teaches the AI dozens of tactics it used to ignore: it now hunts ring-outs on The Wall (knockback into a fall or ice slide = KO), climbs for high-ground damage, values stat manipulation, item disruption, self-KO gambits, redirection, ability manipulation, healing and revival moves, and speed/field control instead of just picking the biggest raw hit.
+- **Broader team-building** — new held items (Focus Band, Loaded Dice, Float Stone, trap-boosting items, and more) and multi-ally buff moves (Howl, Magnetic Flux) open up new strategies.
+
+---
+
 ## v2026.7.1 — July 11, 2026 — 500 Moves, One-Hit KOs & Item Interactions
 
 ### What's New

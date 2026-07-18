@@ -4,7 +4,7 @@
 
 **Un jeu de combat tactique qui mêle Pokemon et Final Fantasy Tactics Advance.**
 
-Pokemon Tactics est un projet fan-made, non commercial, qui transpose les combats Pokemon sur une grille tactique isométrique. Composez votre équipe parmi les 150 Pokemon Gen 1 (roster complet : pré-évolutions, évolutions finales et légendaires — Métamorph exclu), positionnez-les sur le champ de bataille et écrasez vos adversaires avec des attaques de zone, des statuts, la météo, la gestion de la hauteur et un positionnement soigné — avec le feu ami activé.
+Pokemon Tactics est un projet fan-made, non commercial, qui transpose les combats Pokemon sur une grille tactique isométrique. Composez votre équipe parmi les 151 Pokemon Gen 1 (roster complet : pré-évolutions, évolutions finales, légendaires et Métamorph), positionnez-les sur le champ de bataille et écrasez vos adversaires avec des attaques de zone, des statuts, la météo, la gestion de la hauteur et un positionnement soigné — avec le feu ami activé.
 
 **[Jouer sur itch.io](https://kekel87.itch.io/pokemon-tactics)** | **[Jouer sur GitHub Pages](https://kekel87.github.io/pokemon-tactics/)** — également disponible en local hot-seat (1v1 jusqu'à 12 joueurs) avec des adversaires IA.
 
@@ -22,7 +22,7 @@ Composez une équipe de 6 Pokemon : choisissez l'espèce, le talent, l'objet ten
 
 - **[Comment jouer](Comment-jouer)** — Contrôles, déroulement d'une partie et mécaniques principales
 - **[Mécaniques](Mécaniques)** — Formules de dégâts, Charge Time, hauteur, terrains, ligne de vue
-- **[Cartes](Cartes)** — Les 8 cartes thématiques et leurs particularités
+- **[Cartes](Cartes)** — Les 9 cartes thématiques et leurs particularités
 - **[Changelog](Changelog-FR)** — Historique des versions
 - **[Feuille de route](Feuille-de-route)** — Ce qui arrive prochainement
 

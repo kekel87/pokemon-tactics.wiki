@@ -1113,3 +1113,33 @@ Des réinterprétations de capacités canon « rediriger l'attention de l'advers
 | **Après Vous** (After You) | Un allié dans un rayon 3 est promu pour agir **immédiatement après** dans l'ordre des tours |
 | **Interversion** (Ally Switch) | Le lanceur et un allié dans un rayon 3 échangent leurs positions ; les effets de terrain (lave, eau profonde, pièges) se redéclenchent sur les deux cases d'arrivée |
 
+---
+
+## Morphing et Imposteur (v2026.7.2)
+
+**Morphing** (Transform) transforme le lanceur en une copie intégrale de sa cible : même espèce, mêmes stats de base, mêmes crans de stats actuels, les quatre capacités de la cible (chacune avec 5 PP), le même talent et le même typage. La copie dure **jusqu'à la fin du combat** — elle ne s'estompe pas après un nombre de tours donné.
+
+- Les PV ne sont pas copiés : le lanceur conserve ses propres PV actuels et maximum.
+- Les objets tenus, statuts et effets volatils du lanceur ne sont pas affectés par la transformation.
+- Copier un Pokemon protégé par un Clonage, ou déjà transformé, échoue silencieusement.
+
+**Imposteur** (Imposter) est la version talent de cette mécanique : dès l'entrée en combat de son porteur, il déclenche automatiquement un Morphing sur l'ennemi vivant le plus proche sur la grille — sans consommer d'emplacement de capacité. Il ne se déclenche pas une seconde fois une fois la transformation effectuée, et refuse de copier une cible dont le talent effectif est lui-même Imposteur (pour éviter une boucle de miroir infinie).
+
+**Métamorph** (Ditto) est l'unique porteur d'Imposteur du roster actuel : 48 dans chaque stat de base, type Normal, et une seule capacité — Morphing — jusqu'à ce qu'il copie un adversaire.
+
+---
+
+## Ring-out (v2026.7.2)
+
+Certaines cartes permettent de remporter un combat en éjectant simplement un ennemi hors du champ de bataille, plutôt qu'en rognant ses PV.
+
+**Le Mur** est une arène de glace pyramidale de 16×16 construite autour de cette idée : un plateau de glace surélevé (hauteur ≈4) domine le centre, entouré de falaises abruptes sur la plupart des côtés, avec seulement deux rampes (aux bords est et ouest de la carte) offrant un passage sûr pour monter ou descendre.
+
+Une attaque à recul — **Draco-Queue** (Dragon Tail), **Coud'Krâne** (Skull Bash) ou **Draco-Charge** (Dragon Rush) — utilisée près du bord du plateau peut transformer un coup ordinaire en K.O., de deux façons :
+
+- **Chute depuis la hauteur** : repousser une cible hors du plateau applique le barème standard de dégâts de chute (voir [Hauteur et relief](#hauteur-et-relief)) — une chute de 4 niveaux ou plus (la hauteur totale du plateau) est un K.O. instantané.
+- **Réaction en chaîne sur la glace** : le plateau et ses abords étant couverts de glace, une cible qui atterrit sur la glace après un recul continue de glisser dans la même direction (voir [Terrains](#terrains)) jusqu'à percuter un obstacle, entrer en collision avec un autre Pokemon, ou atteindre le bord de la carte — transformant souvent une modeste poussée d'une case en une longue glissade qui l'envoie chuter du rebord.
+
+**Immunités** : les Pokemon de type Glace et Vol ne glissent jamais sur la glace et sont immunisés aux dégâts de chute — les choix les plus sûrs pour jouer agressivement près des bords du Mur.
+
+

@@ -6,6 +6,22 @@ Historique des versions orienté joueur. Pour les détails techniques, voir les 
 
 ---
 
+## v2026.7.2 — 18 juillet 2026 — Morphing, ring-outs & Gen 1 quasi complet
+
+### Nouveautés
+
+- **Le Morphing débarque** — Métamorph rejoint le roster avec la capacité Morphing et le talent Imposteur. En copiant sa cible, il en devient une réplique complète : même espèce, mêmes stats, mêmes attaques, même talent et même typage jusqu'à la fin du combat (Imposteur se déclenche tout seul à l'entrée).
+- **Nouvelle carte : Le Mur** — une arène de glace pyramidale pensée pour les projections hors de l'arène. Les attaques à recul (Draco-Queue, Coud'Krâne, Draco-Charge) peuvent éjecter un Pokemon du plateau ou l'envoyer glisser sur la glace jusqu'à un mur, un piège ou droit dans le vide pour un K.O.
+- **Le contenu Gen 1 est quasi complet** — ajout des 9 dernières attaques apprenables (Relâche, Avale, Prio-Parade, Piège de Venin, Rayon Lune, Aurore, Partage Garde, Métalaser, Grêle) et des 7 derniers talents (Récolte, Délestage, Piège Sable, Gaz Inhibiteur, Fouille, Prédiction, Anticipation), plus une fournée de nouveaux objets tenus. Chaque Pokemon du roster dispose désormais de sa panoplie complète.
+- **14 nouveaux sets prêts à jouer** — des builds compétitifs emblématiques comme un Ronflex Cognobidon, un Colossinge Mitra-Poing, un Ectoplasma Coup Bas ou un Kangourex Bluff, jouables directement depuis la liste des sets.
+
+### Améliorations
+
+- **Une IA bien plus futée** — une refonte en trois passes apprend à l'IA des dizaines de tactiques qu'elle ignorait : elle traque désormais les projections hors de l'arène sur Le Mur (recul vers une chute ou une glissade = K.O.), grimpe pour frapper en surplomb, exploite la manipulation de stats, la perturbation d'objets, les coups de sacrifice/auto-K.O., la redirection, la manipulation de talents, les moves de soin et de résurrection, ainsi que le contrôle de la vitesse et du terrain — au lieu de simplement choisir le plus gros coup brut.
+- **Team-building élargi** — de nouveaux objets tenus (Bandeau, Dé Pipé, Pierrallégée, objets renforçant les pièges, et d'autres) et des attaques de boost multi-alliés (Grondement, Magné-Contrôle) ouvrent de nouvelles stratégies.
+
+---
+
 ## v2026.7.1 — 11 juillet 2026 — 500 capacités, K.O. en un coup & interactions d'objets
 
 ### Nouveautés

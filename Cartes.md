@@ -2,7 +2,7 @@
 
 # Cartes
 
-Pokemon Tactics propose 8 cartes thématiques, chacune avec son terrain dominant et ses particularités tactiques. Toutes les cartes supportent les formats 1v1, 2v2, 3v3, et plus (jusqu'à 12 equipes).
+Pokemon Tactics propose 9 cartes thématiques, chacune avec son terrain dominant et ses particularités tactiques. Toutes les cartes supportent les formats 1v1, 2v2, 3v3, et plus (jusqu'à 12 equipes).
 
 La carte se choisit au début de chaque partie depuis l'écran de sélection avec une **prévisualisation isométrique en direct**.
 
@@ -88,6 +88,16 @@ Plaine enneigée ouverte avec des plaques de glace glissantes et des rochers dis
 
 ---
 
+## Le Mur (The Wall)
+
+**Taille** : 16×16 | **Tags** : glace, dénivelé, chute
+
+Un mur de glace pyramidal domine le centre (hauteur ≈4), entouré de falaises abruptes sur la plupart des côtés, avec seulement deux rampes, aux bords est et ouest de la carte, offrant un passage sûr pour monter ou descendre. Tout le plateau et ses abords sont couverts de glace.
+
+**Conseils** : Cette carte est pensée pour le ring-out — voir [Ring-out](Mécaniques#ring-out-v202672) sur la page Mécaniques. Une attaque à recul (Draco-Queue, Coud'Krâne, Draco-Charge) utilisée près du bord peut faire chuter un ennemi du plateau (K.O. instantané pour une hauteur de 4 niveaux ou plus) ou le faire glisser sur la glace jusqu'à un mur, un piège ou droit dans le vide. Les Pokemon de type Glace et Vol ne glissent jamais et sont immunisés aux dégâts de chute — ils peuvent combattre en toute sécurité près des bords.
+
+---
+
 ## Recapitulatif
 
 | Carte | Taille | Terrain dominant | Danger principal |
@@ -100,3 +110,4 @@ Plaine enneigée ouverte avec des plaques de glace glissantes et des rochers dis
 | Dunes et Ruines | 14×14 | Sable / Relief | LoS bloquée, dunes lentes |
 | Archipel des Pontons | 14×14 | Eau profonde | Chutes létales |
 | Toundra | 12×12 | Neige / Glace | Glissades, rochers |
+| Le Mur | 16×16 | Glace / Relief | Ring-out (chutes, glissades) |

@@ -10,9 +10,9 @@ Ce qui est jouable, ce qui est en cours et ce qui arrive pour Pokemon Tactics.
 
 Le système de combat complet est fonctionnel :
 
-- **81 Pokemon jouables** — toutes les évolutions finales Gen 1 + légendaires (Métamorph non encore implémenté)
+- **151 Pokemon jouables** — roster Gen 1 complet (pré-évolutions, évolutions finales, légendaires et Métamorph)
 - **Constructeur d'équipe** : choisissez 6 Pokemon, assignez talent, nature, objet tenu, 4 capacités, Points de Stat (PS). Import/export au format Showdown
-- **8 cartes thématiques** avec terrains variés (herbe haute, lave, glace, eau profonde, marécage...)
+- **9 cartes thématiques** avec terrains variés (herbe haute, lave, glace, eau profonde, marécage, pyramide de glace à ring-out...)
 - **Ecran de sélection de carte** avec prévisualisation isométrique en direct
 - **Système Charge Time** : tours dynamiques où les Pokemon rapides agissent plus souvent
 - **Timeline CT** prédictive (24 prochains tours, style FFX)
@@ -21,13 +21,13 @@ Le système de combat complet est fonctionnel :
 - **Terrains** : 9 types avec effets distinctifs (glissade sur glace, K.O. par lave...)
 - **Orientation** : +15% de dégâts dans le dos, -15% de face
 - **Undo de déplacement** avant d'attaquer
-- **147 capacités** couvrant 9 patterns de ciblage (cible unique, cône, ligne, croix, zone, slash, dash, blast, soi)
+- **512 capacités** couvrant 9 patterns de ciblage (cible unique, cône, ligne, croix, zone, slash, dash, blast, soi)
 - **Tableau des types** complet (18 types) avec STAB, immunités et doubles faiblesses
 - **Statuts** : brûlure, poison, poison grave, paralysie, gel, sommeil, confusion, vampigraine, piège
 - **Paliers de stat** (-6 à +6)
 - **Moves défensifs** : Abri, Riposte, Voile Miroir, Ténacité et plus
 - **Feu ami** sur toutes les attaques de zone
-- **52 talents** (Intimidation, Lévitation, Multiécaille, Soin Naturel, Pression, Cran, Calque, Œil Composé...)
+- **114 talents** (Intimidation, Lévitation, Multiécaille, Soin Naturel, Pression, Cran, Calque, Œil Composé...)
 - **25 natures** avec modificateurs ±10% sur les stats
 - **22 objets tenus** (Ceinture Choix, Restes, Orbe Vie, Ceinture Focale, Casque Gonflé, Baie Salace...)
 - **Points de Stat** (1 PS = 8 EV, 66 au total / 32 max par stat)

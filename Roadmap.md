@@ -10,9 +10,9 @@ What is playable now, what is in progress, and what is coming to Pokemon Tactics
 
 The full battle system is up and running:
 
-- **81 playable Pokemon** — all Gen 1 final evolutions + legendaries (Ditto not yet implemented)
+- **151 playable Pokemon** — full Gen 1 roster (pre-evolutions, final evolutions, legendaries, and Ditto)
 - **Team Builder**: pick 6 Pokemon, assign ability, nature, held item, 4 moves, Stat Points (SP). Import/export Showdown format
-- **8 thematic maps** with varied terrain (tall grass, lava, ice, deep water, swamp...)
+- **9 thematic maps** with varied terrain (tall grass, lava, ice, deep water, swamp, ring-out ice pyramid...)
 - **Map selection screen** with a live isometric preview
 - **Charge Time system**: dynamic turns where faster Pokemon act more often
 - **Predictive CT timeline** (next 24 turns, FFX-style)
@@ -21,13 +21,13 @@ The full battle system is up and running:
 - **9 terrain types** with distinct effects (ice slides, lethal lava landings...)
 - **Facing**: +15% damage from behind, -15% from the front
 - **Move undo** before attacking
-- **147 moves** covering 9 targeting patterns (single, cone, line, cross, zone, slash, dash, blast, self)
+- **512 moves** covering 9 targeting patterns (single, cone, line, cross, zone, slash, dash, blast, self)
 - **Full 18-type chart** with STAB, immunities, and double weaknesses
 - **Status conditions**: burn, poison, badly poisoned, paralysis, freeze, sleep, confusion, seeded, trapped
 - **Stat stages** (-6 to +6)
 - **Defensive moves**: Protect, Counter, Mirror Coat, Endure, and more
 - **Friendly fire** on all AoE moves
-- **52 abilities** (Intimidate, Levitate, Multiscale, Natural Cure, Pressure, Guts, Trace, Compound Eyes...)
+- **114 abilities** (Intimidate, Levitate, Multiscale, Natural Cure, Pressure, Guts, Trace, Compound Eyes...)
 - **25 natures** with ±10% stat modifiers
 - **22 held items** (Choice Band, Leftovers, Life Orb, Focus Sash, Rocky Helmet, Salac Berry...)
 - **Stat Points** (1 SP = 8 EVs, 66 total / 32 per stat cap)

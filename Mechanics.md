@@ -1113,3 +1113,33 @@ Reinterpretations of canonical "redirect the opponent's attention" moves for the
 | **Après Vous** (After You) | An ally within range 3 is promoted to act **immediately next** in the turn order |
 | **Interversion** (Ally Switch) | The user and an ally within range 3 swap positions; terrain effects (lava, deep water, traps) re-trigger at both arrival tiles |
 
+---
+
+## Transform & Imposter (v2026.7.2)
+
+**Morphing** (Transform) turns the user into a full copy of the target: same species, same base stats, same current stat stages, the target's four moves (each with 5 PP), the same ability, and the same typing. The copy lasts **until the end of the battle** — it does not wear off after a set number of turns.
+
+- HP is not copied: the user keeps its own current and max HP.
+- Held items, status conditions, and volatile effects on the user are untouched by transforming.
+- Copying a Pokemon that is behind a Substitute, or that is already transformed, fails silently.
+
+**Imposteur** (Imposter) is the ability version: the instant its holder enters battle, it automatically Transforms into the nearest living enemy on the grid — no move slot required. It will not trigger a second time once already transformed, and it refuses to copy a target whose own ability is Imposter (to avoid an infinite mirror loop).
+
+**Métamorph** (Ditto) is the sole carrier of Imposter in the current roster: base 48 in every stat, Normal type, and a single move — Morphing — until it copies an opponent.
+
+---
+
+## Ring-outs (v2026.7.2)
+
+Some maps let you win a fight by simply shoving an enemy off the battlefield instead of chipping through its HP.
+
+**The Wall** (Le Mur) is a 16×16 pyramidal ice arena built around this idea: a raised ice plateau (height ≈4) dominates the center, with sheer cliffs on most sides and only two ramps (at the map's east and west edges) offering safe passage up or down.
+
+A knockback move — **Draco-Queue** (Dragon Tail), **Coud'Krâne** (Skull Bash), or **Draco-Charge** (Dragon Rush) — used near the plateau's edge can turn a normal hit into a KO in two ways:
+
+- **Fall from height**: knocking a target off the plateau applies the standard fall-damage table (see [Height and elevation](#height-and-elevation)) — a drop of 4 levels or more (the plateau's full height) is an instant KO.
+- **Ice slide chain reaction**: since the plateau and its surroundings are covered in ice, a target that lands on ice after a knockback keeps sliding in the same direction (see [Terrain](#terrain)) until it hits an obstacle, collides with another Pokemon, or reaches the map edge — often extending a modest 1-tile shove into a long slide that carries it off a ledge.
+
+**Immunities**: Ice-type and Flying-type Pokemon never slide on ice and are immune to fall damage, making them the safest picks for aggressive play near the edges of The Wall.
+
+

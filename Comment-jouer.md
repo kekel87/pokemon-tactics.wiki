@@ -12,13 +12,13 @@ Pokemon Tactics est un jeu de combat tactique au tour par tour sur une grille is
 
 ### 1. Sélection de la carte
 
-Au lancement d'une partie, un écran de sélection de carte vous est proposé avec une **prévisualisation isométrique en direct** de chaque carte survolée. Choisissez parmi 8 cartes thématiques, chacune avec son terrain caractéristique. Voir la page [Cartes](Cartes) pour le détail.
+Au lancement d'une partie, un écran de sélection de carte vous est proposé avec une **prévisualisation isométrique en direct** de chaque carte survolée. Choisissez parmi 9 cartes thématiques, chacune avec son terrain caractéristique. Voir la page [Cartes](Cartes) pour le détail.
 
 ### 2. Constructeur d'équipe (optionnel, avant de lancer une partie)
 
 Depuis le menu principal, ouvrez le **Constructeur d'équipe** pour créer et sauvegarder vos équipes :
 
-- Choisissez 6 Pokemon parmi les 150 disponibles (roster complet Gen 1 : pré-évolutions, évolutions finales et légendaires — Métamorph exclu)
+- Choisissez 6 Pokemon parmi les 151 disponibles (roster complet Gen 1 : pré-évolutions, évolutions finales, légendaires et Métamorph)
 - Pour chaque slot : choisissez un **talent**, un **objet tenu**, une **nature**, **4 capacités** et répartissez vos **Points de Stat** (PS)
 - Utilisez les **sets OP** prédéfinis (1 à 3 par Pokemon) ou configurez tout manuellement
 - Importez/exportez vos équipes au format **Pokemon Showdown**
