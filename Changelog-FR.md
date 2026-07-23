@@ -6,6 +6,36 @@ Historique des versions orienté joueur. Pour les détails techniques, voir les 
 
 ---
 
+## v2026.7.3 — 23 juillet 2026 — Terrains liquides, décors voxel & portée en hauteur
+
+### Nouveautés
+
+- Les attaques tirées depuis un point haut gagnent désormais une portée supplémentaire (jusqu'à +2 cases en tirant en contrebas)
+- Les Pokemon de type Plante sont désormais immunisés aux capacités poudre (Poudre Dodo, Para-Spore, Poudre Toxik, etc.)
+- Boul'Armure double désormais la puissance de Roulade et Ball'Glace tant qu'elle est active (se cumule avec leur montée en boule de neige)
+- Les cases d'eau et de lave s'affichent désormais comme des bassins translucides et encaissés — les Pokemon au sol pataugent dans l'eau peu profonde ou s'enfoncent dans l'eau profonde, tandis que les volants planent au-dessus ; les surfaces s'animent avec des reflets, une lueur et des ondulations, avec de l'écume le long du rivage
+- Les décorations de carte sont désormais de vrais objets voxel 3D qui ondulent au vent
+- 51 pré-évolutions manquantes de la Gen 1 ont désormais les bons noms français et anglais
+
+### Améliorations
+
+- Le zoom caméra passe désormais par 3 niveaux discrets avec un lissage fluide
+- Les objets tenus affichent désormais leur icône officielle dans le panneau d'information au lieu d'un émoji générique
+- Les sélecteurs du Team Builder recherchent désormais à la fois dans les noms français et anglais, tolérants aux accents et fautes de frappe
+- Les effets météo affichent désormais des icônes vectorielles nettes
+- IA plus futée : elle pèse désormais le coût en temps de ses actions (fini le spam d'attaques lentes et faibles quand un K.O. est à portée) et valorise mieux les capacités de perturbation d'objet contre les cibles à forte valeur
+
+### Corrections
+
+- Les Pokemon volants transitionnent désormais en douceur entre vol et marche aux limites de case, et se reposent correctement selon le terrain (au sol sur terre ferme, en vol stationnaire au-dessus des liquides)
+- Les capacités de contact multi-frappes s'arrêtent désormais si l'attaquant tombe K.O. en cours de route (recul au contact)
+- Le recul d'Orbe Vie s'applique désormais une fois par attaque, plutôt qu'une fois par frappe
+- Zone Magique désactive désormais correctement davantage d'effets d'objet tenu tant qu'un Pokemon s'y trouve
+- L'indicateur de boussole conserve désormais une taille et une position fixes à l'écran
+- Suppression des artefacts de rendu en demi-bloc restants sur les cases liquides
+
+---
+
 ## v2026.7.2 — 18 juillet 2026 — Morphing, ring-outs & Gen 1 quasi complet
 
 ### Nouveautés

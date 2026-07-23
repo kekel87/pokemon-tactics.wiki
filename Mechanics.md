@@ -122,6 +122,10 @@ When a Pokemon is knocked to a lower tile (knockback, dash):
 
 Some moves completely ignore height: **Earthquake**, **Magnitude** (ground moves), and **sound-based moves**.
 
+### Downhill targeting range (v2026.7.3)
+
+Standing above your target extends your reach: ranged attacks (single-target moves with range > 1, Blast, Line, Cone) gain **+1 tile of range for every 2 levels of elevation** the attacker stands above the aimed tile, up to a cap of **+2 tiles**. Shooting uphill grants no bonus — the disadvantage is already covered by the damage penalty above. Melee moves (range 1) and Dash attacks are unaffected.
+
 ---
 
 ## Line of sight (LoS)
@@ -1013,6 +1017,8 @@ Large-scale effects, distinct from the smaller Field Terrain zones described abo
 
 Gravity, Wonder Room, and Magic Room are posed like Field Terrains (re-casting on the same spot replaces it, elsewhere it coexists) and last 5 turns of the caster's clock with a ghost timer. Tailwind is unique and global — re-casting it replaces the direction and resets its duration.
 
+As of v2026.7.3, Zone Magique correctly neutralizes five more held-item effects for anyone standing inside it: **Cape Obscure** (Covert Cloak, secondary-effect immunity), **Carapace Mue** (Shed Shell, trap immunity), **Accro Griffe** (Grip Claw, max trap duration), **Bande Étreinte** (Binding Band, doubled trap damage), and **Pierrallégée** (Float Stone, weight halving).
+
 ---
 
 ## Phazing moves (v2026.7.1)
@@ -1141,5 +1147,17 @@ A knockback move — **Draco-Queue** (Dragon Tail), **Coud'Krâne** (Skull Bash)
 - **Ice slide chain reaction**: since the plateau and its surroundings are covered in ice, a target that lands on ice after a knockback keeps sliding in the same direction (see [Terrain](#terrain)) until it hits an obstacle, collides with another Pokemon, or reaches the map edge — often extending a modest 1-tile shove into a long slide that carries it off a ledge.
 
 **Immunities**: Ice-type and Flying-type Pokemon never slide on ice and are immune to fall damage, making them the safest picks for aggressive play near the edges of The Wall.
+
+---
+
+## Powder move immunity (v2026.7.3)
+
+Grass-type Pokemon shrug off every **powder move** — Poudre Dodo (Sleep Powder), Para-Spore (Stun Spore), Poudre Toxik (Poison Powder), Spore, and the rest of the family have no effect on them at all, matching the games' canon rule. This stacks with the existing item/ability immunities: Lunettes Filtre (Safety Goggles) and Envelocape (Overcoat) already blocked powder moves regardless of type.
+
+---
+
+## Defense Curl power scaling (v2026.7.3)
+
+**Boul'Armure** (Defense Curl) now doubles the power of **Roulade** (Rollout) and **Ball'Glace** (Ice Ball) for the rest of the battle once used. This stacks multiplicatively with the moves' own rolling-snowball scaling (power doubles every consecutive successful hit, from 30 up to 480) — so a Boul'Armure user can push a fully-snowballed Roulade or Ball'Glace up to **960 power**.
 
 

@@ -122,6 +122,10 @@ Quand un Pokemon est projeté vers une case plus basse (knockback, dash) :
 
 Certaines capacités ignorent complètement la hauteur : **Séisme**, **Ampleur** (attaques telluriques) et les **capacités sonores**.
 
+### Portée en hauteur (v2026.7.3)
+
+Dominer sa cible allonge la portée : les attaques à distance (capacités à cible unique avec portée > 1, Explosion en zone, Ligne, Cône) gagnent **+1 case de portée tous les 2 niveaux de surplomb** de l'attaquant au-dessus de la case visée, avec un plafond de **+2 cases**. Tirer en contrebas n'apporte aucun bonus — le désavantage est déjà couvert par le malus de dégâts ci-dessus. Les capacités de mêlée (portée 1) et les attaques Dash ne sont pas affectées.
+
 ---
 
 ## Ligne de vue (LoS)
@@ -1013,6 +1017,8 @@ Des effets à grande échelle, distincts des zones de Champ de terrain plus peti
 
 Gravité, Zone Étrange et Zone Magique sont posées comme les Champs de terrain (re-caster au même endroit remplace, ailleurs coexiste) et durent 5 tours de l'horloge du lanceur avec une horloge fantôme. Vent Arrière est unique et global — le re-caster remplace la direction et réinitialise sa durée.
 
+Depuis la v2026.7.3, Zone Magique neutralise correctement cinq effets d'objet tenu supplémentaires pour quiconque se trouve à l'intérieur : **Cape Obscure** (immunité aux effets secondaires), **Carapace Mue** (immunité totale au piégeage), **Accro Griffe** (durée de piège forcée au max), **Bande Étreinte** (dégâts de piège doublés) et **Pierrallégée** (poids divisé par deux).
+
 ---
 
 ## Capacités de phazing (v2026.7.1)
@@ -1141,5 +1147,17 @@ Une attaque à recul — **Draco-Queue** (Dragon Tail), **Coud'Krâne** (Skull B
 - **Réaction en chaîne sur la glace** : le plateau et ses abords étant couverts de glace, une cible qui atterrit sur la glace après un recul continue de glisser dans la même direction (voir [Terrains](#terrains)) jusqu'à percuter un obstacle, entrer en collision avec un autre Pokemon, ou atteindre le bord de la carte — transformant souvent une modeste poussée d'une case en une longue glissade qui l'envoie chuter du rebord.
 
 **Immunités** : les Pokemon de type Glace et Vol ne glissent jamais sur la glace et sont immunisés aux dégâts de chute — les choix les plus sûrs pour jouer agressivement près des bords du Mur.
+
+---
+
+## Immunité aux capacités poudre (v2026.7.3)
+
+Les Pokemon de type Plante ignorent totalement toute **capacité poudre** — Poudre Dodo (Sleep Powder), Para-Spore (Stun Spore), Poudre Toxik (Poison Powder), Spore, et le reste de la famille n'ont aucun effet sur eux, conformément à la règle canon des jeux. Ceci se cumule avec les immunités d'objet/talent déjà existantes : Lunettes Filtre (Safety Goggles) et Envelocape (Overcoat) bloquaient déjà les capacités poudre quel que soit le type.
+
+---
+
+## Montée en puissance de Boul'Armure (v2026.7.3)
+
+**Boul'Armure** (Defense Curl) double désormais la puissance de **Roulade** (Rollout) et **Ball'Glace** (Ice Ball) pour le reste du combat une fois utilisée. Ce bonus se cumule multiplicativement avec la montée en puissance en boule de neige des deux capacités (la puissance double à chaque coup consécutif réussi, de 30 jusqu'à 480) — un lanceur ayant utilisé Boul'Armure peut donc pousser une Roulade ou Ball'Glace pleinement montée jusqu'à **960 de puissance**.
 
 

@@ -6,6 +6,36 @@ Player-focused version history. For technical details, see the GitHub Releases.
 
 ---
 
+## v2026.7.3 — July 23, 2026 — Liquid Terrain, Voxel Decorations & Height Range
+
+### What's New
+
+- Attacks fired from higher ground now gain extra range (up to +2 tiles when shooting downhill)
+- Grass-type Pokemon are now immune to powder moves (Sleep Powder, Stun Spore, Poison Powder, etc.)
+- Defense Curl now doubles the power of Rollout and Ice Ball while active (stacks with their rolling snowball)
+- Water and lava tiles now render as translucent, sunken basins — grounded Pokemon wade into shallow water or sink into deep water, while flyers hover above; surfaces animate with shimmer, glow and ripples, with foam along the shoreline
+- Map decorations are now real 3D voxel props that sway in the wind
+- 51 missing Gen 1 pre-evolutions now have correct French and English names
+
+### Improvements
+
+- Camera zoom now snaps through 3 discrete levels with smooth easing
+- Held items now display their official item icon in the info panel instead of a generic emoji
+- Team Builder pickers now search across both French and English names, tolerant of accents and typos
+- Weather effects now show crisp vector icons
+- Smarter AI: it now weighs the time cost of its actions (no more spamming slow, weak attacks when a KO is on the table) and better values item-disrupting moves against high-value targets
+
+### Bug Fixes
+
+- Flying Pokemon now transition smoothly between flight and walking at tile boundaries, and rest correctly depending on terrain (grounded on land, hovering over liquids)
+- Multi-hit contact moves now stop if the attacker faints partway through (contact recoil)
+- Life Orb recoil is now applied once per attack instead of once per hit
+- Magic Room now correctly disables more held-item effects while a Pokemon stands inside it
+- The compass indicator now keeps a fixed size and position on screen
+- Removed leftover half-block rendering artifacts on liquid tiles
+
+---
+
 ## v2026.7.2 — July 18, 2026 — Transform, Ring-Outs & Gen 1 Complete
 
 ### What's New
