@@ -227,7 +227,7 @@ Since v2026.6.3 the battle runs on a Babylon.js 3D engine:
 1. Click **Attack** in the action menu
 2. Choose a move from the submenu (hover to see PP, CT cost, category, power, and targeting pattern)
 3. Aim the move — the AoE preview highlights affected tiles
-4. Click to lock the target — a damage preview appears on affected Pokemon
+4. Click to lock the target — a [combat preview](#combat-preview) panel opens for the targeted Pokemon
 5. Click again to confirm, or right-click to cancel
 
 ---
@@ -241,8 +241,25 @@ Since v2026.6.3 the battle runs on a Babylon.js 3D engine:
 | **Action menu** | Bottom center | Move / Attack / Wait / End Turn buttons |
 | **Move submenu** | Bottom center | 4 moves with PP, CT cost, category icon, and hover tooltip |
 | **Battle log** | Top right | Scrollable log of all actions, damage, and status changes |
-| **Damage preview** | On the grid | Estimated min--max damage on targeted Pokemon before confirmation |
+| **Combat preview panel** | On the grid, next to the target | Full breakdown of the locked-in attack before you confirm — see below |
 | **Cursor** | On the grid | Visual variants depending on the current action (move, attack, select) |
+
+---
+
+## Combat preview
+
+Locking a target on an offensive move opens a panel with everything you need to decide whether to commit to the attack:
+
+- The **damage range** (min--max), in HP and as a percentage of the target's max HP
+- An explicit **KO verdict**: "will KO", "may KO", or "leaves around X% HP" — shown as a ghost segment on the target's HP bar next to its portrait
+- **Effective accuracy**, **crit chance**, and the chance of any **secondary effect** (status, stat drop, flinch...) actually triggering
+- **Modifier chips** for type effectiveness, back attacks, height advantage/disadvantage, and terrain bonuses whenever they apply
+- A **friendly-fire warning** if an ally (or the user itself) is caught in the blast
+- **Chevrons** (or `Tab` / `Shift+Tab`) to cycle the panel between every target hit by an area move
+
+Against an enemy whose stats are hidden, damage is shown as a **percentage only**, matching the hidden-information rule (see [Mechanics](Mechanics#hidden-enemy-information-v202681)). You can turn the whole panel off in **Settings → Damage Preview**.
+
+Full rules and formulas: [Mechanics — Combat preview](Mechanics#combat-preview-v202681).
 
 ---
 

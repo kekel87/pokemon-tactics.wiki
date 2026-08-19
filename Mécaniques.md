@@ -40,6 +40,38 @@ Le jeu affiche toujours une **fourchette de dégâts min--max** avant que vous c
 
 ---
 
+## Preview de combat (v2026.8.1)
+
+Verrouiller une cible sur une capacité offensive ouvre un panneau de **preview de combat** avec tout ce qu'il faut pour décider d'engager l'attaque :
+
+- **Dégâts** : la fourchette min--max, plus son équivalent en % des PV max de la cible.
+- **Verdict K.O.** : le coup **met K.O.**, **peut mettre K.O.** (le haut de la fourchette dépasse les PV actuels de la cible mais pas le bas), ou laisse seulement **environ X %** de PV — affiché comme un segment fantôme sur la barre de vie de la cible (plein jusqu'à la perte minimale garantie, estompé jusqu'au jet maximal).
+- **Garde-fous de survie à 1 PV** : si la cible est à PV max et tient une **Ceinture Force** (Focus Sash), possède le talent **Fermeté** (Sturdy), ou a utilisé **Ténacité** (Endure) ce cycle d'action, le verdict est nuancé (« ... sauf Ceinture Force ») — mais seulement si ce garde-fou est **déjà connu du joueur** (voir Information ennemie cachée ci-dessous ; un objet ou un talent non repéré reste un risque silencieux). Le **Bandeau** (Focus Band) est délibérément exclu de cette nuance : sa survie est un jet de probabilité, pas une garantie.
+- **Précision et taux de critique effectifs** : la vraie chance de toucher après tous les crans de précision/esquive, talents, objets, effets météo et statut de verrouillage, ainsi que le vrai taux de critique (arrondi à l'entier), avec des libellés « garanti » / « impossible » pour les cas limites.
+- **Probabilité d'effet secondaire** : si la capacité peut infliger un statut, une baisse de stat, une chance de recul, etc. au contact, sa probabilité de déclenchement est affichée à côté.
+- **Puces de modificateurs** : efficacité de type, attaque de dos, avantage/désavantage de hauteur et bonus de type du terrain apparaissent chacun sous forme de petite puce dès qu'ils s'appliquent.
+- **Alerte de tir allié** : un allié (ou le lanceur lui-même) pris dans la zone est signalé par la couleur de son équipe.
+- **Cycle de cibles** : pour les capacités touchant plusieurs Pokemon à la fois, survoler une autre cible de la zone touchée (ou appuyer sur `Tab` / `Shift+Tab`) déplace le focus du panneau entre elles ; un compteur `n/N` indique votre position.
+
+Le panneau n'apparaît que si le réglage **Prévisualisation dégâts** est activé (activé par défaut).
+
+---
+
+## Information ennemie cachée (v2026.8.1)
+
+Le champ de bataille n'est jamais caché : chaque case, la position, la hauteur et le terrain de chaque Pokemon restent visibles pour les deux joueurs en permanence. Ce qui est retenu, c'est la **connaissance de ce qu'un Pokemon ennemi porte réellement** :
+
+- Les **PV** s'affichent en **pourcentage seul** (ex. `73 %`), jamais en chiffres absolus `actuel / max` comme pour un allié.
+- L'**objet tenu** et le **talent** s'affichent en **`???`** avec une icône générique jusqu'à ce qu'ils se trahissent en jeu.
+- Les PV du **Clonage** (Substitute) s'affichent comme une simple pastille, sans le chiffre de PV restants.
+- Le preview de combat ci-dessus exprime les dégâts ennemis en **% des PV max** plutôt qu'en PV absolus, pour la même raison : afficher les deux permettrait de retrouver les PV max exacts par soustraction.
+
+**La révélation est définitive et déclenchée par le jeu, pas par la déduction.** Tout objet ou talent qui agit visiblement — les Restes qui soignent en fin de tour, Intimidation qui baisse l'Attaque à l'entrée, Statik qui paralyse au contact, une baie mangée, un objet dégommé/volé/échangé — démasque son porteur dans le panneau pour le reste du combat. Les capacités de repérage (Fouille / Prédiction / Anticipation) le révèlent aussi par avance. Cette information est remise à zéro au K.O. — un remplaçant qui entre en combat n'est de nouveau connu de rien.
+
+C'est une décision de **rétention d'affichage**, pas un état de jeu réellement caché : le journal de combat garde ses chiffres exacts tout du long, et un joueur attentif qui le suit peut reconstituer les PV exacts au fil du temps. Vos propres Pokemon s'affichent toujours en lecture complète. Il n'existe aucun réglage pour désactiver ceci en partie réelle — c'est une règle du jeu, comme l'impossibilité de consulter la feuille d'équipe d'un adversaire dans les jeux originaux.
+
+---
+
 ## Système Charge Time (CT)
 
 Le CT est le système de tour par défaut. Il s'inspire de Final Fantasy Tactics Advance et FFX.
@@ -195,7 +227,7 @@ Ce modificateur s'applique uniquement aux dégâts. Il n'affecte pas l'esquive n
 
 **K.O. létal** : atterrir sur lave ou eau profonde est mortel, sauf immunité. Le renderer affiche "Fondu !" pour la lave et "Noyé !" pour l'eau profonde.
 
-**Bonus de type/terrain** : +15% de dégâts si le type de la capacité correspond au terrain occupé par l'attaquant. Par exemple, une capacité Feu utilisée depuis une case de Magma fait +15% de dégâts.
+**Bonus de type/terrain** : +15% de dégâts si le type de la capacité correspond au terrain occupé par l'attaquant. Par exemple, une capacité Feu utilisée depuis une case de Magma fait +15% de dégâts — même si l'attaquant est de type Feu et donc immunisé à la brûlure/aux dégâts de la case, le bonus s'applique quand même. Seuls les attaquants **aériens** en sont exclus (type Vol, ou tout Pokemon actuellement en vol via une capacité comme Vol) : ils ne touchent jamais la case, elle ne peut donc pas les renforcer.
 
 ### Type Vol et terrains
 
@@ -567,7 +599,7 @@ Chaque Pokemon peut porter un objet tenu (**106 disponibles**), configuré dans 
 | **Lentilles Choix** | ×1.5 Atq Spé, verrouille la capacité |
 | **Orbe Vie** | ×1.3 dégâts, −1/10 PV max après chaque attaque |
 | **Restes** | +1/16 PV max en fin de tour |
-| **Ceinture Focale** | Survit à un K.O. direct depuis PV max (1 PV restant) ; consommé |
+| **Ceinture Force** | Survit à un K.O. direct depuis PV max (1 PV restant) ; consommé |
 | **Ceinture Expert** | ×1.2 dégâts super-efficaces |
 | **Casque Gonflé** | L'attaquant au contact perd 1/6 PV max |
 | **Police Faiblesse** | +2 Atk et AtqSpé si touché super-efficacement ; consommé |
@@ -898,7 +930,7 @@ Quatre capacités emblématiques qui mettent K.O. la cible d'un seul coup réuss
 
 - Le jet de précision est **plat** — il ignore les crans de précision/esquive, les talents/objets de précision, la Gravité et la météo. Une cible verrouillée est toujours touchée.
 - Toucher plusieurs cibles (formes Ligne/Cône) fait rouler le jet de précision **indépendamment pour chaque cible** — un seul lancer peut mettre K.O. zéro, une ou plusieurs cibles.
-- **Contres** : **Fermeté** (Sturdy) accorde l'immunité totale (contournée par Brise Moule). **Baie Ceinture** (Focus Sash) et **Ténacité** (Endure) laissent la cible à 1 PV. **Protection** / **Détection** bloquent entièrement. **Clonage** (Substitute) absorbe le coup. Les immunités de type standards s'appliquent (Spectre vs Normal, Vol/Lévitation vs Sol), plus une règle spéciale : **les Pokemon de type Glace sont immunisés contre Glaciation**.
+- **Contres** : **Fermeté** (Sturdy) accorde l'immunité totale (contournée par Brise Moule). **Ceinture Force** (Focus Sash) et **Ténacité** (Endure) laissent la cible à 1 PV. **Protection** / **Détection** bloquent entièrement. **Clonage** (Substitute) absorbe le coup. Les immunités de type standards s'appliquent (Spectre vs Normal, Vol/Lévitation vs Sol), plus une règle spéciale : **les Pokemon de type Glace sont immunisés contre Glaciation**.
 
 ---
 
@@ -1159,5 +1191,19 @@ Les Pokemon de type Plante ignorent totalement toute **capacité poudre** — Po
 ## Montée en puissance de Boul'Armure (v2026.7.3)
 
 **Boul'Armure** (Defense Curl) double désormais la puissance de **Roulade** (Rollout) et **Ball'Glace** (Ice Ball) pour le reste du combat une fois utilisée. Ce bonus se cumule multiplicativement avec la montée en puissance en boule de neige des deux capacités (la puissance double à chaque coup consécutif réussi, de 30 jusqu'à 480) — un lanceur ayant utilisé Boul'Armure peut donc pousser une Roulade ou Ball'Glace pleinement montée jusqu'à **960 de puissance**.
+
+---
+
+## Reprise d'un combat en cours (v2026.8.1)
+
+Si votre onglet de navigateur recharge, ou si le jeu est déchargé de la mémoire en plein combat (fréquent sur mobile quand l'écran se verrouille), une entrée **Reprendre le combat** apparaît au menu principal la prochaine fois que vous ouvrez le jeu.
+
+Rien de l'état du combat n'est sauvegardé directement — ni PV, ni positions, ni jauges. Le jeu sauvegarde plutôt la **séquence d'actions** jouées jusque-là, avec la graine aléatoire du combat, et à la reprise **rejoue chaque action depuis le début** sur un combat neuf. Comme ce sont exactement les mêmes règles qui rejouent exactement les mêmes entrées, tout revient identique : PV, jauges de Charge Time, pièges au sol, compteurs de statut, révélations d'objet et de talent (voir Information ennemie cachée ci-dessus), verrouillages multi-tours — jusqu'au moindre détail.
+
+Quelques précisions :
+
+- Le journal de combat est intégralement reconstruit à la reprise, pour pouvoir remonter tout ce qui s'est passé avant l'interruption.
+- Une sauvegarde n'est proposée que si elle peut réellement être rejouée : si le jeu a été mis à jour depuis son enregistrement, ou si le combat était déjà terminé, l'entrée n'apparaît pas et l'ancienne sauvegarde est effacée plutôt que de risquer un rejeu cassé.
+- Un Pokemon dont le genre n'a pas été fixé dans le Constructeur d'équipe est désormais tiré depuis la graine aléatoire du combat plutôt que par un tirage indépendant, donc son genre (dont dépend **Attraction**) ne peut plus changer si vous reprenez ce même combat plus tard.
 
 

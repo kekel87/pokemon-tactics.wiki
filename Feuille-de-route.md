@@ -29,7 +29,7 @@ Le système de combat complet est fonctionnel :
 - **Feu ami** sur toutes les attaques de zone
 - **114 talents** (Intimidation, Lévitation, Multiécaille, Soin Naturel, Pression, Cran, Calque, Œil Composé...)
 - **25 natures** avec modificateurs ±10% sur les stats
-- **22 objets tenus** (Ceinture Choix, Restes, Orbe Vie, Ceinture Focale, Casque Gonflé, Baie Salace...)
+- **22 objets tenus** (Ceinture Choix, Restes, Orbe Vie, Ceinture Force, Casque Gonflé, Baie Salace...)
 - **Points de Stat** (1 PS = 8 EV, 66 au total / 32 max par stat)
 - **Système Météo** : Soleil, Pluie, Sable, Neige avec modificateurs BP/précision/défense
 - **Genres Pokemon** (♂/♀/asexué) avec talents dépendants du genre (Joli Sourire)

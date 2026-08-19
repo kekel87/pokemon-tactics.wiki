@@ -227,7 +227,7 @@ Depuis la v2026.6.3, le combat tourne sur un moteur 3D Babylon.js :
 1. Cliquez sur **Attaquer** dans le menu d'action
 2. Choisissez une capacité dans le sous-menu (affiche PP, coût CT, catégorie, puissance et pattern de ciblage au survol)
 3. Visez l'attaque — la prévisualisation AoE met en évidence les cases touchées
-4. Cliquez pour verrouiller la cible — une prévisualisation des dégâts apparaît sur les Pokemon affectés
+4. Cliquez pour verrouiller la cible — un [panneau de preview de combat](#preview-de-combat) s'ouvre pour le Pokemon ciblé
 5. Cliquez à nouveau pour confirmer, ou clic droit pour annuler
 
 ---
@@ -241,8 +241,25 @@ Depuis la v2026.6.3, le combat tourne sur un moteur 3D Babylon.js :
 | **Menu d'action** | Bas centre | Boutons Bouger / Attaquer / Attendre / Fin de tour |
 | **Sous-menu attaque** | Bas centre | 4 capacités avec PP, coût CT, icône de catégorie et info-bulle au survol |
 | **Journal de combat** | Haut droite | Journal scrollable de toutes les actions, dégâts et changements de statut |
-| **Prévisualisation dégâts** | Sur la grille | Fourchette de dégâts estimée (min--max) sur les Pokemon ciblés avant confirmation |
+| **Panneau de preview de combat** | Sur la grille, près de la cible | Récapitulatif complet de l'attaque verrouillée avant confirmation — voir ci-dessous |
 | **Curseur** | Sur la grille | Variantes visuelles selon l'action en cours (déplacement, attaque, sélection) |
+
+---
+
+## Preview de combat
+
+Verrouiller une cible sur une capacité offensive ouvre un panneau avec tout ce qu'il faut pour décider d'engager l'attaque :
+
+- La **fourchette de dégâts** (min--max), en PV et en pourcentage des PV max de la cible
+- Un **verdict K.O.** explicite : « met K.O. », « peut mettre K.O. » ou « laisse environ X % de PV » — affiché comme un segment fantôme sur la barre de vie de la cible, à côté de son portrait
+- La **précision effective**, le **taux de critique** et la probabilité de déclenchement d'un **effet secondaire** (statut, baisse de stat, recul...)
+- Des **puces de modificateurs** pour l'efficacité de type, l'attaque de dos, l'avantage/désavantage de hauteur et le bonus de terrain dès qu'ils s'appliquent
+- Une **alerte de tir allié** si un allié (ou le lanceur lui-même) est pris dans la zone
+- Des **chevrons** (ou `Tab` / `Shift+Tab`) pour faire défiler le panneau entre toutes les cibles touchées par une capacité de zone
+
+Contre un ennemi dont les stats sont cachées, les dégâts s'affichent **en pourcentage seul**, conformément à la règle d'information cachée (voir la page [Mécaniques](Mécaniques), section « Information ennemie cachée »). Vous pouvez désactiver tout le panneau dans **Paramètres → Prévisualisation dégâts**.
+
+Règles et formules complètes : [Mécaniques — Preview de combat](Mécaniques#preview-de-combat-v202681).
 
 ---
 

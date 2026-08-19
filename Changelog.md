@@ -6,6 +6,33 @@ Player-focused version history. For technical details, see the GitHub Releases.
 
 ---
 
+## v2026.8.1 — August 19, 2026 — Combat Preview, Hidden Enemy Info & Mobile Support
+
+### What's New
+
+- **Combat preview panel**: confirming an attack now shows the predicted damage range in HP and % of health, a KO verdict ("KOs", "Can KO", "Leaves ~X %"), effective accuracy, crit chance, secondary-effect chance, a ghost segment on the target's health bar, a friendly-fire warning, and modifier chips (type effectiveness, back attack, height, terrain) — with chevrons to cycle through every target caught in the blast
+- **Tile info panel**: hovering any tile now names its terrain and altitude, its movement cost, the status or damage-over-time it inflicts, its type bonus and immunities, plus every hazard layer, field terrain and global zone standing on it
+- **Richer ally panel**: your Pokemon now show their types, effective stats (with stat-stage changes), ability and nature
+- **Hidden enemy information**: enemy HP now reads as a percentage only, and their held item and ability stay hidden behind `???` until they give themselves away in play (Leftovers healing, Intimidate on entry, Static paralyzing…). The battlefield itself stays fully visible — what you lack is knowledge of the opposing set, not sight of it
+- **Enriched attack tooltip**: recoil, drain and self-KO are now spelled out, alongside the numeric Charge Time cost (with the Pressure surcharge), the named type and the chance of each secondary effect; type display is now consistent and fully translated everywhere in the UI
+- **Aura rings on the ground**: the 6 auras (Reflect, Light Screen, Mist, Safeguard, Perish Song, Uproar) now draw a permanent coloured ring around their zone that follows its caster and stacks when several overlap — no more hovering each caster to find out what a tile is protected by. Uproar also gets its own health-bar badge
+- **Mobile support**: the whole interface now scales down to phones in landscape (with a "rotate your screen" prompt in portrait), plus a fullscreen toggle, an installable app (web manifest and icons), and a screen wake lock so the display no longer sleeps mid-battle
+- **Resume an in-progress battle**: if the tab is reloaded or dropped by the phone, a "Resume battle" entry on the main menu restores the fight exactly where it stopped — positions, HP, gauges, hazards and combat log included
+- 6 new showcase sets (209 total) built around False Swipe, Feint, Smack Down, Pursuit, Vital Throw, and Attract
+
+### Improvements
+
+- Smarter AI: it now moves on purpose to line up ring-out knockbacks, and avoids parking on a ledge when an enemy can eject it
+- Menu screens are now remembered across a reload, so the app reopens where you left it
+
+### Bug Fixes
+
+- Magic Room now suppresses every remaining held-item effect (Assault Vest, Air Balloon, Safety Goggles, Big Root, Loaded Dice, Razor Fang, King's Rock, Throat Spray, Mental Herb, Choice lock, Fling…)
+- Mobile layout fixes: the timeline no longer overflows, action menu and turn indicator scale with the screen, touch targets keep a usable size, and the placement screen labels no longer hide under the gesture bar
+- Pokemon genders left unset in the Team Builder are now drawn from the battle seed, so they can no longer change when a battle is resumed
+
+---
+
 ## v2026.7.3 — July 23, 2026 — Liquid Terrain, Voxel Decorations & Height Range
 
 ### What's New
@@ -58,7 +85,7 @@ Player-focused version history. For technical details, see the GitHub Releases.
 
 This is a huge content release: the move roster crosses the **500-move milestone** (411 → 500), with **89 new moves** across a dozen new families, plus **9 new abilities** and **12 new held items**.
 
-- **One-hit KO moves** — Fissure (Abîme), Sheer Cold (Glaciation), Guillotine, and Horn Drill (Empal'Korne), reimagined as tactical shapes (line, cone, single). They flat-out KO on hit, with a full set of counters: Sturdy (Fermeté) grants immunity, Focus Sash (Baie Ceinture) / Endure (Ténacité) leaves the target at 1 HP, Protect (Protection) blocks, Substitute (Clonage) absorbs it.
+- **One-hit KO moves** — Fissure (Abîme), Sheer Cold (Glaciation), Guillotine, and Horn Drill (Empal'Korne), reimagined as tactical shapes (line, cone, single). They flat-out KO on hit, with a full set of counters: Sturdy (Fermeté) grants immunity, Focus Sash (Ceinture Force) / Endure (Ténacité) leaves the target at 1 HP, Protect (Protection) blocks, Substitute (Clonage) absorbs it.
 - **Sacrifice & self-KO moves** — Explosion, Misty Explosion (Explo-Brume), Memento (Souvenir), Final Gambit (Tout ou Rien), plus the game's **first revive move**, Healing Wish (Vœu Soin) — brings a fainted ally back at 50% HP, or fully heals a living one. Destiny Bond (Lien du Destin) and Grudge (Rancune) punish whoever KOs the user.
 - **Held-item moves (12)** — steal, knock off, swap, fling, or devour the target's held item: Knock Off (Sabotage), Thief (Larcin), Covet (Implore), Trick (Tour de Magie), Switcheroo (Passe-Passe), Fling (Dégommage), Pluck (Picore), Bug Bite (Piqûre), Incinerate (Calcination), Corrosive Gas (Gaz Corrosif), Recycle (Recyclage), and Belch (Éructation).
 - **Move-copying moves** — Metronome (Métronome) and Sleep Talk (Blabla Dodo) fire a random move (the board reveals the picked move's shape before you aim, without spoiling its name); Mirror Move (Mimique), Copycat (Photocopie), Mimic (Copie), and Sketch (Gribouille) copy an opponent's last move.
@@ -271,7 +298,7 @@ This is a huge content release: the move roster crosses the **500-move milestone
 
 ### Held Items
 
-- **22 held items**: Choice Band (Ceinture Choix), Choice Scarf (Foulard Choix), Choice Specs (Lentilles Choix), Leftovers (Restes), Life Orb (Orbe Vie), Focus Sash (Ceinture Focale), Expert Belt (Ceinture Expert), Rocky Helmet (Casque Gonflé), Weakness Policy (Police Faiblesse), Scope Lens (Lentilles Portée), Sitrus Berry (Baie Sitrus), White Herb (Herbe Blanche), Black Sludge (Boue Noire), Flame Orb (Orbe Flamme), Salac Berry (Baie Salace), Normal Gem (Gemme Normale), Heat Rock (Roc Chaleur), Leek (Poireau), Thick Club (Os Épais), Light Ball (Ballon Lumineux), Heavy-Duty Boots (Bottes Glissantes), Eviolite
+- **22 held items**: Choice Band (Ceinture Choix), Choice Scarf (Foulard Choix), Choice Specs (Lentilles Choix), Leftovers (Restes), Life Orb (Orbe Vie), Focus Sash (Ceinture Force), Expert Belt (Ceinture Expert), Rocky Helmet (Casque Gonflé), Weakness Policy (Police Faiblesse), Scope Lens (Lentilles Portée), Sitrus Berry (Baie Sitrus), White Herb (Herbe Blanche), Black Sludge (Boue Noire), Flame Orb (Orbe Flamme), Salac Berry (Baie Salace), Normal Gem (Gemme Normale), Heat Rock (Roc Chaleur), Leek (Poireau), Thick Club (Os Épais), Light Ball (Ballon Lumineux), Heavy-Duty Boots (Bottes Glissantes), Eviolite
 
 ### Stat Points (SP)
 

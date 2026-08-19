@@ -6,6 +6,33 @@ Historique des versions orienté joueur. Pour les détails techniques, voir les 
 
 ---
 
+## v2026.8.1 — 19 août 2026 — Preview de combat, information ennemie cachée & support mobile
+
+### Nouveautés
+
+- **Panneau de preview de combat** : confirmer une attaque affiche désormais la fourchette de dégâts prédite en PV et en % de vie, un verdict K.O. (« met K.O. », « peut mettre K.O. », « laisse ~X % »), la précision effective, le taux de critique, la probabilité d'effet secondaire, un segment fantôme sur la barre de vie de la cible, une alerte de tir allié et des puces de modificateurs (efficacité de type, attaque de dos, hauteur, terrain) — avec des chevrons pour parcourir toutes les cibles prises dans la zone
+- **Panneau d'information de case** : survoler une case nomme désormais son terrain et son altitude, son coût de déplacement, le statut ou les dégâts par tour qu'elle inflige, son bonus de type et ses immunités, plus tous les pièges au sol, champs de terrain et zones globales présents dessus
+- **Panneau allié enrichi** : vos Pokemon affichent désormais leurs types, leurs stats effectives (avec les crans de stats), leur talent et leur nature
+- **Information ennemie cachée** : les PV ennemis s'affichent désormais en pourcentage seul, et leur objet tenu et leur talent restent masqués derrière `???` jusqu'à ce qu'ils se trahissent en jeu (Restes qui soignent, Intimidation à l'entrée, Statik qui paralyse…). Le champ de bataille lui-même reste entièrement visible — ce qui manque, c'est la connaissance du set adverse, pas la vue sur lui
+- **Tooltip d'attaque enrichi** : le recul, le drain et l'auto-K.O. sont désormais explicités, ainsi que le coût de Charge Time chiffré (avec la surcharge de Pression), le type nommé et la probabilité de chaque effet secondaire ; l'affichage des types est désormais cohérent et entièrement traduit dans toute l'interface
+- **Anneaux d'aura au sol** : les 6 auras (Protection, Mur Lumière, Brume, Rune Protect, Requiem, Brouhaha) dessinent désormais un anneau coloré permanent autour de leur zone, qui suit son lanceur et s'empile quand plusieurs se recouvrent — plus besoin de survoler chaque lanceur pour savoir ce qui protège une case. Brouhaha gagne aussi sa propre pastille de barre de vie
+- **Support mobile** : toute l'interface se réduit désormais sur téléphone en paysage (avec une invite à tourner l'écran en portrait), plus une bascule plein écran, une application installable (manifeste web et icônes), et un verrou de veille d'écran pour que l'affichage ne s'endorme plus en plein combat
+- **Reprise d'un combat en cours** : si l'onglet est rechargé ou déchargé par le téléphone, une entrée « Reprendre le combat » au menu principal restaure le combat exactement où il s'est arrêté — positions, PV, jauges, pièges et journal de combat inclus
+- 6 nouveaux sets vitrine (209 au total) autour de Faux-Chage, Ruse, Anti-Air, Poursuite, Corps Perdu et Attraction
+
+### Améliorations
+
+- IA plus fine : elle se place désormais délibérément pour aligner une éjection hors de l'arène, et évite de stationner au bord quand un ennemi peut l'éjecter
+- Les écrans de menu sont désormais mémorisés après un rechargement, l'application rouvre là où vous l'aviez laissée
+
+### Corrections
+
+- Zone Magique neutralise désormais tous les effets d'objets tenus restants (Veste de Combat, Ballon, Lunettes Filtre, Grosse Racine, Dé Pipé, Croc Rasoir, Pierre Royale, Spray Gorge, Herbe Mental, verrouillage Choix, Dégommage…)
+- Nombreux correctifs de mise en page mobile : la timeline ne dépasse plus, le menu d'action et l'indicateur de tour s'adaptent à l'écran, les zones tactiles gardent une taille utilisable, et les libellés de l'écran de placement ne se cachent plus sous la barre de gestes
+- Le genre d'un Pokemon laissé non défini au Constructeur d'équipe est désormais tiré depuis la graine du combat, il ne change plus à la reprise d'un combat
+
+---
+
 ## v2026.7.3 — 23 juillet 2026 — Terrains liquides, décors voxel & portée en hauteur
 
 ### Nouveautés
@@ -58,7 +85,7 @@ Historique des versions orienté joueur. Pour les détails techniques, voir les 
 
 Une énorme mise à jour de contenu : le roster de capacités franchit le cap des **500 capacités** (411 → 500), avec **89 nouvelles capacités** réparties sur une douzaine de nouvelles familles, plus **8 nouveaux talents** et **12 nouveaux objets tenus**.
 
-- **K.O. en un coup** — Abîme (Fissure), Glaciation (Sheer Cold), Guillotine et Empal'Korne (Horn Drill), réinventées en formes tactiques (ligne, cône, cible unique). Elles mettent K.O. instantanément au contact, avec une panoplie complète de contres : Fermeté (Sturdy) accorde l'immunité totale, Baie Ceinture (Focus Sash) / Ténacité (Endure) laissent la cible à 1 PV, Protection (Protect) bloque, Clonage (Substitute) absorbe le coup.
+- **K.O. en un coup** — Abîme (Fissure), Glaciation (Sheer Cold), Guillotine et Empal'Korne (Horn Drill), réinventées en formes tactiques (ligne, cône, cible unique). Elles mettent K.O. instantanément au contact, avec une panoplie complète de contres : Fermeté (Sturdy) accorde l'immunité totale, Ceinture Force (Focus Sash) / Ténacité (Endure) laissent la cible à 1 PV, Protection (Protect) bloque, Clonage (Substitute) absorbe le coup.
 - **Sacrifice et self-K.O.** — Explosion, Explo-Brume (Misty Explosion), Souvenir (Memento), Tout ou Rien (Final Gambit), ainsi que le **premier move de résurrection** du jeu, Vœu Soin (Healing Wish) — ressuscite un allié K.O. à 50% de ses PV max, ou soigne intégralement un allié vivant. Lien du Destin (Destiny Bond) et Rancune (Grudge) punissent celui qui met le lanceur K.O.
 - **Capacités de manipulation d'objet tenu (12)** — volez, retirez, échangez, lancez ou dévorez l'objet tenu de la cible : Sabotage (Knock Off), Larcin (Thief), Implore (Covet), Tour de Magie (Trick), Passe-Passe (Switcheroo), Dégommage (Fling), Picore (Pluck), Piqûre (Bug Bite), Calcination (Incinerate), Gaz Corrosif (Corrosive Gas), Recyclage (Recycle) et Éructation (Belch).
 - **Capacités de copie de move** — Métronome (Metronome) et Blabla Dodo (Sleep Talk) déclenchent une capacité aléatoire (le plateau révèle la forme de la capacité tirée avant de viser, sans en dévoiler le nom) ; Mimique (Mirror Move), Photocopie (Copycat), Copie (Mimic) et Gribouille (Sketch) copient la dernière capacité utilisée par un adversaire.
@@ -271,7 +298,7 @@ Une énorme mise à jour de contenu : le roster de capacités franchit le cap de
 
 ### Objets tenus
 
-- **22 objets tenus** : Ceinture Choix, Foulard Choix, Lentilles Choix, Restes, Orbe Vie, Ceinture Focale, Ceinture Expert, Casque Gonflé, Police Faiblesse, Lentilles Portée, Baie Sitrus, Herbe Blanche, Boue Noire, Orbe Flamme, Baie Salace, Gemme Normale, Roc Chaleur, Poireau, Os Épais, Ballon Lumineux, Bottes Glissantes, Éviolite
+- **22 objets tenus** : Ceinture Choix, Foulard Choix, Lentilles Choix, Restes, Orbe Vie, Ceinture Force, Ceinture Expert, Casque Gonflé, Police Faiblesse, Lentilles Portée, Baie Sitrus, Herbe Blanche, Boue Noire, Orbe Flamme, Baie Salace, Gemme Normale, Roc Chaleur, Poireau, Os Épais, Ballon Lumineux, Bottes Glissantes, Éviolite
 
 ### Points de Stat (PS)
 

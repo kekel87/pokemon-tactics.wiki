@@ -40,6 +40,38 @@ The game always shows a **min--max damage range** before you confirm an attack.
 
 ---
 
+## Combat preview (v2026.8.1)
+
+Locking a target on an offensive move opens a **combat preview** panel with everything you need to decide whether to commit to the attack:
+
+- **Damage**: the min--max range, plus its equivalent in % of the target's max HP.
+- **KO verdict**: whether the hit **KOs**, **can KO** (the top of the range clears the target's current HP but the bottom doesn't), or only **leaves it around X%** health — shown as a ghost segment on the target's HP bar (solid up to the guaranteed minimum loss, faded up to the maximum roll).
+- **1 HP survival guards**: if the target is at full HP and holds **Focus Sash** (Ceinture Force), has the **Sturdy** (Fermeté) ability, or has used **Endure** (Ténacité) this action cycle, the verdict is qualified ("...unless Focus Sash") — but only if that safety net is **already known to you** (see Hidden enemy information below; an unscouted item or ability stays a silent risk). **Focus Band** (Bandeau) is deliberately excluded from this qualifier: its survival is a probability roll, not a guarantee.
+- **Effective accuracy and crit chance**: the real hit chance after every accuracy/evasion stage, ability, item, weather effect, and locked-on status, plus the real critical-hit chance (rounded to a whole percent), with "guaranteed" / "impossible" labels for edge cases.
+- **Secondary effect chance**: if the move can inflict a status, stat drop, flinch, etc. on hit, its trigger chance is shown alongside it.
+- **Modifier chips**: type effectiveness, back attack, height advantage/disadvantage, and terrain type bonus each appear as a small chip whenever they apply.
+- **Friendly-fire warning**: an ally (or the user itself) caught in the blast is flagged with its team color.
+- **Target cycling**: for moves hitting several Pokemon at once, hover another target in the affected area (or press `Tab` / `Shift+Tab`) to move the panel's focus between them; a `n/N` counter tracks your position.
+
+The panel only appears while the **Damage Preview** setting is enabled (on by default).
+
+---
+
+## Hidden enemy information (v2026.8.1)
+
+The battlefield is never hidden: every tile, every Pokemon's position, height, and terrain are visible to both players at all times. What *is* withheld is **knowledge of what an enemy Pokemon is actually running**:
+
+- **HP** is shown as a **percentage only** (e.g. `73%`), never the absolute `current / max` numbers an ally displays.
+- **Held item** and **ability** are shown as **`???`** with a placeholder icon until they give themselves away in play.
+- **Substitute** HP is shown as a plain badge without its remaining HP figure.
+- The combat preview above expresses enemy damage in **% of max HP** rather than absolute HP for the same reason: showing both would let you back out the true max HP by subtraction.
+
+**Revealing is permanent and driven by play, not guesswork.** Any item or ability that visibly acts — Leftovers healing at end of turn, Intimidate lowering Attack on entry, Static paralyzing on contact, a berry being eaten, an item flung, stolen, or swapped — unmasks it in the panel for the rest of the fight. Scouting moves (Fouille / Prédiction / Anticipation) reveal it early too. This resets when the Pokemon faints — a fresh one coming in is unscouted again.
+
+This is a **display-layer** choice, not a hidden game state: the combat log keeps its exact numbers throughout, and a careful player tracking it can still reconstruct exact HP over time. Your own team's Pokemon are always shown in full. There is no setting to turn this off in a real match — it's a game rule, like not being able to check an opponent's team sheet in the actual games.
+
+---
+
 ## Charge Time (CT) system
 
 CT is the default turn system, inspired by Final Fantasy Tactics Advance and FFX.
@@ -195,7 +227,7 @@ This modifier applies only to damage. It does not affect evasion or status resis
 
 **Lethal landing**: landing on lava or deep water is fatal unless immune. The game shows "Melted!" for lava and "Drowned!" for deep water.
 
-**Type/terrain bonus**: +15% damage if the move's type matches the attacker's current terrain. For example, a Fire move used from a Magma tile deals +15%.
+**Type/terrain bonus**: +15% damage if the move's type matches the attacker's current terrain. For example, a Fire move used from a Magma tile deals +15% — even if the attacker is Fire-type and therefore immune to the tile's burn/damage effect, the bonus still applies. The only attackers excluded are **airborne** ones (Flying-type, or anyone currently airborne through a move like Fly): they never touch the tile, so it can't empower them.
 
 ### Flying type and terrain
 
@@ -567,7 +599,7 @@ Each Pokemon can hold one item (**106 available**). Selected and equipped in the
 | **Choice Specs** (Lentilles Choix) | ×1.5 Sp. Attack; locks the user to one move |
 | **Life Orb** (Orbe Vie) | ×1.3 damage on all moves; user loses 1/10 max HP after each attack |
 | **Leftovers** (Restes) | Restores 1/16 max HP at end of every turn |
-| **Focus Sash** (Ceinture Focale) | Survive any one-hit KO from full HP (1 HP left); consumed |
+| **Focus Sash** (Ceinture Force) | Survive any one-hit KO from full HP (1 HP left); consumed |
 | **Expert Belt** (Ceinture Expert) | ×1.2 damage on super-effective moves |
 | **Rocky Helmet** (Casque Gonflé) | Contact attacker loses 1/6 max HP |
 | **Weakness Policy** (Police Faiblesse) | +2 Attack and Sp. Attack when hit super-effectively; consumed |
@@ -898,7 +930,7 @@ Four signature moves that KO the target outright on a successful hit — reimagi
 
 - The accuracy roll is **flat** — it ignores accuracy/evasion stages, accuracy-boosting abilities and items, Gravity, and weather. Locked-on targets are always hit.
 - Hitting multiple targets (line/cone shapes) rolls the accuracy check **independently for each target** — a single cast can KO zero, one, or several Pokemon.
-- **Counters**: **Sturdy** (Fermeté) grants total immunity (bypassed by Mold Breaker). **Focus Sash** (Baie Ceinture) and **Endure** (Ténacité) leave the target at 1 HP. **Protect** / **Detect** (Protection / Détection) block it entirely. **Substitute** (Clonage) absorbs the hit. Standard type immunities apply (Ghost vs. Normal, Flying/Levitate vs. Ground), plus a special rule: **Ice-type Pokemon are immune to Glaciation**.
+- **Counters**: **Sturdy** (Fermeté) grants total immunity (bypassed by Mold Breaker). **Focus Sash** (Ceinture Force) and **Endure** (Ténacité) leave the target at 1 HP. **Protect** / **Detect** (Protection / Détection) block it entirely. **Substitute** (Clonage) absorbs the hit. Standard type immunities apply (Ghost vs. Normal, Flying/Levitate vs. Ground), plus a special rule: **Ice-type Pokemon are immune to Glaciation**.
 
 ---
 
@@ -1159,5 +1191,19 @@ Grass-type Pokemon shrug off every **powder move** — Poudre Dodo (Sleep Powder
 ## Defense Curl power scaling (v2026.7.3)
 
 **Boul'Armure** (Defense Curl) now doubles the power of **Roulade** (Rollout) and **Ball'Glace** (Ice Ball) for the rest of the battle once used. This stacks multiplicatively with the moves' own rolling-snowball scaling (power doubles every consecutive successful hit, from 30 up to 480) — so a Boul'Armure user can push a fully-snowballed Roulade or Ball'Glace up to **960 power**.
+
+---
+
+## Resuming a battle in progress (v2026.8.1)
+
+If your browser tab reloads or the game gets dropped from memory mid-fight (common on mobile when the screen locks), a **Resume battle** entry appears on the main menu the next time you open the game.
+
+Nothing about the battle's state is saved directly — no HP, no positions, no gauges. Instead, the game saves the **sequence of actions** taken so far, together with the random seed the battle started with, and on resume **replays every action from scratch** on a freshly created battle. Because it's the exact same rules re-running the exact same inputs, everything comes back identical: HP, Charge Time gauges, hazards on the ground, status counters, held-item and ability reveals (see the Hidden enemy information section above), multi-turn lock-ins — down to the last detail.
+
+A few notes:
+
+- The combat log is rebuilt in full on resume, so you can scroll back through everything that happened before the interruption.
+- A save is only offered if it can actually be replayed: if the game has been updated since it was written, or the fight already ended, the entry doesn't appear and the old save is discarded rather than risking a broken replay.
+- A Pokemon whose gender was left unset in the Team Builder is now drawn from the battle's own random seed rather than a fresh dice roll, so its gender (which matters for **Attract**/Attraction) can no longer change if you resume the same fight later.
 
 
