@@ -10,6 +10,12 @@ Pokemon Tactics est un projet fan-made, non commercial, qui transpose les combat
 
 ![Pokemon Tactics — combat tactique](images/demo.gif)
 
+## Sélection de carte
+
+Choisissez parmi 9 cartes thématiques, chacune avec son propre caractère de terrain, avec une prévisualisation isométrique en direct au survol.
+
+![Pokemon Tactics — Sélection de carte](images/map-select-screenshot.png)
+
 ## Constructeur d'équipe
 
 Composez une équipe de 6 Pokemon : choisissez l'espèce, le talent, l'objet tenu, la nature, les quatre capacités, et répartissez les Points de Stat (1 PS = 8 EV). Import et export au format Pokemon Showdown.
@@ -20,7 +26,8 @@ Composez une équipe de 6 Pokemon : choisissez l'espèce, le talent, l'objet ten
 
 ## Pages du wiki
 
-- **[Comment jouer](Comment-jouer)** — Contrôles, déroulement d'une partie et mécaniques principales
+- **[Comment jouer](Comment-jouer)** — Déroulement d'une partie et mécaniques principales
+- **[Contrôles](Contrôles)** — Référence tactile, clavier et manette, réassignation, menu de combat
 - **[Mécaniques](Mécaniques)** — Formules de dégâts, Charge Time, hauteur, terrains, ligne de vue
 - **[Cartes](Cartes)** — Les 9 cartes thématiques et leurs particularités
 - **[Changelog](Changelog-FR)** — Historique des versions
@@ -32,4 +39,4 @@ Composez une équipe de 6 Pokemon : choisissez l'espèce, le talent, l'objet ten
 
 Pokemon Tactics est un **fan game** créé pour le plaisir et l'expérimentation. Il n'est **pas affilié à Nintendo, Game Freak ou The Pokemon Company**. Tous les noms, types et stats Pokemon appartiennent à leurs propriétaires respectifs.
 
-Construit avec TypeScript, Babylon.js 8 et beaucoup d'amour pour les tactical RPGs.
+Construit avec TypeScript, Babylon.js 9 et beaucoup d'amour pour les tactical RPGs.

@@ -6,6 +6,30 @@ Player-focused version history. For technical details, see the GitHub Releases.
 
 ---
 
+## v2026.8.2 — August 29, 2026 — Touch, Keyboard & Gamepad Controls
+
+### What's New
+
+- **The game is now playable end to end on touch, keyboard and gamepad.** Tap a tile to act, pinch to zoom, tap the compass to rotate the camera; or drive a board cursor, browse every menu and confirm/cancel from a keyboard or a controller — with on-screen prompts that switch to match whatever you last used. Cancel is now reachable from every cancellable phase (five of the six had no way out on touch).
+- **New Controls screen** — rebind keyboard keys and gamepad buttons on two slots per action, with live key capture, automatic conflict swapping, per-section reset and persistence. Non-standard pads (Switch Pro on Firefox) work once mapped there.
+- **New in-battle menu**, opened with Start, Escape or the ☰ button — Resume, Settings, Controls, Restart, Forfeit, and Quit, which returns you to the main menu while keeping the battle resumable. Also available during the placement phase.
+- **Redesigned team selection screen** — battle formats are now an always-visible row instead of a dropdown, Human/AI is a two-state toggle showing both options, and every player slot opens its own team picker. The Team Builder and all of its pickers are now fully usable with a controller.
+- **Attack tooltips now show effective values.** Power and accuracy are struck through and recomputed for the current weather, the terrain under the caster, Charge, Helping Hand and move morphs (Weather Ball, Terrain Pulse), with a separate note when Burn is halving your physical damage.
+- **Battles can now end in a draw** when both sides go down in the same resolution — an Explosion or Self-Destruct that takes out the last opponent no longer hands the win to the attacker.
+
+### Improvements
+
+- Camera panning is now available on keyboard: numpad 8/2/4/6 (remappable), with Shift + arrow keys as a fallback for laptops without a numpad.
+- Controls are discoverable without a manual — a camera legend sits next to the compass, and every battle-screen button and scrollable list (turn order, battle log) now displays its key or button underneath.
+- Battle interface spacing and rounded corners now scale with the interface font, so the action menu, turn order and tooltips stay proportionate on large and 4K displays.
+
+### Bug Fixes
+
+- Fixed the controller focus jumping back to "Back" every time you changed the battle format on the team selection screen.
+- Fixed two French action labels missing their accents ("Déplacement", "Annuler déplacement").
+
+---
+
 ## v2026.8.1 — August 19, 2026 — Combat Preview, Hidden Enemy Info & Mobile Support
 
 ### What's New

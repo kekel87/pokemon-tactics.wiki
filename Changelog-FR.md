@@ -6,6 +6,30 @@ Historique des versions orienté joueur. Pour les détails techniques, voir les 
 
 ---
 
+## v2026.8.2 — 29 août 2026 — Contrôles tactile, clavier & manette
+
+### Nouveautés
+
+- **Le jeu est désormais jouable de bout en bout au tactile, au clavier et à la manette.** Tapez une case pour agir, pincez pour zoomer, tapez la boussole pour tourner la caméra ; ou dirigez un curseur de case, parcourez tous les menus et confirmez/annulez au clavier ou à la manette — avec des invites à l'écran qui basculent pour suivre le dernier appareil utilisé. Annuler est désormais atteignable depuis toutes les phases annulables (cinq des six n'avaient aucune issue au tactile).
+- **Nouvel écran Contrôles** — réassignez les touches clavier et les boutons manette sur deux emplacements par action, avec capture de touche en direct, échange automatique des conflits, réinitialisation par section et persistance. Les manettes non standards (Switch Pro sur Firefox) fonctionnent une fois mappées ici.
+- **Nouveau menu de combat**, ouvert avec Start, Échap ou le bouton ☰ — Reprendre, Paramètres, Contrôles, Recommencer, Abandonner et Quitter, qui vous ramène au menu principal en gardant le combat reprenable. Disponible aussi pendant la phase de placement.
+- **Écran de sélection d'équipe repensé** — les formats de combat sont désormais une rangée toujours visible plutôt qu'un menu déroulant, Humain/IA devient une bascule à deux états montrant les deux options, et chaque emplacement de joueur ouvre son propre sélecteur d'équipe. Le Constructeur d'équipe et tous ses sélecteurs sont désormais entièrement utilisables à la manette.
+- **Les infobulles d'attaque affichent désormais les valeurs effectives.** La puissance et la précision sont barrées et recalculées pour la météo en cours, le terrain sous le lanceur, Chargeur, Coup d'Main et les morphes de capacité (Ball'Météo, Champlification), avec une mention distincte quand Brûlure divise vos dégâts physiques par deux.
+- **Les combats peuvent désormais se terminer par un match nul** quand les deux camps tombent dans la même résolution — une Explosion ou une Destruction qui emporte le dernier adversaire ne donne plus la victoire à l'attaquant.
+
+### Améliorations
+
+- Le panoramique caméra est désormais disponible au clavier : pavé numérique 8/2/4/6 (remappable), avec Maj + flèches en secours pour les portables sans pavé numérique.
+- Les contrôles sont découvrables sans manuel — une légende caméra se tient à côté de la boussole, et chaque bouton et liste déroulante de l'écran de combat (ordre de jeu, journal de combat) affiche désormais sa touche ou son bouton en dessous.
+- L'espacement et les coins arrondis de l'interface de combat s'adaptent désormais à la police de l'interface, si bien que le menu d'action, l'ordre de jeu et les infobulles restent proportionnés sur grands écrans et en 4K.
+
+### Corrections
+
+- Correction du focus manette qui revenait sur « Retour » à chaque changement de format de combat sur l'écran de sélection d'équipe.
+- Correction de deux libellés d'action français privés de leurs accents (« Déplacement », « Annuler déplacement »).
+
+---
+
 ## v2026.8.1 — 19 août 2026 — Preview de combat, information ennemie cachée & support mobile
 
 ### Nouveautés

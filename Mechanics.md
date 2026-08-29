@@ -40,6 +40,24 @@ The game always shows a **min--max damage range** before you confirm an attack.
 
 ---
 
+## Attack tooltip (v2026.8.2)
+
+Hovering a move in the attack submenu — before you have even picked a target — shows a **contextual tooltip**: Power and Accuracy are recomputed for everything that depends only on the **caster**, and any figure that changes is struck through and replaced by its effective value (green when it helps, red/orange when it hurts).
+
+What it covers:
+
+- **Weather**: the [Weather](#weather) table's type modifiers (Sun boosting Fire / halving Water, and so on), Solar Beam's skipped charge turn and power penalty outside of Sun.
+- **Field terrain under the caster**: the ×1.3 type-match bonus from the [Field Terrains](#field-terrains) table — e.g. an Electric-type move while its user stands in Electric Terrain.
+- **Charge** (Chargeur): the doubled power on the turn after charging up.
+- **Helping Hand** (Coup d'Main): the boost from an ally's assist earlier this turn.
+- **Move morphs**: Weather Ball (Ball'Météo) and Terrain Pulse (Champlification) show the type and power they will actually have right now, not their base Normal-type numbers.
+
+**Burn is shown separately, never folded into Power.** Burn halves the user's **Attack stat**, not the move's Power — printing "Power 100 → 50 (Burn)" would blur two different quantities. Instead the tooltip adds its own line, "Burn: physical damage ÷2", next to the numbers. It still matters for your choice: burn can flip the ranking between a physical and a special move.
+
+Modifiers that depend on the **target** — type effectiveness, evasion, screens, defense, facing, height, and terrain-reactive bonuses that need the target's position (Rising Voltage, Misty Explosion, Expanding Force) — still only appear once you lock a target, in the [Combat preview](#combat-preview-v202681) below.
+
+---
+
 ## Combat preview (v2026.8.1)
 
 Locking a target on an offensive move opens a **combat preview** panel with everything you need to decide whether to commit to the attack:
@@ -949,6 +967,17 @@ Moves where the user faints on purpose in exchange for a powerful effect.
 | **Rancune** (Grudge) | Self-only volatile: if the user is KO'd by a move before its next turn, that move is permanently locked out for the attacker for the rest of the battle |
 
 Explosion and Misty Explosion are blocked by **Damp** (Moiteur). The other self-KO moves in this family are **not** blocked by Damp — the user faints regardless once its effect resolves.
+
+---
+
+## Draws (v2026.8.2)
+
+A battle normally ends the moment only one team still has a living Pokemon. It can also end in a **draw** — no winner declared — when every remaining team is wiped out within the same resolution.
+
+- **Typical trigger**: a self-KO move — **Explosion**, **Explo-Brume** (Misty Explosion), or **Destruction** (Self-Destruct) — that finishes off the last standing opponent while the blast also brings its own user to 0 HP.
+- **Also covers Lien du Destin** (Destiny Bond): if its user is KO'd before its next turn, whoever landed the finishing blow faints too. If that empties every remaining side, the battle is a draw rather than a win for the Pokemon that scored the last hit.
+- **A verdict can only get worse within a resolution, never better**: if the engine first sees a winner (one side wiped out, others still standing) and a later KO in the *same* resolution then wipes out every other side too, the result downgrades to a draw. It never flips the other way, and the game never shows a winner and then corrects itself — once a result is shown, it is final.
+- The end screen shows **"Draw"** with the message *"Double KO — nobody wins!"*, and the battle log records *"Double KO — it's a draw!"*.
 
 ---
 

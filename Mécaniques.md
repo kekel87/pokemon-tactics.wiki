@@ -40,6 +40,24 @@ Le jeu affiche toujours une **fourchette de dégâts min--max** avant que vous c
 
 ---
 
+## Infobulle d'attaque (v2026.8.2)
+
+Survoler une capacité dans le sous-menu d'attaque — avant même d'avoir choisi une cible — affiche une **infobulle contextuelle** : la Puissance et la Précision sont recalculées pour tout ce qui ne dépend que du **lanceur**, et tout chiffre modifié est barré puis remplacé par sa valeur effective (vert quand ça aide, rouge/orange quand ça pénalise).
+
+Ce qu'elle couvre :
+
+- **Météo** : les modificateurs de type du tableau [Météo](#météo) (le Soleil booste Feu / divise Eau par deux, etc.), le tour de charge sauté de Lance-Soleil et sa pénalité de puissance hors Soleil.
+- **Champ sous le lanceur** : le bonus ×1.3 d'accord de type du tableau [Champs de terrain](#champs-de-terrain) — par exemple une capacité de type Électrik lancée en Champ Électrifié.
+- **Chargeur** (Charge) : la puissance doublée au tour qui suit la charge.
+- **Coup d'Main** (Helping Hand) : le bonus reçu d'un allié plus tôt ce tour.
+- **Morphes de capacité** : Ball'Météo (Weather Ball) et Champlification (Terrain Pulse) affichent le type et la puissance qu'elles auront réellement à cet instant, pas leurs chiffres de base type Normal.
+
+**La Brûlure est affichée à part, jamais fondue dans la Puissance.** La Brûlure divise par deux la **stat d'Attaque** du lanceur, pas la Puissance de la capacité — écrire « Puissance 100 → 50 (Brûlure) » mélangerait deux grandeurs différentes. L'infobulle ajoute donc sa propre ligne, « Brûlure : dégâts physiques ÷2 », à côté des chiffres. Elle compte quand même dans votre choix : la brûlure peut inverser le classement entre une capacité physique et une capacité spéciale.
+
+Les modificateurs qui dépendent de la **cible** — efficacité de type, esquive, écrans, défense, orientation, hauteur, et les bonus de terrain qui ont besoin de la position de la cible (Monte-Tension, Explo-Brume, Vaste Pouvoir) — n'apparaissent toujours que quand vous verrouillez une cible, dans le [preview de combat](#preview-de-combat-v202681) ci-dessous.
+
+---
+
 ## Preview de combat (v2026.8.1)
 
 Verrouiller une cible sur une capacité offensive ouvre un panneau de **preview de combat** avec tout ce qu'il faut pour décider d'engager l'attaque :
@@ -949,6 +967,17 @@ Des capacités où le lanceur se met K.O. volontairement en échange d'un effet 
 | **Rancune** (Grudge) | Effet volatile propre au lanceur : si celui-ci est mis K.O. par une capacité avant son prochain tour, cette capacité est verrouillée en permanence chez l'attaquant pour le reste du combat |
 
 Explosion et Explo-Brume sont bloquées par **Moiteur** (Damp). Les autres capacités self-K.O. de cette famille ne sont **pas** bloquées par Moiteur — le lanceur meurt quoi qu'il arrive une fois son effet résolu.
+
+---
+
+## Match nul (v2026.8.2)
+
+Un combat se termine normalement dès qu'une seule équipe a encore un Pokemon vivant. Il peut aussi se terminer par un **match nul** — aucun vainqueur déclaré — quand toutes les équipes restantes sont anéanties dans la même résolution.
+
+- **Déclencheur typique** : une capacité self-K.O. — **Explosion**, **Explo-Brume** (Misty Explosion) ou **Destruction** (Self-Destruct) — qui achève le dernier adversaire encore debout pendant que le souffle amène aussi son propre lanceur à 0 PV.
+- **Couvre aussi Lien du Destin** (Destiny Bond) : si son lanceur est mis K.O. avant son prochain tour, celui qui a porté le coup fatal meurt aussi. Si cela vide toutes les équipes restantes, le combat se termine par un match nul plutôt qu'une victoire pour le Pokemon qui a porté le dernier coup.
+- **Un verdict ne peut que s'aggraver dans une résolution, jamais s'améliorer** : si le moteur voit d'abord un vainqueur (une équipe anéantie, les autres encore debout) et qu'un K.O. ultérieur dans la **même** résolution anéantit ensuite toutes les autres équipes aussi, le résultat se dégrade en match nul. Il ne peut jamais basculer dans l'autre sens, et le jeu n'affiche jamais un vainqueur puis ne se corrige — une fois un résultat affiché, il est définitif.
+- L'écran de fin affiche **« Match nul »** avec le message *« Double K.O. — personne ne l'emporte ! »*, et le journal de combat enregistre *« Double K.O. — match nul ! »*.
 
 ---
 

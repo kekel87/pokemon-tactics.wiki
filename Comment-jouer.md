@@ -57,6 +57,8 @@ Vous pouvez bouger puis attaquer, ou attaquer puis bouger. Une fois les deux fai
 
 La dernière équipe debout gagne. Les Pokemon K.O. restent sur la grille comme obstacles (traversables mais on ne peut pas s'y arrêter).
 
+**Le match nul est possible** : si toutes les équipes restantes sont anéanties dans la même résolution (typiquement un K.O. mutuel via une capacité self-K.O. comme Explosion), le combat se termine par un match nul plutôt qu'une victoire. Voir [Mécaniques — Match nul](Mécaniques#match-nul-v202682).
+
 ---
 
 ## Mécaniques principales
@@ -212,14 +214,17 @@ Depuis la v2026.6.3, le combat tourne sur un moteur 3D Babylon.js :
 
 ## Contrôles
 
+Pokemon Tactics se joue intégralement au tactile, au clavier ou à la manette, avec réassignation complète des touches et boutons. Référence complète (défauts pour chaque appareil, menu de combat, écran de réassignation) : voir la page **[Contrôles](Contrôles)**.
+
+Prise en main rapide à la souris et au clavier :
+
 | Entrée | Action |
 |--------|--------|
 | **Clic gauche** (case) | Sélectionner un Pokemon / Se déplacer / Confirmer une cible |
 | **Clic droit** ou **Échap** | Annuler / Retour |
-| **Flèches ← / →** | Faire pivoter la caméra de 90° (pour voir autour du relief) |
-| **Molette souris** | Zoom avant/arrière |
+| **Q / E** | Faire pivoter la caméra de 90° (pour voir autour du relief) |
+| **Molette souris** ou **R / F** | Zoom avant/arrière |
 | **Clic + glisser** | Déplacer la caméra |
-| **H** | Changer le style du curseur |
 | **Espace / Entrée** | Fin de tour (choisir une direction et passer) |
 
 ### Déroulement d'une attaque

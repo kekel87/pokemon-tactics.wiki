@@ -1,6 +1,7 @@
 ## 🇬🇧 English
 - [Home](Home)
 - [How to Play](How-to-Play)
+- [Controls](Controls)
 - [Mechanics](Mechanics)
 - [Maps](Maps)
 - [Changelog](Changelog)
@@ -9,6 +10,7 @@
 ## 🇫🇷 Français
 - [Accueil](Accueil)
 - [Comment jouer](Comment-jouer)
+- [Contrôles](Contrôles)
 - [Mécaniques](Mécaniques)
 - [Cartes](Cartes)
 - [Changelog](Changelog-FR)

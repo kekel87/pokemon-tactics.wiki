@@ -57,6 +57,8 @@ You can move then attack, or attack then move. Once you have done both (or skipp
 
 The last team standing wins. Knocked-out Pokemon stay on the grid as obstacles — you can pass through them but cannot stop on them.
 
+**Draws are possible**: if every remaining team is wiped out in the same resolution (typically a mutual KO from a self-KO move like Explosion), the battle ends in a draw instead of a win. See [Mechanics — Draws](Mechanics#draws-v202682).
+
 ---
 
 ## Core mechanics
@@ -212,14 +214,17 @@ Since v2026.6.3 the battle runs on a Babylon.js 3D engine:
 
 ## Controls
 
+Pokemon Tactics is fully playable on touch, keyboard, or gamepad, with full key/button remapping. Full reference (defaults for every device, the in-battle menu, and the remapping screen): see the **[Controls](Controls)** page.
+
+Quick start with a mouse and keyboard:
+
 | Input | Action |
 |-------|--------|
 | **Left click** (tile) | Select a Pokemon / Move / Confirm a target |
 | **Right click** or **Escape** | Cancel / Back |
-| **Arrow keys ← / →** | Rotate the camera 90° (to see around relief) |
-| **Mouse wheel** | Zoom in/out |
+| **Q / E** | Rotate the camera 90° (to see around relief) |
+| **Mouse wheel** or **R / F** | Zoom in/out |
 | **Click + drag** | Pan the camera |
-| **H** | Cycle the cursor style |
 | **Space / Enter** | End turn (choose facing and pass) |
 
 ### How to use a move
