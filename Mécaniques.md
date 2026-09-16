@@ -71,7 +71,7 @@ Verrouiller une cible sur une capacité offensive ouvre un panneau de **preview 
 - **Alerte de tir allié** : un allié (ou le lanceur lui-même) pris dans la zone est signalé par la couleur de son équipe.
 - **Cycle de cibles** : pour les capacités touchant plusieurs Pokemon à la fois, survoler une autre cible de la zone touchée (ou appuyer sur `Tab` / `Shift+Tab`) déplace le focus du panneau entre elles ; un compteur `n/N` indique votre position.
 
-Le panneau n'apparaît que si le réglage **Prévisualisation dégâts** est activé (activé par défaut).
+Le panneau n'apparaît que si **Prévisualisation dégâts** est activée. Ce n'est plus un réglage global : il se choisit sur l'écran d'équipe, juste à côté de Placement auto, par combat — et le jeu retient votre dernier choix pour la prochaine partie.
 
 ---
 
@@ -1235,4 +1235,24 @@ Quelques précisions :
 - Une sauvegarde n'est proposée que si elle peut réellement être rejouée : si le jeu a été mis à jour depuis son enregistrement, ou si le combat était déjà terminé, l'entrée n'apparaît pas et l'ancienne sauvegarde est effacée plutôt que de risquer un rejeu cassé.
 - Un Pokemon dont le genre n'a pas été fixé dans le Constructeur d'équipe est désormais tiré depuis la graine aléatoire du combat plutôt que par un tirage indépendant, donc son genre (dont dépend **Attraction**) ne peut plus changer si vous reprenez ce même combat plus tard.
 
+---
 
+## Jeu en ligne (v2026.9.1)
+
+Vous pouvez affronter d'autres joueurs directement depuis votre navigateur, sans compte et sans serveur de jeu : les navigateurs se connectent directement entre eux. Disponible en duel ou en mêlée générale, de 2 à 12 joueurs.
+
+- **Créez ou rejoignez avec un code à 5 caractères.** Celui qui crée la partie prend le siège d'hôte et reçoit un code court à partager comme vous voulez (Discord, SMS, etc.) ; les autres le saisissent pour prendre la prochaine place libre.
+- **Pas d'écran de salon séparé.** La salle d'attente, c'est l'écran d'équipe : le code partagé s'y affiche, chacun compose et valide son équipe, et se déclare « Prêt » avant que l'hôte puisse lancer le combat.
+- **Le placement est simultané et caché.** Au lieu de placer les Pokemon un par un à tour de rôle, chaque joueur place toute son équipe en même temps, à l'abri des regards, dans une fenêtre de 90 secondes. Ce qui n'est pas placé à la fin de la fenêtre est posé automatiquement, pour qu'une connexion lente ne coûte jamais la partie.
+- **Être éliminé ne met pas fin à votre partie.** Si votre dernier Pokemon tombe dans un combat à plus de deux équipes, un choix s'offre à vous : continuer à regarder la suite du combat avec une caméra libre, ou retourner au menu principal.
+- **Le jeu encaisse une mauvaise connexion.** Si vous êtes déconnecté, les autres joueurs attendent que vous reveniez et reprenez la partie exactement là où elle s'est arrêtée. Si c'est l'hôte qui part, une autre place prend discrètement le relais — personne n'a besoin de relancer la partie.
+
+## Carte aléatoire (v2026.9.1)
+
+Régler la carte sur **Aléatoire** sur l'écran d'équipe fait que personne ne connaît le champ de bataille avant que le combat ne démarre réellement — pas même le joueur qui l'a réglée ainsi. En ligne, cela vaut pour toute la table : la carte est tirée une seule fois, au lancement du combat, et tout le monde voit le même résultat.
+
+## Ciblage de l'IA en mêlée générale (v2026.9.1)
+
+À partir de trois équipes sur le terrain, l'IA ne traite plus tous les rivaux à égalité : les cibles appartenant à l'équipe qui a le plus de PV restants (en proportion de son maximum, pas en valeur brute) reçoivent un petit bonus d'attractivité, tandis que les cibles de l'équipe la plus faible reçoivent un petit malus. Toutes les autres équipes ne sont pas affectées.
+
+C'est un coup de pouce léger, pas un acharnement : le biais ne départage que des cibles par ailleurs équivalentes. Un K.O. garanti ou un net avantage de type sur une autre cible l'emporte toujours, et quand toutes les équipes sont à peu près aussi vigoureuses, personne n'est désigné en particulier.

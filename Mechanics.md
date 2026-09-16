@@ -71,7 +71,7 @@ Locking a target on an offensive move opens a **combat preview** panel with ever
 - **Friendly-fire warning**: an ally (or the user itself) caught in the blast is flagged with its team color.
 - **Target cycling**: for moves hitting several Pokemon at once, hover another target in the affected area (or press `Tab` / `Shift+Tab`) to move the panel's focus between them; a `n/N` counter tracks your position.
 
-The panel only appears while the **Damage Preview** setting is enabled (on by default).
+The panel only appears while **Damage Preview** is turned on. It's no longer a global setting — it's chosen from the team screen, right next to Auto placement, on a per-battle basis, and the game remembers your last choice for the next fight.
 
 ---
 
@@ -1235,4 +1235,24 @@ A few notes:
 - A save is only offered if it can actually be replayed: if the game has been updated since it was written, or the fight already ended, the entry doesn't appear and the old save is discarded rather than risking a broken replay.
 - A Pokemon whose gender was left unset in the Team Builder is now drawn from the battle's own random seed rather than a fresh dice roll, so its gender (which matters for **Attract**/Attraction) can no longer change if you resume the same fight later.
 
+---
 
+## Play online (v2026.9.1)
+
+You can battle other players from your own browser, no account and no game server required: the two (or more) browsers connect directly to each other. Available for duels or free-for-all, from 2 to 12 players.
+
+- **Create or join with a 5-character code.** Whoever creates the game claims the host seat and gets a short code to share however you like (Discord, text, etc.); everyone else types it in to claim the next open seat.
+- **There's no separate lobby screen.** The waiting room *is* the team screen: the shared code is displayed there, everyone builds and locks in their team, and marks themselves "Ready" before the host can start the battle.
+- **Placement is simultaneous and hidden.** Instead of placing Pokemon one at a time in turn order, every player places their whole team at once, unseen by anyone else, within a 90-second window. Whatever is left unplaced when the window closes is placed automatically, so a slow connection never costs you the match.
+- **Getting knocked out doesn't end your game.** If your last Pokemon faints in a battle with more than two teams, you get a choice: keep watching the rest of the fight with a free camera, or head back to the main menu.
+- **The game rides out a bad connection.** If you get disconnected, the other players wait for you to reconnect and rejoin exactly where the fight left off. If the host is the one who leaves, another seat quietly takes over hosting — nobody has to restart the game.
+
+## Random map (v2026.9.1)
+
+Setting the map to **Random** on the team screen means nobody knows the battlefield until the fight actually begins — not even the player who set it. In an online game, this applies to everyone at the table: the map is drawn once, the moment the battle starts, and everybody sees the same result.
+
+## AI targeting in free-for-all (v2026.9.1)
+
+With three or more teams on the field, the AI no longer treats every rival equally: targets belonging to the team with the most health remaining (as a fraction of their max, not raw numbers) get a small bonus to how attractive they look, while targets on the weakest team get a small penalty. Every other team is unaffected.
+
+It's a soft nudge, not a pile-on: the bias only breaks ties between otherwise similar targets. A guaranteed KO or a solid type advantage on a different target still wins outright, and when all teams are roughly equally healthy, nobody in particular gets singled out.

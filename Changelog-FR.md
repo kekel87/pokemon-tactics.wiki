@@ -6,6 +6,28 @@ Historique des versions orienté joueur. Pour les détails techniques, voir les 
 
 ---
 
+## v2026.9.1 — 16 septembre 2026 — Multijoueur en ligne & cartes aléatoires
+
+### Nouveautés
+
+- **Jeu en ligne.** Créez une partie, partagez le code à 5 caractères, et affrontez d'autres joueurs directement dans le navigateur — sans compte, sans rien installer. Duels ou mêlée générale, de 2 à 12 joueurs.
+- **Carte aléatoire.** Réglez la carte sur Aléatoire et personne ne connaît le champ de bataille avant le lancement du combat — même pas vous.
+
+### Améliorations
+
+- La carte se choisit désormais dans une pop-up depuis l'écran d'équipe, pour pouvoir regarder le champ de bataille sans quitter votre équipe.
+- L'écran de victoire raconte l'histoire : l'équipe gagnante avec les Pokemon K.O. grisés, le nombre de tours, et la durée du combat.
+- La prévisualisation des dégâts a déménagé sur l'écran d'équipe, à côté du Placement auto — elle se règle désormais par combat, et les deux réglages sont mémorisés pour la prochaine partie.
+- En mêlée générale, l'IA joue la table : elle s'acharne sur celui qui mène et lève le pied sur celui qui traîne, plutôt que de traiter tous les adversaires à égalité.
+- Le bouton retour et le geste retour du téléphone reculent désormais d'un écran au lieu de quitter le jeu.
+
+### Corrections
+
+- Correction de menus et boîtes de dialogue qui pouvaient rester affichés après avoir été fermés.
+- Correction de quelques noms de cartes affichés dans la mauvaise langue.
+
+---
+
 ## v2026.8.2 — 29 août 2026 — Contrôles tactile, clavier & manette
 
 ### Nouveautés

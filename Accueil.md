@@ -6,7 +6,9 @@
 
 Pokemon Tactics est un projet fan-made, non commercial, qui transpose les combats Pokemon sur une grille tactique isométrique. Composez votre équipe parmi les 151 Pokemon Gen 1 (roster complet : pré-évolutions, évolutions finales, légendaires et Métamorph), positionnez-les sur le champ de bataille et écrasez vos adversaires avec des attaques de zone, des statuts, la météo, la gestion de la hauteur et un positionnement soigné — avec le feu ami activé.
 
-**[Jouer sur itch.io](https://kekel87.itch.io/pokemon-tactics)** | **[Jouer sur GitHub Pages](https://kekel87.github.io/pokemon-tactics/)** — également disponible en local hot-seat (1v1 jusqu'à 12 joueurs) avec des adversaires IA.
+**Jouez en ligne** entre amis : créez une partie, partagez le code à 5 caractères, et combattez directement dans le navigateur — sans compte, sans rien installer. Duels ou mêlée générale, de 2 à 12 joueurs. Plutôt sur le canapé ? Le local hot-seat est toujours là aussi.
+
+**[Jouer sur itch.io](https://kekel87.itch.io/pokemon-tactics)** | **[Jouer sur GitHub Pages](https://kekel87.github.io/pokemon-tactics/)**
 
 ![Pokemon Tactics — combat tactique](images/demo.gif)
 

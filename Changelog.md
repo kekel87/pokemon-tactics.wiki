@@ -6,6 +6,28 @@ Player-focused version history. For technical details, see the GitHub Releases.
 
 ---
 
+## v2026.9.1 — September 16, 2026 — Online Multiplayer & Random Maps
+
+### What's New
+
+- **Play online.** Create a game, share the 5-character code, and battle other players right in the browser — no account, nothing to install. Duels or free-for-all, from 2 to 12 players.
+- **Random map.** Set the map to Random and nobody knows the battlefield until the battle starts — not even you.
+
+### Improvements
+
+- The map is now chosen in a pop-up from the team screen, so you can look at the battlefield without leaving your team behind.
+- The victory screen tells the story: the winning team with fainted Pokemon greyed out, the number of turns, and how long the battle ran.
+- Damage preview moved to the team screen, next to Auto placement — it is now set per battle, and both are remembered for the next one.
+- In a free-for-all, the AI plays the table: it leans on whoever is in the lead and eases off whoever is trailing, instead of treating every opponent alike.
+- The back button and your phone's back gesture now step back one screen instead of leaving the game.
+
+### Bug Fixes
+
+- Fixed menus and dialogs that could stay on screen after being dismissed.
+- Fixed a few map names showing in the wrong language.
+
+---
+
 ## v2026.8.2 — August 29, 2026 — Touch, Keyboard & Gamepad Controls
 
 ### What's New
