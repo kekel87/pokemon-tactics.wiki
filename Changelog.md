@@ -6,6 +6,24 @@ Player-focused version history. For technical details, see the GitHub Releases.
 
 ---
 
+## v2026.9.2 — September 18, 2026
+
+### What's New
+
+- **Pick how good the AI is, seat by seat.** Easy, Medium or Hard on every computer-controlled slot, in solo play and online. Until now every battle ran the weakest AI without saying so.
+
+### Improvements
+
+- The AI plays smarter: it stops repeating the same move over and over, and finishes off a weakened Pokemon instead of buffing itself.
+- The battle log keeps the whole battle and stays where you scrolled it.
+- On an online opponent's turn, hovering their Pokemon shows where it can still move.
+
+### Bug Fixes
+
+- Combat buttons no longer shrink too small to tap on a phone.
+
+---
+
 ## v2026.9.1 — September 16, 2026 — Online Multiplayer & Random Maps
 
 ### What's New

@@ -1256,3 +1256,15 @@ Setting the map to **Random** on the team screen means nobody knows the battlefi
 With three or more teams on the field, the AI no longer treats every rival equally: targets belonging to the team with the most health remaining (as a fraction of their max, not raw numbers) get a small bonus to how attractive they look, while targets on the weakest team get a small penalty. Every other team is unaffected.
 
 It's a soft nudge, not a pile-on: the bias only breaks ties between otherwise similar targets. A guaranteed KO or a solid type advantage on a different target still wins outright, and when all teams are roughly equally healthy, nobody in particular gets singled out.
+
+## AI difficulty (v2026.9.2)
+
+Every computer-controlled seat has its own **AI difficulty**, set on the team selection screen, in solo play and online alike. Default is **Medium**. In an online game, only the **host** can change the AI seats' difficulty.
+
+| Difficulty | What it aims for |
+|---|---|
+| **Easy** | A child should be able to beat it. |
+| **Medium** | Someone who knows their types, positioning, abilities and items should be able to beat it. |
+| **Hard** | Real tactical and strategic challenge. |
+
+The difference isn't randomness — it's what the AI actually pays attention to. Easy estimates its own damage with a rough formula that assumes an average opponent, ignoring type effectiveness, abilities, items and stat stages, so it can send a Ground move at a Flying-type in plain sight. Medium reads real damage and finishes off a weakened target instead of piling on setup moves. Hard additionally weighs how risky a tile is before moving there, sets up ring-outs, and already knows an unrevealed opponent's held item and ability.

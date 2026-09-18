@@ -6,6 +6,24 @@ Historique des versions orienté joueur. Pour les détails techniques, voir les 
 
 ---
 
+## v2026.9.2 — 18 septembre 2026
+
+### Nouveautés
+
+- **Choisissez le niveau de l'IA, place par place.** Facile, Moyenne ou Difficile sur chaque emplacement contrôlé par l'ordinateur, en solo comme en ligne. Jusqu'ici, chaque combat tournait avec l'IA la plus faible, sans le dire.
+
+### Améliorations
+
+- L'IA joue plus intelligemment : elle arrête de répéter la même capacité en boucle, et achève un Pokemon affaibli au lieu de se booster elle-même.
+- Le journal de combat garde tout le combat et reste où vous l'avez fait défiler.
+- Au tour d'un adversaire en ligne, survoler son Pokemon montre où il peut encore se déplacer.
+
+### Corrections
+
+- Les boutons de combat ne rétrécissent plus au point d'être trop petits à toucher sur téléphone.
+
+---
+
 ## v2026.9.1 — 16 septembre 2026 — Multijoueur en ligne & cartes aléatoires
 
 ### Nouveautés

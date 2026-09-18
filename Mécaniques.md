@@ -1256,3 +1256,15 @@ Régler la carte sur **Aléatoire** sur l'écran d'équipe fait que personne ne 
 À partir de trois équipes sur le terrain, l'IA ne traite plus tous les rivaux à égalité : les cibles appartenant à l'équipe qui a le plus de PV restants (en proportion de son maximum, pas en valeur brute) reçoivent un petit bonus d'attractivité, tandis que les cibles de l'équipe la plus faible reçoivent un petit malus. Toutes les autres équipes ne sont pas affectées.
 
 C'est un coup de pouce léger, pas un acharnement : le biais ne départage que des cibles par ailleurs équivalentes. Un K.O. garanti ou un net avantage de type sur une autre cible l'emporte toujours, et quand toutes les équipes sont à peu près aussi vigoureuses, personne n'est désigné en particulier.
+
+## Difficulté de l'IA (v2026.9.2)
+
+Chaque emplacement contrôlé par l'ordinateur a son propre **niveau de difficulté**, réglé sur l'écran de sélection d'équipe, en solo comme en ligne. Le défaut est **Moyenne**. En ligne, seul l'**hôte** peut régler la difficulté des places IA.
+
+| Difficulté | Objectif |
+|---|---|
+| **Facile** | Un enfant doit pouvoir la battre. |
+| **Moyenne** | Quelqu'un qui connaît les types, le placement, les talents et les objets doit la battre. |
+| **Difficile** | Du vrai challenge tactique et stratégique. |
+
+La différence ne tient pas au hasard, mais à ce que l'IA regarde vraiment. Facile estime ses propres dégâts avec une formule grossière qui suppose un adversaire moyen : elle ignore l'efficacité de type, les talents, les objets et les crans de stat — elle peut donc envoyer une capacité Sol sur un Pokemon Vol sous vos yeux. Moyenne lit les vrais dégâts et achève une cible affaiblie plutôt que de s'empiler des buffs. Difficile évalue en plus le danger d'une case avant de s'y déplacer, prépare des éjections, et connaît déjà l'objet et le talent d'un adversaire non repéré.
