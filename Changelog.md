@@ -6,6 +6,19 @@ Player-focused version history. For technical details, see the GitHub Releases.
 
 ---
 
+## v2026.9.3 — September 19, 2026
+
+### Bug Fixes
+
+- **You can play online again from mobile data and public wifi.** Some networks were blocking players from connecting to each other — the game now works around it on its own.
+
+### Improvements
+
+- A "Random" side no longer shows its team in the lobby — the team is drawn when the battle starts.
+- On the Play Online screen, you can type or paste a room code straight away, without clicking the field first.
+
+---
+
 ## v2026.9.2 — September 18, 2026
 
 ### What's New

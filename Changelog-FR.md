@@ -6,6 +6,19 @@ Historique des versions orienté joueur. Pour les détails techniques, voir les 
 
 ---
 
+## v2026.9.3 — 19 septembre 2026
+
+### Corrections
+
+- **Le jeu en ligne fonctionne à nouveau depuis les données mobiles et le wifi public.** Certains réseaux empêchaient les joueurs de se connecter entre eux — le jeu contourne désormais le problème tout seul.
+
+### Améliorations
+
+- Un camp « Aléatoire » n'affiche plus son équipe dans le salon : elle est tirée au lancement du combat.
+- Sur l'écran « Jouer en ligne », on peut taper ou coller un code de salon directement, sans cliquer la case d'abord.
+
+---
+
 ## v2026.9.2 — 18 septembre 2026
 
 ### Nouveautés

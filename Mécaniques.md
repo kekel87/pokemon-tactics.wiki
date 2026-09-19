@@ -1268,3 +1268,9 @@ Chaque emplacement contrôlé par l'ordinateur a son propre **niveau de difficul
 | **Difficile** | Du vrai challenge tactique et stratégique. |
 
 La différence ne tient pas au hasard, mais à ce que l'IA regarde vraiment. Facile estime ses propres dégâts avec une formule grossière qui suppose un adversaire moyen : elle ignore l'efficacité de type, les talents, les objets et les crans de stat — elle peut donc envoyer une capacité Sol sur un Pokemon Vol sous vos yeux. Moyenne lit les vrais dégâts et achève une cible affaiblie plutôt que de s'empiler des buffs. Difficile évalue en plus le danger d'une case avant de s'y déplacer, prépare des éjections, et connaît déjà l'objet et le talent d'un adversaire non repéré.
+
+## Révélation de l'équipe aléatoire (v2026.9.3)
+
+Un camp réglé sur **Aléatoire** ne se voit pas tirer son équipe au moment où vous faites ce choix : l'équipe est tirée au lancement effectif du combat. En attendant, il n'y a simplement aucune équipe à montrer, ni sur l'écran de sélection d'équipe ni ailleurs.
+
+Cela vaut pour **tous les camps**, IA comprise, et de la même façon que vous jouiez en solo, en chaise tournante ou en ligne.

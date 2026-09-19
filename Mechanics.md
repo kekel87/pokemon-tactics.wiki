@@ -1268,3 +1268,9 @@ Every computer-controlled seat has its own **AI difficulty**, set on the team se
 | **Hard** | Real tactical and strategic challenge. |
 
 The difference isn't randomness — it's what the AI actually pays attention to. Easy estimates its own damage with a rough formula that assumes an average opponent, ignoring type effectiveness, abilities, items and stat stages, so it can send a Ground move at a Flying-type in plain sight. Medium reads real damage and finishes off a weakened target instead of piling on setup moves. Hard additionally weighs how risky a tile is before moving there, sets up ring-outs, and already knows an unrevealed opponent's held item and ability.
+
+## Random team reveal (v2026.9.3)
+
+A side set to **Random** doesn't have its team drawn when you set it — the team is drawn the moment the battle actually starts. Until then, there's simply no team to show, on the team screen or anywhere else.
+
+This applies to **every side**, including AI-controlled ones, and the same way whether you're playing solo, hot-seat, or online.
