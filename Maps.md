@@ -52,7 +52,7 @@ A central lava crater that is instant death to enter (unless immune). The flanks
 
 **Size**: 14×14 | **Tags**: poison, water, tall grass
 
-A poisonous swamp that slows movement (-2 tiles) and inflicts Poison at the end of each turn if you stand in it. A central deep-water pond splits the map in two. Dry islands offer safe ground.
+A poisonous swamp that slows movement (×½) and inflicts Poison at the end of each turn if you stand in it. A central deep-water pond splits the map in two. Dry islands offer safe ground.
 
 **Tips**: Poison-type Pokemon are immune to the swamp's poison — a huge advantage. Force opponents into the swamp by controlling the dry islands.
 
@@ -82,7 +82,7 @@ Deep water everywhere — every fall off the pontoons is fatal. Three platforms 
 
 **Size**: 12×12 | **Tags**: snow, ice
 
-An open snowy plain with slippery ice patches and scattered boulders. Snow slows movement (-1 tile). Ice patches cause a slide after any knockback.
+An open snowy plain with slippery ice patches and scattered boulders. Snow slows movement (×¾). Ice patches cause a slide after any knockback.
 
 **Tips**: Combine a knockback with an ice patch to send an enemy crashing into a boulder for bonus damage. Ice-type Pokemon do not slide and are unaffected by the snow.
 

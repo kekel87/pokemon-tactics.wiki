@@ -52,7 +52,7 @@ Cratère central de lave impassable (K.O. létal pour les non-immunisés). Les f
 
 **Taille** : 14×14 | **Tags** : poison, eau, herbe haute
 
-Marécage empoisonné qui ralentit le mouvement (-2 cases) et inflige le Poison en fin de tour si on s'y arrête. Un étang central (eau profonde) coupe la carte en deux. Des îlots secs servent de refuges.
+Marécage empoisonné qui ralentit le mouvement (×½) et inflige le Poison en fin de tour si on s'y arrête. Un étang central (eau profonde) coupe la carte en deux. Des îlots secs servent de refuges.
 
 **Conseils** : Les Pokemon de type Poison sont immunisés à l'empoisonnement du marécage — un avantage énorme. Forcez vos adversaires à traverser les zones de marécage en contrôlant les îlots secs.
 
@@ -82,7 +82,7 @@ De l'eau profonde partout — chaque chute hors des pontons est fatale. Trois po
 
 **Taille** : 12×12 | **Tags** : neige, glace
 
-Plaine enneigée ouverte avec des plaques de glace glissantes et des rochers dispersés. La neige ralentit le mouvement (-1 case). Les plaques de glace causent une glissade après tout knockback.
+Plaine enneigée ouverte avec des plaques de glace glissantes et des rochers dispersés. La neige ralentit le mouvement (×¾). Les plaques de glace causent une glissade après tout knockback.
 
 **Conseils** : Combinez un knockback avec une plaque de glace pour envoyer un ennemi percuter un rocher (dégâts supplémentaires). Les Pokemon de type Glace ne glissent pas et ignorent la neige.
 

@@ -6,7 +6,7 @@
 
 Pokemon Tactics is a non-commercial fan-made project that brings Pokemon battles onto a tactical isometric grid. Build your team from all 151 Gen 1 Pokemon (full roster: pre-evolutions, final evolutions, legendaries, and Ditto), position them on the battlefield, and crush your opponents with area attacks, status conditions, weather, height advantages, and careful positioning — with friendly fire on.
 
-**Play online** with friends: create a game, share the 5-character code, and battle right in the browser — no account, nothing to install. Duels or free-for-all, from 2 to 12 players. Prefer the couch? Local hot-seat is still there too.
+**Play online** with friends: create a game, share the 5-character code, and battle right in the browser — no account, nothing to install. Duels or free-for-all, from 2 to 12 players. Available in French, English and Spanish. Prefer the couch? Local hot-seat is still there too.
 
 **[Play on itch.io](https://kekel87.itch.io/pokemon-tactics)** | **[Play on GitHub Pages](https://kekel87.github.io/pokemon-tactics/)**
 

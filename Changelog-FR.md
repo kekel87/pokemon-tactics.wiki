@@ -6,6 +6,24 @@ Historique des versions orienté joueur. Pour les détails techniques, voir les 
 
 ---
 
+## v2026.10.1 — 4 octobre 2026
+
+### Nouveautés
+
+- **Le jeu est désormais disponible en espagnol.** Menus, journal de combat, infobulles, constructeur d'équipe et cartes sont traduits, et les Pokemon, capacités, talents et objets utilisent leurs noms espagnols officiels. Si votre navigateur est réglé en espagnol, le jeu s'ouvre en espagnol.
+
+### Améliorations
+
+- On peut de nouveau changer de langue en plein combat, depuis le menu Réglages du combat. Tout l'écran change d'un coup, journal de combat compris.
+- L'eau, le sable, la neige et le marais vous ralentissent moins. Chacun réduit la distance parcourue ce tour-là d'une fraction fixe, au lieu de retirer des cases une par une. Le marais ne laisse plus un Pokemon bloqué sur place.
+- Données des capacités mises à jour d'après les derniers Pokémon Champions ; plusieurs Pokemon gagnent de nouvelles capacités.
+
+### Corrections
+
+- Les portées de déplacement et d'attaque sont de nouveau visibles sur les cases d'eau, de marais, d'eau profonde et de lave.
+
+---
+
 ## v2026.9.3 — 19 septembre 2026
 
 ### Corrections

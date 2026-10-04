@@ -129,13 +129,13 @@ Tiles can have different terrain types with specific effects:
 |---------|--------|
 | Tall grass | +1 virtual evasion bonus for the defender |
 | Ice | Slide after a knockback |
-| Water | -1 movement tile |
+| Water | Movement ×¾ (rounded down, min. 1 tile) |
 | Deep water | Impassable; lethal landing (except Water/Flying types) |
 | Magma | Burn on entry; HP damage per turn if you stay |
 | Lava | Impassable; lethal landing (except Fire/Flying types) |
-| Swamp | -2 movement tiles; Poison at end of turn if you stay |
-| Snow | -1 movement tile |
-| Sand | -1 movement tile |
+| Swamp | Movement ×½ (rounded down, min. 1 tile); Poison at end of turn if you stay |
+| Snow | Movement ×¾ (rounded down, min. 1 tile) |
+| Sand | Movement ×¾ (rounded down, min. 1 tile) |
 
 Type-immune Pokemon are unaffected by their natural terrain (e.g. Fire types ignore Magma/Lava, Ice types do not slide on Ice).
 

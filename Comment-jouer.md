@@ -129,13 +129,13 @@ Les cases peuvent avoir différents types de terrain avec des effets spécifique
 |---------|-------|
 | Herbe haute | +1 bonus d'esquive pour le défenseur |
 | Glace | Glissade après un knockback |
-| Eau | -1 case de mouvement |
+| Eau | Mouvement ×¾ (arrondi inférieur, min. 1 case) |
 | Eau profonde | Intraversable, K.O. létal si atterrissage (sauf types Eau/Vol) |
 | Magma | Brûlure au passage, dégâts par tour si on s'y arrête |
 | Lave | Intraversable, K.O. létal si atterrissage (sauf types Feu/Vol) |
-| Marécage | -2 cases de mouvement, Poison en fin de tour |
-| Neige | -1 case de mouvement |
-| Sable | -1 case de mouvement |
+| Marécage | Mouvement ×½ (arrondi inférieur, min. 1 case), Poison en fin de tour |
+| Neige | Mouvement ×¾ (arrondi inférieur, min. 1 case) |
+| Sable | Mouvement ×¾ (arrondi inférieur, min. 1 case) |
 
 Les types immunisés ne subissent pas les effets de leur terrain naturel (ex : type Feu immunisé au Magma/Lave, type Glace ne glisse pas sur Glace).
 

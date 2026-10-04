@@ -6,6 +6,24 @@ Player-focused version history. For technical details, see the GitHub Releases.
 
 ---
 
+## v2026.10.1 — October 4, 2026
+
+### What's New
+
+- **The game is now available in Spanish.** Menus, battle log, tooltips, team builder and maps are all translated, and Pokemon, moves, abilities and items use their official Spanish names. If your browser is set to Spanish, the game opens in Spanish.
+
+### Improvements
+
+- You can switch language mid-battle again, from the in-battle Settings menu. The whole screen switches at once, battle log included.
+- Water, sand, snow and swamp now slow you down less. Each one cuts how far you can move on that turn by a set fraction, instead of taking tiles away step by step. Swamp no longer leaves a Pokemon stuck in place.
+- Move data updated to the latest Pokémon Champions; several Pokemon gain new moves.
+
+### Bug Fixes
+
+- Movement and attack ranges are visible again on water, swamp, deep water and lava tiles.
+
+---
+
 ## v2026.9.3 — September 19, 2026
 
 ### Bug Fixes

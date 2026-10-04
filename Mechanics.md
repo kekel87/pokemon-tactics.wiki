@@ -230,16 +230,27 @@ This modifier applies only to damage. It does not affect evasion or status resis
 | Normal | Normal | None | -- |
 | Tall grass | Normal | +1 virtual evasion for the defender | -- |
 | Obstacle | Impassable | Blocks LoS | Flying passes through; Ghost passes through without stopping |
-| Water | -1 tile | None | Water type, Flying |
+| Water | ×¾ movement | None | Water type, Flying |
 | Deep water | Impassable | Lethal on landing | Water type, Flying |
 | Magma | Normal | Burn on entry + HP damage per turn if staying | Fire type, Flying |
 | Lava | Impassable | Lethal on landing | Fire type, Flying |
 | Ice | Normal | Slide after knockback | Ice type, Flying |
-| Sand | -1 tile | None | Ground type, Flying |
-| Snow | -1 tile | None | Ice type, Flying |
-| Swamp | -2 tiles | Poison at end of turn if staying | Poison type, Flying |
+| Sand | ×¾ movement | None | Ground type, Flying |
+| Snow | ×¾ movement | None | Ice type, Flying |
+| Swamp | ×½ movement | Poison at end of turn if staying | Poison type, Flying |
 
 ### Detailed effects
+
+**Movement factor**: water, sand, snow and swamp do not cost extra tiles step by step. Instead, if your path enters at least one such tile (and you are not immune), your **total movement for that turn** is multiplied once — ×¾ for water, sand and snow, ×½ for swamp — rounded down, with a minimum of 1 tile. If the path crosses several of these terrains, the worst (smallest) factor applies. Starting a move *on* such a tile costs nothing extra; the penalty is paid when you enter one.
+
+| Movement | ×¾ (water, sand, snow) | ×½ (swamp) |
+|----------|------------------------|------------|
+| 2 | 1 | 1 |
+| 3 | 2 | 1 |
+| 4 | 3 | 2 |
+| 5 | 3 | 2 |
+
+A Pokemon is never stuck in place by the swamp: it can always move at least 1 tile. Type immunities are unchanged (listed in the table above).
 
 **Ice slide**: after a knockback, a Pokemon landing on ice keeps sliding in the same direction until it hits an obstacle or the map edge. Colliding with another Pokemon deals damage to both.
 

@@ -230,16 +230,27 @@ Ce modificateur s'applique uniquement aux dégâts. Il n'affecte pas l'esquive n
 | Normal | Normal | Aucun | -- |
 | Herbe haute | Normal | +1 évasion virtuelle pour le défenseur | -- |
 | Obstacle | Intraversable | Bloque LoS | Vol traverse ; Spectre traverse sans s'arrêter |
-| Eau | -1 case | Aucun | Type Eau, Vol |
+| Eau | ×¾ mouvement | Aucun | Type Eau, Vol |
 | Eau profonde | Intraversable | K.O. létal à l'atterrissage | Type Eau, Vol |
 | Magma | Normal | Brûlure au passage + dégâts par tour si arrêt | Type Feu, Vol |
 | Lave | Intraversable | K.O. létal à l'atterrissage | Type Feu, Vol |
 | Glace | Normal | Glissade après knockback | Type Glace, Vol |
-| Sable | -1 case | Aucun | Type Sol, Vol |
-| Neige | -1 case | Aucun | Type Glace, Vol |
-| Marécage | -2 cases | Poison en fin de tour si arrêt | Type Poison, Vol |
+| Sable | ×¾ mouvement | Aucun | Type Sol, Vol |
+| Neige | ×¾ mouvement | Aucun | Type Glace, Vol |
+| Marécage | ×½ mouvement | Poison en fin de tour si arrêt | Type Poison, Vol |
 
 ### Effets détaillés
+
+**Facteur de déplacement** : l'eau, le sable, la neige et le marécage ne coûtent plus de cases supplémentaires case par case. Si votre trajet entre dans au moins une de ces cases (et que vous n'êtes pas immunisé), votre **mouvement total du tour** est multiplié une seule fois — ×¾ pour l'eau, le sable et la neige, ×½ pour le marécage — arrondi à l'inférieur, avec un minimum de 1 case. Si le trajet traverse plusieurs de ces terrains, le pire facteur (le plus petit) s'applique. Partir d'une telle case ne coûte rien de plus ; le malus se paie en y entrant.
+
+| Mouvement | ×¾ (eau, sable, neige) | ×½ (marécage) |
+|-----------|------------------------|---------------|
+| 2 | 1 | 1 |
+| 3 | 2 | 1 |
+| 4 | 3 | 2 |
+| 5 | 3 | 2 |
+
+Un Pokemon n'est jamais bloqué sur place par le marécage : il peut toujours avancer d'au moins 1 case. Les immunités de type sont inchangées (voir le tableau ci-dessus).
 
 **Glissade sur glace** : après un knockback, un Pokemon atterrissant sur de la glace continue à glisser dans la même direction jusqu'à rencontrer un obstacle ou le bord de la carte. Une collision avec un autre Pokemon cause des dégâts aux deux.
 
