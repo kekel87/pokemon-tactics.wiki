@@ -58,17 +58,14 @@ No order, no dates.
 
 - Interactive tutorial
 - Speed controls for movement and animations
-- Auto-save
 
 ### Sharing
 
 - Shareable replays
 - Daily challenge, the same battle for everyone
-- Shareable end-of-battle screenshot
 
 ### Expanding the game
 
-- In-game map editor
 - Generations 2 to 9
 - Mega Evolutions
 - Terrain changed by attacks (fire burns tall grass, and so on)
@@ -77,10 +74,3 @@ No order, no dates.
 
 - Balance passes, driven by how the game is actually played
 - Smarter AI
-
----
-
-## Open questions
-
-- **3D Pokemon models**: tried once, set aside for now, may be reconsidered
-- **Matchmaking**: not planned, since an empty waiting room is worse than a room code

@@ -58,17 +58,14 @@ Sans ordre, sans date.
 
 - Tutoriel interactif
 - Contrôles de vitesse pour les déplacements et animations
-- Sauvegarde automatique
 
 ### Se partager
 
 - Replays partageables
 - Défi du jour, le même combat pour tout le monde
-- Capture d'écran de fin de combat à partager
 
 ### S'étendre
 
-- Éditeur de terrain en jeu
 - Générations 2 à 9
 - Méga-Évolutions
 - Terrain modifié par les attaques (le feu brûle l'herbe haute, etc.)
@@ -77,10 +74,3 @@ Sans ordre, sans date.
 
 - Passes d'équilibrage, guidées par la façon dont le jeu est réellement joué
 - IA plus fine
-
----
-
-## Questions ouvertes
-
-- **Modèles 3D des Pokemon** : essayés une fois, mis de côté, à reconsidérer peut-être
-- **Matchmaking** : pas prévu, une salle d'attente vide vaut moins qu'un code de salon
