@@ -2,92 +2,85 @@
 
 # Roadmap
 
-What is playable now, what is in progress, and what is coming to Pokemon Tactics.
+What you can play today, and what might come next. Nothing below is a promise of date or order.
 
 ---
 
 ## What you can play right now
 
-The full battle system is up and running:
+**Battles**
 
-- **151 playable Pokemon** — full Gen 1 roster (pre-evolutions, final evolutions, legendaries, and Ditto)
-- **Team Builder**: pick 6 Pokemon, assign ability, nature, held item, 4 moves, Stat Points (SP). Import/export Showdown format
-- **9 thematic maps** with varied terrain (tall grass, lava, ice, deep water, swamp, ring-out ice pyramid...)
-- **Map selection screen** with a live isometric preview
-- **Charge Time system**: dynamic turns where faster Pokemon act more often
-- **Predictive CT timeline** (next 24 turns, FFX-style)
-- **Height and elevation**: multi-level terrain with attack bonuses, penalties, and fall damage
-- **3D line of sight**: obstacles and walls block ranged attacks
-- **9 terrain types** with distinct effects (ice slides, lethal lava landings...)
-- **Facing**: +15% damage from behind, -15% from the front
-- **Move undo** before attacking
-- **512 moves** covering 9 targeting patterns (single, cone, line, cross, zone, slash, dash, blast, self)
-- **Full 18-type chart** with STAB, immunities, and double weaknesses
-- **Status conditions**: burn, poison, badly poisoned, paralysis, freeze, sleep, confusion, seeded, trapped
-- **Stat stages** (-6 to +6)
-- **Defensive moves**: Protect, Counter, Mirror Coat, Endure, and more
-- **Friendly fire** on all AoE moves
-- **114 abilities** (Intimidate, Levitate, Multiscale, Natural Cure, Pressure, Guts, Trace, Compound Eyes...)
-- **25 natures** with ±10% stat modifiers
-- **22 held items** (Choice Band, Leftovers, Life Orb, Focus Sash, Rocky Helmet, Salac Berry...)
-- **Stat Points** (1 SP = 8 EVs, 66 total / 32 per stat cap)
-- **Weather system**: Sun, Rain, Sandstorm, Snow with move BP/accuracy/defense modifiers
-- **Pokemon genders** (♂/♀/genderless) with gender-aware abilities (Cute Charm)
-- **AI** with 3 difficulty levels, hazard avoidance, and intelligent pathfinding
-- **Local hot-seat multiplayer** for 2 to 12 players (human or AI per team)
-- **Damage preview** before confirming attacks
-- **Battle animations** (contact, ranged, charge)
-- **Battle log**
-- **Zoom and camera rotation** — press ← / → to snap the view by 90°; scroll to zoom
+- **151 Pokemon** — the full Gen 1 roster, Ditto included
+- **500+ moves**, over 100 abilities, 25 natures and a large pool of held items
+- **Team Builder**: 6 Pokemon, ability, nature, item, 4 moves, Stat Points. Showdown import/export, plus ready-to-play sets
+- **Charge Time turns**: faster Pokemon act more often, with a predictive timeline
+- **Terrain that matters**: height, line of sight, 3D range, facing, ice, lava, water, swamp, ring-outs
+- **Full 18-type chart**, status conditions, stat stages, weather, field effects, defensive moves
+- **Friendly fire** on every area attack
+- **Damage preview** before you confirm, with hidden enemy items and abilities
+- **Tooltips** for abilities, items and effects, and an Inspect mode
+
+**Modes**
+
+- **Play online**: create a game, share a 5-character code, 2 to 12 players, no account
+- **Local hot-seat** for 2 to 12 players, human or AI per seat
+- **AI difficulty** chosen seat by seat: Easy, Medium or Hard
+- **9 maps** with a live preview, plus a **Random** map revealed at battle start
+- **Edit your team** without leaving team selection
+
+**Comfort**
+
+- Playable on **touch, keyboard and gamepad**, with remappable controls
+- **Phone-friendly**: installable, fullscreen, resume an interrupted battle
+- **English, French and Spanish**, switchable mid-battle
+- **Battle log**, victory recap, camera zoom and rotation
 
 ---
 
-## Phase 4 — In progress
+## Coming
 
-The current focus is completing Phase 4 (full Pokemon gameplay depth):
+No order, no dates.
 
-- Advanced mechanics: Field effects (Grassy / Electric / Psychic / Misty Terrain), Light Screen / Reflect, Trick Room, two-turn charge moves (Dig, Fly), Substitute, control moves (Disable, Encore, Taunt)
-- More moves, abilities, and items to cover the full Gen 1 learnset
+### Make it look and sound great
+
+- Visual effects for attacks
+- Shadows and dynamic lighting
+- Richer terrain textures and map decorations
+- Sound and music
+
+### Solo play
+
+- Alternative victory conditions
+- Draft and ban phase
+- An adventure mode is being thought about. Nothing is committed yet
+
+### Understanding and pacing
+
+- Interactive tutorial
+- Speed controls for movement and animations
+- Auto-save
+
+### Sharing
+
+- Shareable replays
+- Daily challenge, the same battle for everyone
+- Shareable end-of-battle screenshot
+
+### Expanding the game
+
+- In-game map editor
+- Generations 2 to 9
+- Mega Evolutions
+- Terrain changed by attacks (fire burns tall grass, and so on)
+
+### Balance
+
+- Balance passes, driven by how the game is actually played
+- Smarter AI
 
 ---
 
-## What's coming next
+## Open questions
 
-### Phase 7 — Online multiplayer
-
-- **Online battles** via WebSocket
-- **Improved victory screen** with match recap (turns, KOs, MVP)
-- **Speed controls** to skip or fast-forward animations
-- **Interactive tutorial** for new players
-- **Controller support**
-
-### Phase 8 — Balance
-
-- **Advanced AI** for sharper tactical decisions
-- **Headless simulation mode** for automated balance testing
-- **Balance passes** based on data and player feedback
-
-### Phase X — Social features
-
-- **Replay sharing** via URL with a built-in viewer
-- **Daily challenge** (same battle seed for everyone)
-- **End-of-match screenshot**
-
-### Quality of life
-
-- **Scaled sprites** based on Pokemon size
-- **Sound effects and music**
-- **Visual effects** (particles, shadows, lighting)
-- **Auto-save**
-- **Tooltips** for type matchups on hover
-
----
-
-## Long-term ideas
-
-- **Mega Evolutions** (Phase 9 — pending PMDCollab sprite availability)
-- **Generations 2–9** (874 remaining Pokemon, planned after Gen 1 is fully polished)
-- **Story / Adventure mode**
-- **Alternative victory conditions** (capture the flag, king of the hill, etc.)
-- **Draft and ban phase** for competitive play
-- **3D Pokemon models**
+- **3D Pokemon models**: tried once, set aside for now, may be reconsidered
+- **Matchmaking**: not planned, since an empty waiting room is worse than a room code

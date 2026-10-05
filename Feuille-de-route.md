@@ -2,92 +2,85 @@
 
 # Feuille de route
 
-Ce qui est jouable, ce qui est en cours et ce qui arrive pour Pokemon Tactics.
+Ce qui est jouable aujourd'hui, et ce qui pourrait arriver. Rien ci-dessous n'est une promesse de date ni d'ordre.
 
 ---
 
 ## Ce qui est jouable maintenant
 
-Le système de combat complet est fonctionnel :
+**Combats**
 
-- **151 Pokemon jouables** — roster Gen 1 complet (pré-évolutions, évolutions finales, légendaires et Métamorph)
-- **Constructeur d'équipe** : choisissez 6 Pokemon, assignez talent, nature, objet tenu, 4 capacités, Points de Stat (PS). Import/export au format Showdown
-- **9 cartes thématiques** avec terrains variés (herbe haute, lave, glace, eau profonde, marécage, pyramide de glace à ring-out...)
-- **Ecran de sélection de carte** avec prévisualisation isométrique en direct
-- **Système Charge Time** : tours dynamiques où les Pokemon rapides agissent plus souvent
-- **Timeline CT** prédictive (24 prochains tours, style FFX)
-- **Hauteur et relief** : dénivelés, bonus/malus d'attaque, dégâts de chute
-- **Ligne de vue 3D** : obstacles et murs bloquent les attaques à distance
-- **Terrains** : 9 types avec effets distinctifs (glissade sur glace, K.O. par lave...)
-- **Orientation** : +15% de dégâts dans le dos, -15% de face
-- **Undo de déplacement** avant d'attaquer
-- **512 capacités** couvrant 9 patterns de ciblage (cible unique, cône, ligne, croix, zone, slash, dash, blast, soi)
-- **Tableau des types** complet (18 types) avec STAB, immunités et doubles faiblesses
-- **Statuts** : brûlure, poison, poison grave, paralysie, gel, sommeil, confusion, vampigraine, piège
-- **Paliers de stat** (-6 à +6)
-- **Moves défensifs** : Abri, Riposte, Voile Miroir, Ténacité et plus
+- **151 Pokemon** — le roster Gen 1 complet, Métamorph compris
+- **Plus de 500 capacités**, plus de 100 talents, 25 natures et un large choix d'objets tenus
+- **Constructeur d'équipe** : 6 Pokemon, talent, nature, objet, 4 capacités, Points de Stat. Import/export Showdown, et sets prêts à jouer
+- **Tours à Charge Time** : les Pokemon rapides agissent plus souvent, avec une timeline prédictive
+- **Un terrain qui compte** : hauteur, ligne de vue, portée 3D, orientation, glace, lave, eau, marécage, ring-outs
+- **Tableau des 18 types** complet, statuts, paliers de stats, météo, champs, capacités défensives
 - **Feu ami** sur toutes les attaques de zone
-- **114 talents** (Intimidation, Lévitation, Multiécaille, Soin Naturel, Pression, Cran, Calque, Œil Composé...)
-- **25 natures** avec modificateurs ±10% sur les stats
-- **22 objets tenus** (Ceinture Choix, Restes, Orbe Vie, Ceinture Force, Casque Gonflé, Baie Salace...)
-- **Points de Stat** (1 PS = 8 EV, 66 au total / 32 max par stat)
-- **Système Météo** : Soleil, Pluie, Sable, Neige avec modificateurs BP/précision/défense
-- **Genres Pokemon** (♂/♀/asexué) avec talents dépendants du genre (Joli Sourire)
-- **IA** avec 3 niveaux de difficulté, évitant les terrains dangereux et pathfinding intelligent
-- **Multijoueur local hot-seat** pour 2 à 12 joueurs (humain ou IA par équipe)
-- **Prévisualisation des dégâts** avant confirmation
-- **Animations de combat** (contact, distance, charge)
-- **Journal de combat**
-- **Zoom et rotation de caméra** — appuyez sur ← / → pour faire pivoter la vue par paliers de 90° ; molette pour zoomer
+- **Prévisualisation des dégâts** avant de confirmer, avec objets et talents ennemis cachés
+- **Infobulles** pour les talents, objets et effets, et mode Inspecter
+
+**Modes**
+
+- **Jouer en ligne** : créez une partie, partagez un code à 5 caractères, 2 à 12 joueurs, sans compte
+- **Hot-seat local** de 2 à 12 joueurs, humain ou IA par place
+- **Niveau de l'IA** choisi place par place : Facile, Moyenne ou Difficile
+- **9 cartes** avec aperçu en direct, plus une carte **Aléatoire** révélée au début du combat
+- **Modifier son équipe** sans quitter la sélection
+
+**Confort**
+
+- Jouable au **tactile, clavier et manette**, avec contrôles reconfigurables
+- **Adapté au mobile** : installable, plein écran, reprise d'un combat interrompu
+- **Français, anglais et espagnol**, changeable en plein combat
+- **Journal de combat**, récap de victoire, zoom et rotation de la caméra
 
 ---
 
-## Phase 4 — En cours
+## À venir
 
-L'objectif actuel est de compléter la Phase 4 (gameplay Pokemon complet) :
+Sans ordre, sans date.
 
-- Mécaniques avancées : Champs (Herbeux / Électrique / Psy / Brumeux), Mur Lumière / Rempart, Distorsion, capacités à 2 tours (Tunnel, Vol), Substitut, capacités de contrôle (Blocage, Encore, Esbroufe)
-- Davantage de capacités, talents et objets pour couvrir l'ensemble des learnsets Gen 1
+### Un jeu qui donne envie
+
+- Effets visuels des attaques
+- Ombres et lumière dynamique
+- Textures de terrain plus riches et décors sur les cartes
+- Son et musique
+
+### Le solo
+
+- Conditions de victoire alternatives
+- Phase de draft et de ban
+- Un mode aventure est à l'étude. Rien n'est engagé à ce stade
+
+### Comprendre et rythme
+
+- Tutoriel interactif
+- Contrôles de vitesse pour les déplacements et animations
+- Sauvegarde automatique
+
+### Se partager
+
+- Replays partageables
+- Défi du jour, le même combat pour tout le monde
+- Capture d'écran de fin de combat à partager
+
+### S'étendre
+
+- Éditeur de terrain en jeu
+- Générations 2 à 9
+- Méga-Évolutions
+- Terrain modifié par les attaques (le feu brûle l'herbe haute, etc.)
+
+### Équilibrage
+
+- Passes d'équilibrage, guidées par la façon dont le jeu est réellement joué
+- IA plus fine
 
 ---
 
-## Ce qui arrive ensuite
+## Questions ouvertes
 
-### Phase 7 — Multijoueur en ligne
-
-- **Batailles en ligne** via WebSocket
-- **Écran de victoire enrichi** avec récap (tours, KO, MVP)
-- **Contrôles de vitesse** pour sauter ou accélérer les animations
-- **Tutoriel interactif** pour les nouveaux joueurs
-- **Support manette**
-
-### Phase 8 — Équilibrage
-
-- **IA avancée** pour des décisions tactiques plus fines
-- **Mode simulation headless** pour les tests d'équilibrage automatisés
-- **Passes d'équilibrage** basées sur les données et les retours joueurs
-
-### Phase X — Fonctionnalités sociales
-
-- **Partage de replays** via URL avec visionneuse intégrée
-- **Défi quotidien** (même graine de battle pour tout le monde)
-- **Capture d'écran de fin de partie**
-
-### Qualité de vie
-
-- **Sprites mis à l'échelle** selon la taille du Pokemon
-- **Effets sonores et musique**
-- **Effets visuels** (particules, ombres, lumières)
-- **Sauvegarde automatique**
-- **Tooltips** tableau des types au survol
-
----
-
-## Idées à long terme
-
-- **Méga-Évolutions** (Phase 9 — en attente des sprites PMDCollab)
-- **Générations 2–9** (874 Pokemon restants, planifié après polissage complet Gen 1)
-- **Mode histoire / Aventure**
-- **Conditions de victoire alternatives** (capture de drapeau, roi de la colline, etc.)
-- **Phase de draft et de ban** pour le jeu compétitif
-- **Modèles 3D Pokemon**
+- **Modèles 3D des Pokemon** : essayés une fois, mis de côté, à reconsidérer peut-être
+- **Matchmaking** : pas prévu, une salle d'attente vide vaut moins qu'un code de salon
