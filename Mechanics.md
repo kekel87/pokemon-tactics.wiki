@@ -90,6 +90,12 @@ This is a **display-layer** choice, not a hidden game state: the combat log keep
 
 ---
 
+## Inspect mode
+
+Press **L3** (gamepad) or **I** (keyboard, remappable) to read the info panels at your own pace: arrows step from one Pokemon to the next, and Confirm or Cancel leaves the mode. It works in every menu and while waiting for the other side. Abilities, held items and effects have tooltips you can open by hover, tap or L3.
+
+---
+
 ## Charge Time (CT) system
 
 CT is the default turn system, inspired by Final Fantasy Tactics Advance and FFX.
@@ -566,7 +572,7 @@ Every Pokemon has one passive ability. A summary of notable effects:
 
 | Ability | Effect |
 |---------|--------|
-| **Intimidate** (Intimidation) | On entry: −1 Attack to adjacent enemies (radius 1) |
+| **Intimidate** (Intimidation) | On entry: −1 Attack to adjacent enemies (radius 1). Blocked by Own Tempo (Tempo Perso), Inner Focus (Attention), Oblivious (Benêt), Scrappy (Querelleur), Clear Body (Corps Sain), Hyper Cutter, Mist (Brume) and the Clear Amulet (Talisman Sain). Triggers Defiant (Acharné) / Competitive (Battant) when the drop lands |
 | **Levitate** (Lévitation) | Immune to Ground moves and terrain hazards |
 | **Guts** (Cran) | ×1.5 physical damage while carrying a major status |
 | **Multiscale** (Multiécaille) | Incoming damage halved at full HP |
@@ -644,7 +650,7 @@ Each Pokemon can hold one item (**106 available**). Selected and equipped in the
 | **Thick Club** (Os Épais) | ×2 Attack — **Marowak (Ossatueur) only** |
 | **Light Ball** (Ballon Lumineux) | ×2 damage — **Pikachu only** |
 | **Heavy-Duty Boots** (Bottes Glissantes) | Immune to terrain entry effects |
-| **Eviolite** | ×1.5 Defense and Sp. Defense — NFE (not fully evolved) Pokemon only |
+| **Eviolite** | ×1.5 Defense and Sp. Defense — any Pokemon species that can still evolve |
 | **Terrain Extender** (Champ'Duit) | Field terrain set by the holder lasts 8 turns instead of 5 |
 
 ---

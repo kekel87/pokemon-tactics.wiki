@@ -6,6 +6,24 @@ Historique des versions orienté joueur. Pour les détails techniques, voir les 
 
 ---
 
+## v2026.10.2 — 5 octobre 2026
+
+### Nouveautés
+
+- **Infobulles pour les talents, objets tenus et effets.** Survol, toucher ou L3, en combat et dans le constructeur d'équipe.
+- **Modifier son équipe depuis la sélection d'équipe.** Plus besoin de quitter le salon, même en ligne.
+
+### Améliorations
+
+- L'Évoluroc fonctionne sur tout Pokemon pouvant encore évoluer.
+- L'infobulle d'une capacité indique ce qui modifie sa puissance.
+
+### Corrections
+
+- Intimidation est maintenant bloquée par les talents et objets qui doivent l'arrêter (Corps Sain, Talisman Sain...).
+
+---
+
 ## v2026.10.1 — 4 octobre 2026
 
 ### Nouveautés

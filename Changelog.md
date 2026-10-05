@@ -6,6 +6,24 @@ Player-focused version history. For technical details, see the GitHub Releases.
 
 ---
 
+## v2026.10.2 — October 5, 2026
+
+### What's New
+
+- **Tooltips for abilities, held items and effects.** Hover, tap or press L3, in battle and in the team builder.
+- **Edit your team from team selection.** No need to leave the lobby, even online.
+
+### Improvements
+
+- Eviolite works on any Pokemon that can still evolve.
+- The move tooltip says what modifies a move's power.
+
+### Bug Fixes
+
+- Intimidate is now blocked by the abilities and items that should stop it.
+
+---
+
 ## v2026.10.1 — October 4, 2026
 
 ### What's New

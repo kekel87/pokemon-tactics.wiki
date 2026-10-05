@@ -90,6 +90,12 @@ C'est une décision de **rétention d'affichage**, pas un état de jeu réelleme
 
 ---
 
+## Mode Inspecter
+
+Appuyez sur **L3** (manette) ou **I** (clavier, remappable) pour lire les panneaux d'information à votre rythme : les flèches passent d'un Pokemon au suivant, Confirmer ou Annuler quitte le mode. Il fonctionne dans tous les menus et pendant l'attente de l'autre camp. Talents, objets tenus et effets ont des infobulles accessibles au survol, au toucher ou à L3.
+
+---
+
 ## Système Charge Time (CT)
 
 Le CT est le système de tour par défaut. Il s'inspire de Final Fantasy Tactics Advance et FFX.
@@ -566,7 +572,7 @@ Chaque Pokemon possède un talent passif. Résumé des effets notables :
 
 | Talent | Effet |
 |--------|-------|
-| **Intimidation** | À l'entrée : −1 Attaque aux ennemis adjacents (rayon 1) |
+| **Intimidation** | À l'entrée : −1 Attaque aux ennemis adjacents (rayon 1). Bloquée par Tempo Perso, Attention, Benêt, Querelleur, Corps Sain, Hyper Cutter, Brume et le Talisman Sain. Déclenche Acharné / Battant quand la baisse passe |
 | **Lévitation** | Immunité aux capacités Sol et aux terrains |
 | **Cran** | ×1.5 dégâts physiques en cas de statut majeur |
 | **Multiécaille** | Dégâts divisés par 2 à PV max |
@@ -644,7 +650,7 @@ Chaque Pokemon peut porter un objet tenu (**106 disponibles**), configuré dans 
 | **Os Épais** | ×2 Attaque — **Ossatueur uniquement** |
 | **Ballon Lumineux** | ×2 dégâts — **Pikachu uniquement** |
 | **Bottes Glissantes** | Immunité aux effets de terrain à l'entrée |
-| **Éviolite** | ×1.5 Déf et DéfSpé — Pokemon non-évolués uniquement |
+| **Éviolite** | ×1.5 Déf et DéfSpé — toute espèce ayant encore une évolution |
 | **Champ'Duit (Terrain Extender)** | Le champ de terrain posé par le porteur dure 8 tours au lieu de 5 |
 
 ---
