@@ -6,6 +6,19 @@ Player-focused version history. For technical details, see the GitHub Releases.
 
 ---
 
+## v2026.10.3 — October 6, 2026
+
+### Improvements
+
+- Random teams are now fair: they only draw fully evolved Pokemon with a proper competitive build, and always follow team-building rules (no duplicate held items, no two Pokemon from the same family). Applies to both quick battles and the random-team button in My Teams.
+
+### Bug Fixes
+
+- On phones and tablets with a controller, mouse or keyboard plugged in, the controls legend now shows button hints and the camera row.
+- On phones, the highlight ring around the ability in Inspect mode no longer spills over the HP bar.
+
+---
+
 ## v2026.10.2 — October 5, 2026
 
 ### What's New

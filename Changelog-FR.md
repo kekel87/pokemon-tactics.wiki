@@ -6,6 +6,19 @@ Historique des versions orienté joueur. Pour les détails techniques, voir les 
 
 ---
 
+## v2026.10.3 — 6 octobre 2026
+
+### Améliorations
+
+- Les équipes aléatoires sont maintenant équitables : elles ne tirent que des Pokemon au dernier stade d'évolution avec un vrai build, et respectent toujours les règles d'équipe (pas d'objet en double, pas deux Pokemon de la même famille). Vaut pour le combat rapide et le bouton équipe aléatoire de Mes équipes.
+
+### Corrections
+
+- Sur téléphone et tablette avec une manette, une souris ou un clavier branché, la légende des contrôles affiche maintenant les indices de touches et la ligne caméra.
+- Sur téléphone, l'anneau autour du talent en mode Inspecter ne déborde plus sur la barre de PV.
+
+---
+
 ## v2026.10.2 — 5 octobre 2026
 
 ### Nouveautés
