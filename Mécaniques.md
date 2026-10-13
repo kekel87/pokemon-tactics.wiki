@@ -1261,7 +1261,7 @@ Vous pouvez affronter d'autres joueurs directement depuis votre navigateur, sans
 - **Créez ou rejoignez avec un code à 5 caractères.** Celui qui crée la partie prend le siège d'hôte et reçoit un code court à partager comme vous voulez (Discord, SMS, etc.) ; les autres le saisissent pour prendre la prochaine place libre.
 - **Pas d'écran de salon séparé.** La salle d'attente, c'est l'écran d'équipe : le code partagé s'y affiche, chacun compose et valide son équipe, et se déclare « Prêt » avant que l'hôte puisse lancer le combat.
 - **Le placement est simultané et caché.** Au lieu de placer les Pokemon un par un à tour de rôle, chaque joueur place toute son équipe en même temps, à l'abri des regards, dans une fenêtre de 90 secondes. Ce qui n'est pas placé à la fin de la fenêtre est posé automatiquement, pour qu'une connexion lente ne coûte jamais la partie.
-- **Être éliminé ne met pas fin à votre partie.** Si votre dernier Pokemon tombe dans un combat à plus de deux équipes, un choix s'offre à vous : continuer à regarder la suite du combat avec une caméra libre, ou retourner au menu principal.
+- **Être éliminé ne met pas fin à votre partie.** Si votre dernier Pokemon tombe dans un combat à plus de deux équipes, un choix s'offre à vous : continuer à regarder la suite du combat avec une caméra libre, ou retourner au menu principal. Si vous continuez à regarder, vous pouvez ouvrir le menu de combat à tout moment. Il ne vous prévient plus que le temps de votre tour s'écoule, puisque vous n'avez plus de tour.
 - **Le jeu encaisse une mauvaise connexion.** Si vous êtes déconnecté, les autres joueurs attendent que vous reveniez et reprenez la partie exactement là où elle s'est arrêtée. Si c'est l'hôte qui part, une autre place prend discrètement le relais — personne n'a besoin de relancer la partie.
 
 ## Carte aléatoire (v2026.9.1)
@@ -1285,6 +1285,30 @@ Chaque emplacement contrôlé par l'ordinateur a son propre **niveau de difficul
 | **Difficile** | Du vrai challenge tactique et stratégique. |
 
 La différence ne tient pas au hasard, mais à ce que l'IA regarde vraiment. Facile estime ses propres dégâts avec une formule grossière qui suppose un adversaire moyen : elle ignore l'efficacité de type, les talents, les objets et les crans de stat — elle peut donc envoyer une capacité Sol sur un Pokemon Vol sous vos yeux. Moyenne lit les vrais dégâts et achève une cible affaiblie plutôt que de s'empiler des buffs. Difficile évalue en plus le danger d'une case avant de s'y déplacer, prépare des éjections, et connaît déjà l'objet et le talent d'un adversaire non repéré.
+
+## Son et musique (v2026.10.4)
+
+Les combats ont du son, et le panneau de réglages donne à chaque type de son son propre volume :
+
+- **Volume général**, au-dessus de tous les autres.
+- **Effets** : coups, attaques et cris.
+- **Musique de combat**.
+- **Musique de menu**.
+- **Interface** : sons des boutons et des menus.
+
+Chaque volume a sa propre sourdine : on peut couper un type de son sans toucher aux autres. Le réglage **Cri au début du tour** choisit quels Pokemon crient quand leur tour commence : aucun, seulement les vôtres, ou tous.
+
+Dans les menus, vous choisissez le **thème musical des menus** dans une liste. Pour la musique de combat, c'est l'hôte de la partie qui la choisit sur l'écran d'équipe : Aléatoire, Medley, ou une piste précise.
+
+## Effets visuels des attaques (v2026.10.4)
+
+Les attaques sont mises en scène par des effets visuels choisis selon la **famille de capacité** (et le type) : une capacité ressemble à ce qu'elle fait. Le coup tombe exactement à l'impact, avec une courte pause pour lui donner du poids.
+
+## Vitesse des combats (v2026.10.4)
+
+Le réglage **Vitesse des combats** du panneau de réglages a deux valeurs : **Normale** et **Instantanée**, qui joue les animations et les pauses entre événements beaucoup plus vite.
+
+Le menu de combat est aussi disponible dans un combat entre IA.
 
 ## Révélation de l'équipe aléatoire (v2026.9.3)
 

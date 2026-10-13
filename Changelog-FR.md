@@ -6,6 +6,26 @@ Historique des versions orienté joueur. Pour les détails techniques, voir les 
 
 ---
 
+## v2026.10.4 — 13 octobre 2026
+
+### Nouveautés
+
+- Les combats ont maintenant du son : coups, attaques, cris et sons d'interface, plus une musique de combat et une musique de menu, avec un curseur de volume séparé pour chaque type de son.
+- Les attaques ont de nouveaux effets visuels, dessinés par famille de capacité, et le coup tombe exactement à l'impact. Un nouveau réglage de vitesse des combats permet de les accélérer.
+
+### Améliorations
+
+- Vous pouvez choisir le thème musical des menus.
+- Le chargement est allégé.
+
+### Corrections
+
+- Un Pokemon transformé garde son nouvel aspect à la reprise d'un combat.
+- Le menu de combat est maintenant disponible dans un combat entre IA.
+- En ligne, un joueur éliminé qui continue à regarder peut ouvrir le menu de combat à tout moment.
+
+---
+
 ## v2026.10.3 — 6 octobre 2026
 
 ### Améliorations

@@ -1261,7 +1261,7 @@ You can battle other players from your own browser, no account and no game serve
 - **Create or join with a 5-character code.** Whoever creates the game claims the host seat and gets a short code to share however you like (Discord, text, etc.); everyone else types it in to claim the next open seat.
 - **There's no separate lobby screen.** The waiting room *is* the team screen: the shared code is displayed there, everyone builds and locks in their team, and marks themselves "Ready" before the host can start the battle.
 - **Placement is simultaneous and hidden.** Instead of placing Pokemon one at a time in turn order, every player places their whole team at once, unseen by anyone else, within a 90-second window. Whatever is left unplaced when the window closes is placed automatically, so a slow connection never costs you the match.
-- **Getting knocked out doesn't end your game.** If your last Pokemon faints in a battle with more than two teams, you get a choice: keep watching the rest of the fight with a free camera, or head back to the main menu.
+- **Getting knocked out doesn't end your game.** If your last Pokemon faints in a battle with more than two teams, you get a choice: keep watching the rest of the fight with a free camera, or head back to the main menu. If you keep watching, you can still open the battle menu at any time. It no longer warns that your turn timer is running, since you no longer have a turn.
 - **The game rides out a bad connection.** If you get disconnected, the other players wait for you to reconnect and rejoin exactly where the fight left off. If the host is the one who leaves, another seat quietly takes over hosting — nobody has to restart the game.
 
 ## Random map (v2026.9.1)
@@ -1285,6 +1285,30 @@ Every computer-controlled seat has its own **AI difficulty**, set on the team se
 | **Hard** | Real tactical and strategic challenge. |
 
 The difference isn't randomness — it's what the AI actually pays attention to. Easy estimates its own damage with a rough formula that assumes an average opponent, ignoring type effectiveness, abilities, items and stat stages, so it can send a Ground move at a Flying-type in plain sight. Medium reads real damage and finishes off a weakened target instead of piling on setup moves. Hard additionally weighs how risky a tile is before moving there, sets up ring-outs, and already knows an unrevealed opponent's held item and ability.
+
+## Sound and music (v2026.10.4)
+
+Battles have sound, and the settings panel gives each kind of sound its own volume:
+
+- **Overall volume**, which sits above all the others.
+- **Effects**: attack hits, moves and cries.
+- **Battle music**.
+- **Menu music**.
+- **Interface**: button and menu sounds.
+
+Every volume has its own mute, so you can silence one kind of sound and find the others untouched. The **Cry at turn start** setting chooses whose Pokemon cry when their turn begins: none, only yours, or all.
+
+In the menus, you can pick which **menu music theme** plays from a list of themes. For battle music, the host of a game picks it on the team screen: Random, Medley, or a specific track.
+
+## Attack visual effects (v2026.10.4)
+
+Attacks are drawn with visual effects chosen by **move family** (and type), so a move looks like what it does. The hit lands exactly on impact, with a brief pause for weight.
+
+## Battle speed (v2026.10.4)
+
+The **Battle speed** setting in the settings panel has two values: **Normal** and **Instant**, which plays animations and the pauses between events much faster.
+
+The battle menu is also available in AI vs AI battles.
 
 ## Random team reveal (v2026.9.3)
 

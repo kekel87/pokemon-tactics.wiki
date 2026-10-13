@@ -6,6 +6,26 @@ Player-focused version history. For technical details, see the GitHub Releases.
 
 ---
 
+## v2026.10.4 — October 13, 2026
+
+### What's New
+
+- Battles now have sound: attack hits, moves, cries and interface sounds, plus battle music and menu music, with separate volume sliders for each type of sound.
+- Attacks have new visual effects, drawn by move family, and the hit now lands exactly on impact. A new battle speed setting lets you speed up fights.
+
+### Improvements
+
+- You can choose which music theme plays in the menus.
+- Loading is lighter.
+
+### Bug Fixes
+
+- A Pokemon that has transformed now keeps its new look when a battle is resumed.
+- The in-battle menu is now available in AI vs AI battles.
+- In online battles, an eliminated player who keeps watching can now open the battle menu at any time.
+
+---
+
 ## v2026.10.3 — October 6, 2026
 
 ### Improvements

@@ -33,6 +33,8 @@ Ce qui est jouable aujourd'hui, et ce qui pourrait arriver. Rien ci-dessous n'es
 - Jouable au **tactile, clavier et manette**, avec contrôles reconfigurables
 - **Adapté au mobile** : installable, plein écran, reprise d'un combat interrompu
 - **Français, anglais et espagnol**, changeable en plein combat
+- **Son et musique** : bruitages, cris et sons d'interface, musiques de combat et de menu avec volumes séparés, choix du thème musical des menus
+- **Effets visuels des attaques** par famille de capacité, et réglage de la vitesse des combats
 - **Journal de combat**, récap de victoire, zoom et rotation de la caméra
 
 ---
@@ -43,10 +45,9 @@ Sans ordre, sans date.
 
 ### Un jeu qui donne envie
 
-- Effets visuels des attaques
+- Effets visuels dédiés pour plus d'attaques
 - Ombres et lumière dynamique
 - Textures de terrain plus riches et décors sur les cartes
-- Son et musique
 
 ### Le solo
 
@@ -57,7 +58,7 @@ Sans ordre, sans date.
 ### Comprendre et rythme
 
 - Tutoriel interactif
-- Contrôles de vitesse pour les déplacements et animations
+- Contrôles de vitesse plus fins pour les déplacements et animations
 
 ### Se partager
 

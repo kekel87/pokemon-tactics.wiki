@@ -33,6 +33,8 @@ What you can play today, and what might come next. Nothing below is a promise of
 - Playable on **touch, keyboard and gamepad**, with remappable controls
 - **Phone-friendly**: installable, fullscreen, resume an interrupted battle
 - **English, French and Spanish**, switchable mid-battle
+- **Sound and music**: attack, cry and interface sounds, battle and menu music with separate volumes, a choice of menu music theme
+- **Attack visual effects** by move family, and a battle speed setting
 - **Battle log**, victory recap, camera zoom and rotation
 
 ---
@@ -43,10 +45,9 @@ No order, no dates.
 
 ### Make it look and sound great
 
-- Visual effects for attacks
+- More dedicated visual effects for attacks
 - Shadows and dynamic lighting
 - Richer terrain textures and map decorations
-- Sound and music
 
 ### Solo play
 
@@ -57,7 +58,7 @@ No order, no dates.
 ### Understanding and pacing
 
 - Interactive tutorial
-- Speed controls for movement and animations
+- Finer speed controls for movement and animations
 
 ### Sharing
 
