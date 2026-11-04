@@ -6,6 +6,19 @@ Player-focused version history. For technical details, see the GitHub Releases.
 
 ---
 
+## v2026.11.1 — November 4, 2026
+
+### What's New
+
+- **Share a replay of your battle.** When a fight ends, copy its replay code or download it as a file and send it to friends. They paste the code (or load the file) from the main menu to watch the battle play out again, with a playback bar: back to the start, previous and next action, play and pause, and a speed from ×0.5 to ×4. It works for local and online battles alike, and games that ended by a player giving up are replayed too.
+
+### Bug Fixes
+
+- Wide Guard (Garde Large) is now blocked by walls: an ally behind a wall is no longer covered. It also only protects against attacks coming from the right direction, like Protect (Abri), instead of stopping every area attack.
+- Heat Rock (Roche Chaude) now lengthens the Sun set by Drought (Sécheresse), and no longer lengthens any weather when its holder is inside a Magic Room (Zone Magique).
+
+---
+
 ## v2026.10.4 — October 13, 2026
 
 ### What's New

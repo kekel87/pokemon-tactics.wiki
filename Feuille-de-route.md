@@ -36,6 +36,7 @@ Ce qui est jouable aujourd'hui, et ce qui pourrait arriver. Rien ci-dessous n'es
 - **Son et musique** : bruitages, cris et sons d'interface, musiques de combat et de menu avec volumes séparés, choix du thème musical des menus
 - **Effets visuels des attaques** par famille de capacité, et réglage de la vitesse des combats
 - **Journal de combat**, récap de victoire, zoom et rotation de la caméra
+- **Replays partageables** : copiez un code de replay ou enregistrez un fichier après un combat, local ou en ligne, puis revoyez-le depuis le menu principal avec une barre de lecture et des vitesses de ×0,5 à ×4
 
 ---
 
@@ -62,7 +63,6 @@ Sans ordre, sans date.
 
 ### Se partager
 
-- Replays partageables
 - Défi du jour, le même combat pour tout le monde
 
 ### S'étendre

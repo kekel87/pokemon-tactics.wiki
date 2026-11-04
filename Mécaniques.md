@@ -541,14 +541,16 @@ Ces capacités utilisent une stat inhabituellement pour le calcul des dégâts.
 |----------|-------|------|
 | **Abri / Protect** | Bloque les attaques de face et de côté | Le dos reste vulnérable |
 | **Détection / Detect** | Identique à Abri | Distribution roster différente |
-| **Garde Large / Wide Guard** | Bloque les AoE dans un rayon de 2 cases | Protège aussi les alliés proches |
+| **Garde Large / Wide Guard** | Bloque les attaques de zone sur le lanceur et ses alliés dans un rayon de 2 cases | Directionnel comme Abri ; un mur casse la couverture (voir ci-dessous) |
 | **Prévention / Quick Guard** | Bloque la prochaine attaque reçue (toutes directions) | Consommé au premier coup |
 | **Riposte / Counter** | Renvoie les dégâts au contact ×2 | Contact uniquement |
 | **Voile Miroir / Mirror Coat** | Renvoie les dégâts à distance ×2 | Distance uniquement |
 | **Fulmifer / Metal Burst** | Renvoie tout dégât ×1.5 | Universel |
 | **Ténacité / Endure** | Ne peut pas tomber sous 1 PV | Ne bloque pas les dégâts de chute ni les statuts |
 
-Les moves défensifs durent jusqu'au prochain tour du lanceur. L'utiliser deux fois de suite ne réduit pas l'efficacité (contrairement aux jeux de base), mais le dos reste toujours exposé pour Abri/Détection.
+Les moves défensifs durent jusqu'au prochain tour du lanceur. L'utiliser deux fois de suite ne réduit pas l'efficacité (contrairement aux jeux de base), mais le dos reste toujours exposé pour Abri, Détection et Garde Large.
+
+**Garde Large en détail** : elle couvre le lanceur et tous ses alliés dans un rayon de 2 cases *au moment où l'attaque touche* (entrer dans la zone protège, en sortir non). Comme Abri, elle est directionnelle : une attaque de zone venue de derrière un Pokemon protégé le touche quand même. La couverture ne traverse pas non plus le terrain : un allié qui se trouve derrière un mur par rapport au lanceur (tout ce qui bloquerait une ligne de vue) n'est pas protégé.
 
 ---
 
@@ -645,7 +647,7 @@ Chaque Pokemon peut porter un objet tenu (**106 disponibles**), configuré dans 
 | **Orbe Flamme** | Inflige Brûlure au porteur en fin de premier tour |
 | **Baie Salace** | +1 Vitesse si PV ≤ 25% ; consommée |
 | **Gemme Normale** | ×1.3 sur la prochaine capacité Normale ; consommée |
-| **Roc Chaleur** | Étend la Météo Soleil de 5 à 8 tours |
+| **Roche Chaude** | Étend la Météo Soleil de 5 à 8 tours |
 | **Poireau** | +2 stages de critique — **Canarticho uniquement** |
 | **Os Épais** | ×2 Attaque — **Ossatueur uniquement** |
 | **Ballon Lumineux** | ×2 dégâts — **Pikachu uniquement** |
@@ -801,7 +803,9 @@ Prolongent la météo associée de **5 à 8 tours** quand elle est activée par 
 | **Roche Lisse** (Smooth Rock) | Tempête de Sable |
 | **Roche Glace** (Icy Rock) | Neige |
 
-Roc Chaleur (déjà dans le jeu) prolonge le Soleil. Les quatre roches couvrent ainsi toutes les météos.
+Roche Chaude (déjà dans le jeu) prolonge le Soleil, y compris celui lancé par le talent Sécheresse. Les quatre roches couvrent ainsi toutes les météos.
+
+Une roche ne marche que si son porteur peut s'en servir : dans une Zone Magique, elle ne prolonge plus la météo.
 
 ### Graines de terrain (4)
 
@@ -931,7 +935,7 @@ Glu (voir talents ci-dessous) bloque tous ces effets quand l'objet du porteur es
 
 ## Météo
 
-La météo est activée par une capacité (Zénith, Danse-Pluie, Tempête de Sable, Poudreneige) et dure 5 tours (8 avec Roc Chaleur). La **Guerre des Météos** : si deux Pokemon activent une météo au même tour, c'est le plus lent qui l'emporte.
+La météo est activée par une capacité (Zénith, Danse-Pluie, Tempête de Sable, Poudreneige) et dure 5 tours (8 avec Roche Chaude). La **Guerre des Météos** : si deux Pokemon activent une météo au même tour, c'est le plus lent qui l'emporte.
 
 ### Tableau des effets
 
@@ -1315,3 +1319,13 @@ Le menu de combat est aussi disponible dans un combat entre IA.
 Un camp réglé sur **Aléatoire** ne se voit pas tirer son équipe au moment où vous faites ce choix : l'équipe est tirée au lancement effectif du combat. En attendant, il n'y a simplement aucune équipe à montrer, ni sur l'écran de sélection d'équipe ni ailleurs.
 
 Cela vaut pour **tous les camps**, IA comprise, et de la même façon que vous jouiez en solo, en chaise tournante ou en ligne.
+
+## Revoir un combat (v2026.11.1)
+
+Tout combat terminé peut être partagé et revu. Le replay est rejoué à partir des actions enregistrées : le combat se déroule donc exactement comme il s'est déroulé.
+
+- **Partager.** Sur l'écran de victoire, la section **Replay** permet de **copier un code** (un bloc de texte qui commence par `PTR1.`) ou de **télécharger un fichier**. Envoyez l'un ou l'autre à un ami comme vous voulez. Il n'y a pas de lien à partager : le jeu est intégré à itch.io, qui ne transmet pas les paramètres d'un lien au jeu.
+- **Regarder.** Depuis le menu principal, choisissez **Revoir un combat**, collez le code ou chargez le fichier, puis lancez. La barre de lecture permet de revenir au début, d'aller à l'action précédente ou suivante, de lire et mettre en pause, et de choisir la vitesse : ×0,5, ×1, ×2 ou ×4.
+- **Rien n'est caché.** Un replay révèle l'objet tenu, le talent et les capacités de chaque Pokemon, et le jeu vous prévient avant le partage.
+- **Local et en ligne.** Les deux se rejouent. Les abandons, absences et départs sont rejoués au même moment que dans le combat : dans une partie à trois joueurs ou plus, le replay continue donc après l'abandon, jusqu'au vrai vainqueur. Une partie 1v1 interrompue parce que les deux jeux ne concordaient plus n'a pas de replay.
+- **Une seule version.** Un code est lié à la version du jeu qui l'a produit. Un code d'une autre version est refusé plutôt que rejoué de travers.

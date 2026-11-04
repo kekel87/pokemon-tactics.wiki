@@ -541,14 +541,16 @@ These moves use an unusual stat for the damage calculation.
 |------|--------|------|
 | **Protect** | Blocks attacks from the front and sides | Back stays exposed |
 | **Detect** | Same as Protect | Different roster distribution |
-| **Wide Guard** | Blocks AoE within 2 tiles | Also protects nearby allies |
+| **Wide Guard** | Blocks area attacks on the user and allies within 2 tiles | Directional like Protect; a wall breaks the cover (see below) |
 | **Quick Guard** | Blocks the next incoming attack (all directions) | Consumed on first hit |
 | **Counter** | Returns contact damage ×2 | Contact only |
 | **Mirror Coat** | Returns ranged damage ×2 | Ranged only |
 | **Metal Burst** | Returns any damage ×1.5 | Universal |
 | **Endure** | Cannot drop below 1 HP | Does not block fall damage or status |
 
-Defensive moves last until the user's next turn. Using one twice in a row does not reduce its effectiveness (unlike the mainline games), but Protect/Detect still leave the back exposed.
+Defensive moves last until the user's next turn. Using one twice in a row does not reduce its effectiveness (unlike the mainline games), but Protect, Detect and Wide Guard still leave the back exposed.
+
+**Wide Guard in detail**: it covers the user and every ally within 2 tiles *at the moment the attack lands* (walking into the zone protects, walking out does not). Like Protect, it is directional: an area attack coming from behind a protected Pokemon still hits it. The cover does not go through terrain either: an ally who is behind a wall from the user (anything that would block a line of sight) is not protected.
 
 ---
 
@@ -645,7 +647,7 @@ Each Pokemon can hold one item (**106 available**). Selected and equipped in the
 | **Flame Orb** (Orbe Flamme) | Inflicts Burn on the holder at end of first turn |
 | **Salac Berry** (Baie Salace) | +1 Speed when HP drops to 25% or below; consumed |
 | **Normal Gem** (Gemme Normale) | ×1.3 on the next Normal move; consumed |
-| **Heat Rock** (Roc Chaleur) | Extends Sun duration from 5 to 8 turns |
+| **Heat Rock** (Roche Chaude) | Extends Sun duration from 5 to 8 turns |
 | **Leek** (Poireau) | +2 critical hit stages — **Farfetch'd (Canarticho) only** |
 | **Thick Club** (Os Épais) | ×2 Attack — **Marowak (Ossatueur) only** |
 | **Light Ball** (Ballon Lumineux) | ×2 damage — **Pikachu only** |
@@ -801,7 +803,9 @@ Extend the associated weather from **5 to 8 turns** when set by the holder.
 | **Smooth Rock** (Roche Lisse) | Sandstorm |
 | **Icy Rock** (Roche Glace) | Snow |
 
-Heat Rock (already in the base set) extends Sun. Together the four rocks cover all weather types.
+Heat Rock (already in the base set) extends Sun, including the Sun set by the Drought (Sécheresse) ability. Together the four rocks cover all weather types.
+
+A rock only works if its holder can use it: inside a Magic Room (Zone Magique), it no longer lengthens the weather.
 
 ### Terrain seeds (4)
 
@@ -1315,3 +1319,13 @@ The battle menu is also available in AI vs AI battles.
 A side set to **Random** doesn't have its team drawn when you set it — the team is drawn the moment the battle actually starts. Until then, there's simply no team to show, on the team screen or anywhere else.
 
 This applies to **every side**, including AI-controlled ones, and the same way whether you're playing solo, hot-seat, or online.
+
+## Replaying a battle (v2026.11.1)
+
+Any finished battle can be shared and watched again. The replay is played back from the recorded actions, so the fight always unfolds exactly as it did.
+
+- **Sharing.** On the victory screen, the **Replay** section lets you **copy a code** (a block of text starting with `PTR1.`) or **download a file**. Send either to a friend however you like. There is no shareable link: the game is embedded on itch.io, which does not pass a link's parameters on to it.
+- **Watching.** From the main menu, choose **Watch a replay**, paste the code or load the file, and start. The playback bar lets you jump back to the start, step to the previous or next action, play and pause, and pick a speed: ×0.5, ×1, ×2 or ×4.
+- **Nothing is hidden.** A replay reveals every Pokemon's held item, ability and moves, and the game warns you before you share it.
+- **Local and online.** Both can be replayed. Forfeits, absences and departures are replayed at the same moment as in the fight, so in a game with three players or more the replay carries on after the forfeit, up to the real winner. A 1v1 game that was interrupted because the two players' games no longer agreed has no replay.
+- **One version only.** A code is tied to the version of the game that produced it. A code from another version is refused rather than replayed wrongly.

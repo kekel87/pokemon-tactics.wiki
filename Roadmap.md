@@ -36,6 +36,7 @@ What you can play today, and what might come next. Nothing below is a promise of
 - **Sound and music**: attack, cry and interface sounds, battle and menu music with separate volumes, a choice of menu music theme
 - **Attack visual effects** by move family, and a battle speed setting
 - **Battle log**, victory recap, camera zoom and rotation
+- **Shareable replays**: copy a replay code or save a file after a battle, local or online, and watch it again from the main menu with a playback bar and speeds from ×0.5 to ×4
 
 ---
 
@@ -62,7 +63,6 @@ No order, no dates.
 
 ### Sharing
 
-- Shareable replays
 - Daily challenge, the same battle for everyone
 
 ### Expanding the game

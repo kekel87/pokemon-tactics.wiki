@@ -6,6 +6,19 @@ Historique des versions orienté joueur. Pour les détails techniques, voir les 
 
 ---
 
+## v2026.11.1 — 4 novembre 2026
+
+### Nouveautés
+
+- **Partagez le replay de vos combats.** À la fin d'un combat, copiez son code de replay ou téléchargez-le en fichier et envoyez-le à vos amis. Ils collent le code (ou chargent le fichier) depuis le menu principal pour revoir le combat, avec une barre de lecture : retour au début, action précédente et suivante, lecture et pause, et une vitesse de ×0,5 à ×4. Cela marche pour les combats locaux comme en ligne, et les parties terminées par l'abandon d'un joueur se rejouent aussi.
+
+### Corrections
+
+- Garde Large est maintenant bloquée par les murs : un allié derrière un mur n'est plus couvert. Elle ne protège aussi que des attaques venues du bon côté, comme Abri, au lieu d'arrêter toutes les attaques de zone.
+- Roche Chaude prolonge maintenant le Soleil lancé par Sécheresse, et ne prolonge plus aucune météo quand son porteur se trouve dans une Zone Magique.
+
+---
+
 ## v2026.10.4 — 13 octobre 2026
 
 ### Nouveautés
