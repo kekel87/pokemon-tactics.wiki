@@ -805,7 +805,7 @@ Extend the associated weather from **5 to 8 turns** when set by the holder.
 
 Heat Rock (already in the base set) extends Sun, including the Sun set by the Drought (Sécheresse) ability. Together the four rocks cover all weather types.
 
-A rock only works if its holder can use it: inside a Magic Room (Zone Magique), it no longer lengthens the weather.
+A rock only works if its holder can use it: inside a Magic Room (Zone Magique), it no longer lengthens the weather. The same goes for Light Clay (Lumargile) and Terrain Extender (Champ'Duit): a Pokemon standing in a Magic Room when it sets up a screen or a terrain gets 5 turns, not 8.
 
 ### Terrain seeds (4)
 

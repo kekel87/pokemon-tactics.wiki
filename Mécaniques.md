@@ -805,7 +805,7 @@ Prolongent la météo associée de **5 à 8 tours** quand elle est activée par 
 
 Roche Chaude (déjà dans le jeu) prolonge le Soleil, y compris celui lancé par le talent Sécheresse. Les quatre roches couvrent ainsi toutes les météos.
 
-Une roche ne marche que si son porteur peut s'en servir : dans une Zone Magique, elle ne prolonge plus la météo.
+Une roche ne marche que si son porteur peut s'en servir : dans une Zone Magique, elle ne prolonge plus la météo. Il en va de même pour Lumargile et Champ'Duit : un Pokemon debout dans une Zone Magique au moment de poser un écran ou un champ obtient 5 tours, pas 8.
 
 ### Graines de terrain (4)
 
