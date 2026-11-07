@@ -1094,10 +1094,12 @@ Large-scale effects, distinct from the smaller Field Terrain zones described abo
 |------|--------|
 | **Gravité** (Gravity) | Radius-3 zone: Flying-type and levitating Pokemon inside are grounded (lose their Ground immunity), accuracy is boosted ×5/3 against defenders in the zone, and aerial moves (Fly, Bounce) are blocked for casters inside |
 | **Zone Étrange** (Wonder Room) | Radius-3 zone: swaps Defense and Sp. Defense for any Pokemon inside during damage calculation |
-| **Zone Magique** (Magic Room) | Radius-3 zone: neutralizes held item effects for any Pokemon inside (the item stays equipped, just inert) |
+| **Zone Magique** (Magic Room) | Radius-3 zone: neutralizes held item effects for any Pokemon inside (the item stays equipped, just inert). An Air Balloon (Ballon) holder inside touches the ground, but its balloon does not pop |
 | **Vent Arrière** (Tailwind) | A single global directional wind (N/S/E/W) — not a zone. Any Pokemon on either team facing with the wind gains ×1.5 CT (acts more often) |
 
 Gravity, Wonder Room, and Magic Room are posed like Field Terrains (re-casting on the same spot replaces it, elsewhere it coexists) and last 5 turns of the caster's clock with a ghost timer. Tailwind is unique and global — re-casting it replaces the direction and resets its duration.
+
+Grounding by Gravity or Magic Room is judged tile by tile along a move: a hazard or a lava tile inside the zone counts, one outside it is flown over. Lava and deep water inside the zone are no longer offered as destinations. A grounded Flying-type also loses its type immunity to terrain and benefits from Grassy Terrain (Champ Herbu). Casting either zone on a Pokemon it grounds above lava or a hazard applies the effect at once.
 
 As of v2026.7.3, Zone Magique correctly neutralizes five more held-item effects for anyone standing inside it: **Cape Obscure** (Covert Cloak, secondary-effect immunity), **Carapace Mue** (Shed Shell, trap immunity), **Accro Griffe** (Grip Claw, max trap duration), **Bande Étreinte** (Binding Band, doubled trap damage), and **Pierrallégée** (Float Stone, weight halving).
 

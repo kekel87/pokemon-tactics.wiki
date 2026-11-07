@@ -1094,10 +1094,12 @@ Des effets à grande échelle, distincts des zones de Champ de terrain plus peti
 |----------|-------|
 | **Gravité** (Gravity) | Zone de rayon 3 : les Pokemon Vol/lévitants à l'intérieur sont cloués au sol (perdent leur immunité Sol), la précision est boostée ×5/3 contre les défenseurs dans la zone, et les capacités aériennes (Vol, Rebond) sont bloquées pour les lanceurs dans la zone |
 | **Zone Étrange** (Wonder Room) | Zone de rayon 3 : échange Défense et Défense Spéciale pour tout Pokemon à l'intérieur lors du calcul des dégâts |
-| **Zone Magique** (Magic Room) | Zone de rayon 3 : neutralise les effets d'objet tenu pour tout Pokemon à l'intérieur (l'objet reste équipé, juste inerte) |
+| **Zone Magique** (Magic Room) | Zone de rayon 3 : neutralise les effets d'objet tenu pour tout Pokemon à l'intérieur (l'objet reste équipé, juste inerte). Un porteur de Ballon à l'intérieur touche le sol, mais son Ballon n'éclate pas |
 | **Vent Arrière** (Tailwind) | Un vent directionnel global unique (N/S/E/O) — pas une zone. Tout Pokemon des deux camps orienté dans le sens du vent gagne ×1.5 CT (agit plus souvent) |
 
 Gravité, Zone Étrange et Zone Magique sont posées comme les Champs de terrain (re-caster au même endroit remplace, ailleurs coexiste) et durent 5 tours de l'horloge du lanceur avec une horloge fantôme. Vent Arrière est unique et global — le re-caster remplace la direction et réinitialise sa durée.
+
+Le clouage au sol par Gravité ou Zone Magique se juge case par case pendant un déplacement : un piège ou une case de lave dans la zone compte, ceux hors zone sont survolés. La lave et l'eau profonde situées dans la zone ne sont plus proposées comme destination. Un Pokemon Vol cloué au sol perd aussi son immunité de type au terrain et profite du Champ Herbu. Poser l'une de ces zones sur un Pokemon qu'elle cloue au-dessus de la lave ou d'un piège applique l'effet tout de suite.
 
 Depuis la v2026.7.3, Zone Magique neutralise correctement cinq effets d'objet tenu supplémentaires pour quiconque se trouve à l'intérieur : **Cape Obscure** (immunité aux effets secondaires), **Carapace Mue** (immunité totale au piégeage), **Accro Griffe** (durée de piège forcée au max), **Bande Étreinte** (dégâts de piège doublés) et **Pierrallégée** (poids divisé par deux).
 
