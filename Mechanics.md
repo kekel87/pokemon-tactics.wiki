@@ -1326,8 +1326,9 @@ This applies to **every side**, including AI-controlled ones, and the same way w
 
 Any finished battle can be shared and watched again. The replay is played back from the recorded actions, so the fight always unfolds exactly as it did.
 
-- **Sharing.** On the victory screen, the **Replay** section lets you **copy a code** (a block of text starting with `PTR1.`) or **download a file**. Send either to a friend however you like. There is no shareable link: the game is embedded on itch.io, which does not pass a link's parameters on to it.
+- **Sharing.** On the victory screen, the **Replay** section lets you **copy a code** (a block of text starting with `PTR2.`) or **download a file**. Send either to a friend however you like. There is no shareable link: the game is embedded on itch.io, which does not pass a link's parameters on to it.
 - **Watching.** From the main menu, choose **Watch a replay**, paste the code or load the file, and start. The playback bar lets you jump back to the start, step to the previous or next action, play and pause, and pick a speed: ×0.5, ×1, ×2 or ×4.
 - **Nothing is hidden.** A replay reveals every Pokemon's held item, ability and moves, and the game warns you before you share it.
 - **Local and online.** Both can be replayed. Forfeits, absences and departures are replayed at the same moment as in the fight, so in a game with three players or more the replay carries on after the forfeit, up to the real winner. A 1v1 game that was interrupted because the two players' games no longer agreed has no replay.
-- **One version only.** A code is tied to the version of the game that produced it. A code from another version is refused rather than replayed wrongly.
+- **Codes survive updates.** A code keeps working after a game update, as long as the update does not change how that battle plays out. Before playback the game checks that every action leads to the same result as in the original fight; if an update changed it (damage, an ability, a species' stats), the code is refused with a message rather than replayed wrongly. Codes starting with `PTR1.` (before this change) can no longer be replayed.
+- **Pasting.** A code pasted with quotes around it, between backticks or inside a code block (as Discord does) is accepted.
