@@ -6,6 +6,19 @@ Player-focused version history. For technical details, see the GitHub Releases.
 
 ---
 
+## v2026.11.2 — November 8, 2026
+
+### What's New
+
+- Replay codes now keep working after game updates, so a replay you saved or shared still plays back in newer versions.
+
+### Bug Fixes
+
+- Magic Room (Zone Magique) now also switches off Light Clay (Lumargile) and Terrain Extender (Champ'Duit), and Air Balloon (Ballon) is neutralized under it too, with flying judged tile by tile.
+- Loading a replay that cannot be played now brings you back to the menu with a clear message.
+
+---
+
 ## v2026.11.1 — November 4, 2026
 
 ### What's New

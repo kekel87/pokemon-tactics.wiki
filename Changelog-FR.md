@@ -6,6 +6,19 @@ Historique des versions orienté joueur. Pour les détails techniques, voir les 
 
 ---
 
+## v2026.11.2 — 8 novembre 2026
+
+### Nouveautés
+
+- Les codes de replay restent valables après une mise à jour du jeu : un replay sauvegardé ou partagé se relit toujours dans les versions suivantes.
+
+### Corrections
+
+- Zone Magique neutralise aussi Lumargile et Champ'Duit, ainsi que le Ballon, et le vol y est jugé case par case.
+- Un replay qui ne peut pas être lu ramène maintenant au menu avec un message clair.
+
+---
+
 ## v2026.11.1 — 4 novembre 2026
 
 ### Nouveautés

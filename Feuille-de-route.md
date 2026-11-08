@@ -59,7 +59,6 @@ Sans ordre, sans date.
 ### Comprendre et rythme
 
 - Tutoriel interactif
-- Contrôles de vitesse plus fins pour les déplacements et animations
 
 ### Se partager
 

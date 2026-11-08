@@ -59,7 +59,6 @@ No order, no dates.
 ### Understanding and pacing
 
 - Interactive tutorial
-- Finer speed controls for movement and animations
 
 ### Sharing
 
