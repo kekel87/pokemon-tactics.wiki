@@ -18,7 +18,7 @@ When starting a match, you are shown a map selection screen with a **live isomet
 
 From the main menu, open the **Team Builder** to create and save teams:
 
-- Pick 6 Pokemon from the 151 available (full Gen 1 roster: pre-evolutions, final evolutions, legendaries, and Ditto)
+- Pick 6 Pokemon from the 249 available (full Gen 1 roster and Gen 2 except Unown (Zarbi) and Smeargle (Queulorior): pre-evolutions, final evolutions, legendaries, and Ditto)
 - For each slot: choose an **ability**, a **held item**, a **nature**, **4 moves**, and set **Stat Points** (SP)
 - Use **OP Set presets** (1–3 per Pokemon) or configure everything manually
 - Import/export teams in **Pokemon Showdown format**

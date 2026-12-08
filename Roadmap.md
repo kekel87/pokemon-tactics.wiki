@@ -10,7 +10,7 @@ What you can play today, and what might come next. Nothing below is a promise of
 
 **Battles**
 
-- **151 Pokemon** — the full Gen 1 roster, Ditto included
+- **249 Pokemon** — the full Gen 1 roster, Ditto included, and 98 of the 100 Johto Pokemon (Gen 2)
 - **500+ moves**, over 100 abilities, 25 natures and a large pool of held items
 - **Team Builder**: 6 Pokemon, ability, nature, item, 4 moves, Stat Points. Showdown import/export, plus ready-to-play sets
 - **Charge Time turns**: faster Pokemon act more often, with a predictive timeline
@@ -66,7 +66,7 @@ No order, no dates.
 
 ### Expanding the game
 
-- Generations 2 to 9
+- Generations 3 to 9
 - Mega Evolutions
 - Terrain changed by attacks (fire burns tall grass, and so on)
 

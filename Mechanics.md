@@ -933,6 +933,17 @@ Sticky Hold (Glu, see abilities below) blocks all of these when the item is targ
 
 ---
 
+## Johto additions (Gen 2)
+
+- **Prankster** (Farceur): the holder's status moves cost 25% less CT, so it acts again sooner. A status move boosted this way fails on a Dark-type enemy.
+- **Quick Claw** (Vive Griffe): when the holder ends its turn, there are 3 chances in 16 that the turn's CT cost is halved. The item shows when it triggers.
+- **Oran Berry** (Baie Oran): eaten at half HP or below, restores 10 HP.
+- **Magic Bounce** (Miroir Magik): an enemy status move aimed at the holder, such as Thunder Wave (Cage-Éclair) or Confuse Ray (Onde Folie), bounces back at its caster. Traps laid on the ground are not bounced.
+- **Plus**: special moves deal ×1.5 while an ally with Plus or Minus (Moins) stands within 2 tiles.
+- **Telepathy** (Télépathe): the holder takes no damage from its allies' moves.
+- **Frustration** and **Return** (Retour): fixed power 102.
+- **Aeroblast** (Aéroblast) hits a single target up to 4 tiles away. **Eruption** (Éruption) hits every Pokemon within 2 tiles of the user, allies included, and is stronger the more HP the user has left.
+
 ## Weather
 
 Weather is set by a move (Sunny Day, Rain Dance, Sandstorm, Snowscape) and lasts 5 turns (8 with Heat Rock). The slowest setter wins the **Weather War** — if two Pokemon set weather on the same turn, the slower one's weather takes effect.

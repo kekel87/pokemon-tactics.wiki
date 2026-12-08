@@ -4,7 +4,7 @@
 
 **A tactical combat game that blends Pokemon with Final Fantasy Tactics Advance.**
 
-Pokemon Tactics is a non-commercial fan-made project that brings Pokemon battles onto a tactical isometric grid. Build your team from all 151 Gen 1 Pokemon (full roster: pre-evolutions, final evolutions, legendaries, and Ditto), position them on the battlefield, and crush your opponents with area attacks, status conditions, weather, height advantages, and careful positioning — with friendly fire on.
+Pokemon Tactics is a non-commercial fan-made project that brings Pokemon battles onto a tactical isometric grid. Build your team from 249 Pokemon: all of Gen 1 and 98 of the 100 Johto Pokemon of Gen 2 (pre-evolutions, final evolutions, legendaries, and Ditto), position them on the battlefield, and crush your opponents with area attacks, status conditions, weather, height advantages, and careful positioning — with friendly fire on.
 
 **Play online** with friends: create a game, share the 5-character code, and battle right in the browser — no account, nothing to install. Duels or free-for-all, from 2 to 12 players. Available in French, English and Spanish. Prefer the couch? Local hot-seat is still there too.
 

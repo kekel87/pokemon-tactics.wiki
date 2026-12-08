@@ -10,7 +10,7 @@ Ce qui est jouable aujourd'hui, et ce qui pourrait arriver. Rien ci-dessous n'es
 
 **Combats**
 
-- **151 Pokemon** — le roster Gen 1 complet, Métamorph compris
+- **249 Pokemon** — le roster Gen 1 complet, Métamorph compris, et 98 des 100 Pokemon de Johto (Gen 2)
 - **Plus de 500 capacités**, plus de 100 talents, 25 natures et un large choix d'objets tenus
 - **Constructeur d'équipe** : 6 Pokemon, talent, nature, objet, 4 capacités, Points de Stat. Import/export Showdown, et sets prêts à jouer
 - **Tours à Charge Time** : les Pokemon rapides agissent plus souvent, avec une timeline prédictive
@@ -66,7 +66,7 @@ Sans ordre, sans date.
 
 ### S'étendre
 
-- Générations 2 à 9
+- Générations 3 à 9
 - Méga-Évolutions
 - Terrain modifié par les attaques (le feu brûle l'herbe haute, etc.)
 

@@ -933,6 +933,17 @@ Glu (voir talents ci-dessous) bloque tous ces effets quand l'objet du porteur es
 
 ---
 
+## Ajouts de Johto (Gen 2)
+
+- **Farceur** : les capacités de statut du porteur coûtent 25 % de CT en moins, il rejoue donc plus tôt. Une capacité de statut lancée ainsi échoue sur un ennemi de type Ténèbres.
+- **Vive Griffe** : quand le porteur finit son tour, il a 3 chances sur 16 que le coût en CT du tour soit divisé par deux. L'objet s'affiche quand il se déclenche.
+- **Baie Oran** : mangée à la moitié des PV ou moins, elle rend 10 PV.
+- **Miroir Magik** : une capacité de statut ennemie qui vise le porteur, comme Cage-Éclair ou Onde Folie, est renvoyée à son lanceur. Les pièges posés au sol ne sont pas renvoyés.
+- **Plus** : les capacités spéciales font ×1,5 tant qu'un allié avec Plus ou Moins se tient à 2 cases au plus.
+- **Télépathe** : le porteur ne prend aucun dégât des capacités de ses alliés.
+- **Frustration** et **Retour** : puissance fixe de 102.
+- **Aéroblast** frappe une seule cible jusqu'à 4 cases. **Éruption** frappe tous les Pokemon à 2 cases ou moins du lanceur, alliés compris, et frappe d'autant plus fort qu'il lui reste de PV.
+
 ## Météo
 
 La météo est activée par une capacité (Zénith, Danse-Pluie, Tempête de Sable, Poudreneige) et dure 5 tours (8 avec Roche Chaude). La **Guerre des Météos** : si deux Pokemon activent une météo au même tour, c'est le plus lent qui l'emporte.

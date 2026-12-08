@@ -18,7 +18,7 @@ Au lancement d'une partie, un écran de sélection de carte vous est proposé av
 
 Depuis le menu principal, ouvrez le **Constructeur d'équipe** pour créer et sauvegarder vos équipes :
 
-- Choisissez 6 Pokemon parmi les 151 disponibles (roster complet Gen 1 : pré-évolutions, évolutions finales, légendaires et Métamorph)
+- Choisissez 6 Pokemon parmi les 249 disponibles (roster complet Gen 1, et Gen 2 sauf Zarbi et Queulorior : pré-évolutions, évolutions finales, légendaires et Métamorph)
 - Pour chaque slot : choisissez un **talent**, un **objet tenu**, une **nature**, **4 capacités** et répartissez vos **Points de Stat** (PS)
 - Utilisez les **sets OP** prédéfinis (1 à 3 par Pokemon) ou configurez tout manuellement
 - Importez/exportez vos équipes au format **Pokemon Showdown**
