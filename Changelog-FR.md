@@ -6,6 +6,21 @@ Historique des versions orienté joueur. Pour les détails techniques, voir les 
 
 ---
 
+## v2026.12.1 — 9 décembre 2026
+
+### Nouveautés
+
+- La 2e génération (Johto) arrive en mode Combat : 98 nouveaux Pokémon dans le sélecteur (onglet Gen 2), chacun avec ses attaques et son talent. Les évolutions entre générations fonctionnent (Nostenfer, Mentali, Noctali, Pichu et d'autres).
+- La 3e génération (Hoenn) arrive en mode Combat : 135 nouveaux Pokémon dans un nouvel onglet Gen 3, dont les starters, les légendaires et les liens avec les générations précédentes (Azurill en Marill, Okéoké en Qulbutoké).
+- 46 nouvelles attaques et 37 nouveaux talents sur les deux générations, comme Éruption, Fracass’Tête, Feu Sacré, Pickpocket, Miroir Magik, Heavy Metal et Protéen.
+- 12 nouveaux objets tenus, dont de nouvelles baies (Baie Figuy, Baie Wiki, Baie Mago, Baie Gowav, Baie Papaya), Dent Océan, Écaille Océan, Encens Mer et Rosée Âme.
+
+### Améliorations
+
+- Le téléchargement initial est plus léger : le paquet de sprites pèse 40,7 Mo au lieu de 60,4 Mo, malgré 233 Pokémon de plus.
+
+---
+
 ## v2026.11.2 — 8 novembre 2026
 
 ### Nouveautés

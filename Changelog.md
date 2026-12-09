@@ -6,6 +6,21 @@ Player-focused version history. For technical details, see the GitHub Releases.
 
 ---
 
+## v2026.12.1 — December 9, 2026
+
+### What's New
+
+- Generation 2 (Johto) joins Battle mode: 98 new Pokémon in the picker (Gen 2 tab), each with a full moveset and its base ability. Cross-generation evolutions work (Crobat (Nostenfer), Espeon (Mentali), Umbreon (Noctali), Pichu and more).
+- Generation 3 (Hoenn) joins Battle mode: 135 new Pokémon in a new Gen 3 tab, including the starters, legendaries and links with earlier generations (Azurill into Marill, Wynaut (Okéoké) into Wobbuffet (Qulbutoké)).
+- 46 new moves and 37 new abilities across the two generations, such as Eruption (Éruption), Head Smash (Fracass’Tête), Sacred Fire (Feu Sacré), Pickpocket, Magic Bounce (Miroir Magik), Heavy Metal and Protean (Protéen).
+- 12 new held items, including new berries (Figy (Figuy), Wiki, Mago, Aguav (Gowav), Iapapa (Papaya)), Deep Sea Tooth (Dent Océan), Deep Sea Scale (Écaille Océan), Sea Incense (Encens Mer) and Soul Dew (Rosée Âme).
+
+### Improvements
+
+- The initial download is lighter: the sprite package is 40.7 MB, down from 60.4 MB, even with 233 more Pokémon.
+
+---
+
 ## v2026.11.2 — November 8, 2026
 
 ### What's New
